@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "source": "hero_meta.csv",
+    "patch": "2.1.88",
+    "date": "2026-08-20",
+    "hero": "Terizla",
+    "source_type": "structured_feature_store",
+    "document_type": "hero_knowledge",
+    "role": "Tank",
+    "tier": "D"
+  },
+  "document_id": "hero_kb_h082",
+  "title": "Hero Knowledge Profile: Terizla",
+  "text": "Hero: Terizla (ID: h082)\nPrimary Role: Tank | Secondary: Fighter\nRecommended Lane: nan\nDamage Type: physical | Resource: none\nSpecialties: Burst, Crowd Control\nBase Attributes (Lvl 1): HP=2619 (+230.0/lvl), Phys Atk=129 (+12.71/lvl), Phys Def=19, Magic Def=15, Move Speed=255\nCurrent Meta Tier: Tier D\nPro Tournament Stats: Win Rate=0.5, Contest Rate=0.614, Category=MEDIUM_CONTEST\nKey Counters: Valentina (70.0%); Fredrinn (88.9%); Khaleed (60.0%); Edith (75.0%)\nKey Synergies: Lylia (50.0%); Wanwan (100.0%); Joy (66.7%); Nolan (100.0%)\n"
+}

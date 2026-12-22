@@ -1,0 +1,14 @@
+{
+  "metadata": {
+    "source": "mlbb_api/patches/1.8.30",
+    "patch": "1.8.30",
+    "date": "2023-11-07",
+    "hero": "Chang'e",
+    "source_type": "official_patch_notes",
+    "document_type": "patch_changes",
+    "change_type": "ADJUSTMENT"
+  },
+  "document_id": "patch_1.8.30_007_chang'e",
+  "title": "Patch 1.8.30 - Chang'e (ADJUSTMENT)",
+  "text": "Patch 1.8.30 Balance Adjustment for HERO: Chang'e\nRelease Date: 2023-11-07 | Season: 30\nAdjustment Type: ADJUSTMENT\nDeveloper Rationale / Summary: We want Chang'e to be able to deal good damage without high Passive stacks, and enhance her ability to slow the enemies at the same time.\nStat & Skill Detail Changes: Passive - Trouble Maker Removed the damage increase effect. Slows the target by 1% per stack, up to 20%. Skill 1 - Starmoon Shockwave Damage: 300-450 + 120% Magic P\n"
+}

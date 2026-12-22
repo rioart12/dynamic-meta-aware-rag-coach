@@ -1,0 +1,120 @@
+{
+  "query_id": "RAG-Q04-01",
+  "query_type": "Team Composition",
+  "decision_date": "2024-06-09",
+  "decision_patch": "1.8.84",
+  "query_text": "Sinergi healer composition dengan Estes roamer dan Barats tank jungler di MPL S13",
+  "retrieval_method": "dynamic_meta_aware",
+  "evidence": [
+    {
+      "document_id": "match_ev_match-mpl-id-s13-r4m1-g2",
+      "rank": 1,
+      "source": "matches_extended.csv",
+      "date": "2024-06-09",
+      "patch": "1.8.84",
+      "source_type": "esports_match_record",
+      "document_type": "pro_match_evidence",
+      "title": "Match Evidence: match-mpl-id-s13-r4m1-g2 (RED Win)",
+      "text": "Competitive Tournament Match Evidence: match-mpl-id-s13-r4m1-g2\nTournament: MPL Indonesia Season 13 (Playoffs) | Format: BO7 (Game 2)\nDate: 2024-06-09 | Patch: 1.8.84\nDuration: 20:12 (1212 seconds)\nBlue Side Team: evos\n  - Blue Picks: Terizla, Nolan, Valentina, Karrie, Ruby\n  - Blue Bans : Kadita, Angela, Luo Yi, Thamuz, Cici\nRed Side Team: onic\n  - Red Picks : Barats, Fanny, Pharsa, Roger, Edith\n  - Red Bans  : Harith, Moskov, Chip, Tigreal, Grock\nResult: RED Side Victory (onic won)\nKey Observation: onic won on RED side executing the draft [Barats, Fanny, Pharsa, Roger, Edith].\n"
+    },
+    {
+      "document_id": "match_ev_match-mpl-id-s13-r1m1-g1",
+      "rank": 2,
+      "source": "matches_extended.csv",
+      "date": "2024-06-09",
+      "patch": "1.8.84",
+      "source_type": "esports_match_record",
+      "document_type": "pro_match_evidence",
+      "title": "Match Evidence: match-mpl-id-s13-r1m1-g1 (BLUE Win)",
+      "text": "Competitive Tournament Match Evidence: match-mpl-id-s13-r1m1-g1\nTournament: MPL Indonesia Season 13 (Playoffs) | Format: BO5 (Game 1)\nDate: 2024-06-09 | Patch: 1.8.84\nDuration: 10:55 (655 seconds)\nBlue Side Team: geek fam id\n  - Blue Picks: Barats, Ling, Faramis, Harith, Helcurt\n  - Blue Bans : Natan, Claude, Moskov, Angela, Franco\nRed Side Team: rrq\n  - Red Picks : Esmeralda, Baxia, Valentina, Roger, Minotaur\n  - Red Bans  : Chip, Luo Yi, Fredrinn, Floryn, X.Borg\nResult: BLUE Side Victory (geek fam id won)\nKey Observation: geek fam id won on BLUE side executing the draft [Barats, Ling, Faramis, Harith, Helcurt].\n"
+    },
+    {
+      "document_id": "match_ev_match-mpl-id-s13-r3m1-g1",
+      "rank": 3,
+      "source": "matches_extended.csv",
+      "date": "2024-06-09",
+      "patch": "1.8.84",
+      "source_type": "esports_match_record",
+      "document_type": "pro_match_evidence",
+      "title": "Match Evidence: match-mpl-id-s13-r3m1-g1 (RED Win)",
+      "text": "Competitive Tournament Match Evidence: match-mpl-id-s13-r3m1-g1\nTournament: MPL Indonesia Season 13 (Playoffs) | Format: BO5 (Game 1)\nDate: 2024-06-09 | Patch: 1.8.84\nDuration: 14:20 (860 seconds)\nBlue Side Team: evos\n  - Blue Picks: Barats, Alpha, Luo Yi, Claude, Edith\n  - Blue Bans : Ling, Kadita, Chip, Fanny, Cici\nRed Side Team: onic\n  - Red Picks : Thamuz, Julian, Valentina, Roger, Grock\n  - Red Bans  : Harith, Moskov, Fredrinn, X.Borg, Terizla\nResult: RED Side Victory (onic won)\nKey Observation: onic won on RED side executing the draft [Thamuz, Julian, Valentina, Roger, Grock].\n"
+    },
+    {
+      "document_id": "match_ev_match-mpl-id-s13-r2m2-g2",
+      "rank": 4,
+      "source": "matches_extended.csv",
+      "date": "2024-06-09",
+      "patch": "1.8.84",
+      "source_type": "esports_match_record",
+      "document_type": "pro_match_evidence",
+      "title": "Match Evidence: match-mpl-id-s13-r2m2-g2 (RED Win)",
+      "text": "Competitive Tournament Match Evidence: match-mpl-id-s13-r2m2-g2\nTournament: MPL Indonesia Season 13 (Playoffs) | Format: BO5 (Game 2)\nDate: 2024-06-09 | Patch: 1.8.84\nDuration: 14:52 (892 seconds)\nBlue Side Team: btr\n  - Blue Picks: Paquito, Roger, Pharsa, Natan, Chip\n  - Blue Bans : X.Borg, Luo Yi, Angela, Carmilla, Yu Zhong\nRed Side Team: evos\n  - Red Picks : Terizla, Fredrinn, Valentina, Claude, Edith\n  - Red Bans  : Moskov, Mathilda, Harith, Baxia, Barats\nResult: RED Side Victory (evos won)\nKey Observation: evos won on RED side executing the draft [Terizla, Fredrinn, Valentina, Claude, Edith].\n"
+    },
+    {
+      "document_id": "match_ev_match-mpl-id-s13-r2m1-g5",
+      "rank": 5,
+      "source": "matches_extended.csv",
+      "date": "2024-06-09",
+      "patch": "1.8.84",
+      "source_type": "esports_match_record",
+      "document_type": "pro_match_evidence",
+      "title": "Match Evidence: match-mpl-id-s13-r2m1-g5 (RED Win)",
+      "text": "Competitive Tournament Match Evidence: match-mpl-id-s13-r2m1-g5\nTournament: MPL Indonesia Season 13 (Playoffs) | Format: BO5 (Game 5)\nDate: 2024-06-09 | Patch: 1.8.84\nDuration: 16:34 (994 seconds)\nBlue Side Team: geek fam id\n  - Blue Picks: Ruby, Barats, Faramis, Natan, Floryn\n  - Blue Bans : Ling, Luo Yi, Moskov, Fanny, Paquito\nRed Side Team: onic\n  - Red Picks : X.Borg, Baxia, Pharsa, Claude, Edith\n  - Red Bans  : Harith, Chip, Fredrinn, Helcurt, Masha\nResult: RED Side Victory (onic won)\nKey Observation: onic won on RED side executing the draft [X.Borg, Baxia, Pharsa, Claude, Edith].\n"
+    },
+    {
+      "document_id": "match_ev_match-mpl-id-s13-r1m1-g3",
+      "rank": 6,
+      "source": "matches_extended.csv",
+      "date": "2024-06-09",
+      "patch": "1.8.84",
+      "source_type": "esports_match_record",
+      "document_type": "pro_match_evidence",
+      "title": "Match Evidence: match-mpl-id-s13-r1m1-g3 (BLUE Win)",
+      "text": "Competitive Tournament Match Evidence: match-mpl-id-s13-r1m1-g3\nTournament: MPL Indonesia Season 13 (Playoffs) | Format: BO5 (Game 3)\nDate: 2024-06-09 | Patch: 1.8.84\nDuration: 18:22 (1102 seconds)\nBlue Side Team: rrq\n  - Blue Picks: Esmeralda, Fredrinn, Vexana, Roger, Chip\n  - Blue Bans : Helcurt, Faramis, Angela, Minotaur, Floryn\nRed Side Team: geek fam id\n  - Red Picks : Yu Zhong, Barats, Luo Yi, Natan, Mathilda\n  - Red Bans  : Harith, Moskov, Claude, Masha, X.Borg\nResult: BLUE Side Victory (rrq won)\nKey Observation: rrq won on BLUE side executing the draft [Esmeralda, Fredrinn, Vexana, Roger, Chip].\n"
+    },
+    {
+      "document_id": "match_ev_match-mpl-id-s13-r2m1-g4",
+      "rank": 7,
+      "source": "matches_extended.csv",
+      "date": "2024-06-09",
+      "patch": "1.8.84",
+      "source_type": "esports_match_record",
+      "document_type": "pro_match_evidence",
+      "title": "Match Evidence: match-mpl-id-s13-r2m1-g4 (BLUE Win)",
+      "text": "Competitive Tournament Match Evidence: match-mpl-id-s13-r2m1-g4\nTournament: MPL Indonesia Season 13 (Playoffs) | Format: BO5 (Game 4)\nDate: 2024-06-09 | Patch: 1.8.84\nDuration: 19:58 (1198 seconds)\nBlue Side Team: onic\n  - Blue Picks: Uranus, Fanny, Luo Yi, Karrie, Ruby\n  - Blue Bans : Helcurt, Chip, Moskov, Masha, Floryn\nRed Side Team: geek fam id\n  - Red Picks : X.Borg, Barats, Novaria, Claude, Franco\n  - Red Bans  : Ling, Harith, Fredrinn, Paquito, Kaja\nResult: BLUE Side Victory (onic won)\nKey Observation: onic won on BLUE side executing the draft [Uranus, Fanny, Luo Yi, Karrie, Ruby].\n"
+    },
+    {
+      "document_id": "match_ev_match-mpl-id-s13-r3m2-g4",
+      "rank": 8,
+      "source": "matches_extended.csv",
+      "date": "2024-06-09",
+      "patch": "1.8.84",
+      "source_type": "esports_match_record",
+      "document_type": "pro_match_evidence",
+      "title": "Match Evidence: match-mpl-id-s13-r3m2-g4 (BLUE Win)",
+      "text": "Competitive Tournament Match Evidence: match-mpl-id-s13-r3m2-g4\nTournament: MPL Indonesia Season 13 (Playoffs) | Format: BO5 (Game 4)\nDate: 2024-06-09 | Patch: 1.8.84\nDuration: 20:24 (1224 seconds)\nBlue Side Team: evos\n  - Blue Picks: Yu Zhong, Fredrinn, Novaria, Moskov, Minotaur\n  - Blue Bans : Helcurt, Masha, Chip, Floryn, Kaja\nRed Side Team: geek fam id\n  - Red Picks : Barats, Ling, Luo Yi, Claude, Ruby\n  - Red Bans  : Harith, Angela, X.Borg, Valentina, Tigreal\nResult: BLUE Side Victory (evos won)\nKey Observation: evos won on BLUE side executing the draft [Yu Zhong, Fredrinn, Novaria, Moskov, Minotaur].\n"
+    },
+    {
+      "document_id": "match_ev_match-mpl-id-s13-r2m3-g2",
+      "rank": 9,
+      "source": "matches_extended.csv",
+      "date": "2024-06-09",
+      "patch": "1.8.84",
+      "source_type": "esports_match_record",
+      "document_type": "pro_match_evidence",
+      "title": "Match Evidence: match-mpl-id-s13-r2m3-g2 (RED Win)",
+      "text": "Competitive Tournament Match Evidence: match-mpl-id-s13-r2m3-g2\nTournament: MPL Indonesia Season 13 (Playoffs) | Format: BO5 (Game 2)\nDate: 2024-06-09 | Patch: 1.8.84\nDuration: 16:51 (1011 seconds)\nBlue Side Team: btr\n  - Blue Picks: Esmeralda, Barats, Luo Yi, Natan, Arlott\n  - Blue Bans : Helcurt, Chip, Novaria, Valentina, Ruby\nRed Side Team: geek fam id\n  - Red Picks : Masha, Fredrinn, Faramis, Moskov, Kaja\n  - Red Bans  : Harith, Angela, Mathilda, X.Borg, Paquito\nResult: RED Side Victory (geek fam id won)\nKey Observation: geek fam id won on RED side executing the draft [Masha, Fredrinn, Faramis, Moskov, Kaja].\n"
+    },
+    {
+      "document_id": "match_ev_match-mpl-id-s13-r1m1-g2",
+      "rank": 10,
+      "source": "matches_extended.csv",
+      "date": "2024-06-09",
+      "patch": "1.8.84",
+      "source_type": "esports_match_record",
+      "document_type": "pro_match_evidence",
+      "title": "Match Evidence: match-mpl-id-s13-r1m1-g2 (BLUE Win)",
+      "text": "Competitive Tournament Match Evidence: match-mpl-id-s13-r1m1-g2\nTournament: MPL Indonesia Season 13 (Playoffs) | Format: BO5 (Game 2)\nDate: 2024-06-09 | Patch: 1.8.84\nDuration: 15:34 (934 seconds)\nBlue Side Team: geek fam id\n  - Blue Picks: Ruby, Baxia, Angela, Harith, Helcurt\n  - Blue Bans : Claude, Natan, Moskov, Franco, Kaja\nRed Side Team: rrq\n  - Red Picks : Thamuz, Fredrinn, Luo Yi, Karrie, Mathilda\n  - Red Bans  : Chip, Faramis, Barats, Yu Zhong, Novaria\nResult: BLUE Side Victory (geek fam id won)\nKey Observation: geek fam id won on BLUE side executing the draft [Ruby, Baxia, Angela, Harith, Helcurt].\n"
+    }
+  ]
+}

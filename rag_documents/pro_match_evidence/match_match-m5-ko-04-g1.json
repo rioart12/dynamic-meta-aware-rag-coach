@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.8.44",
+    "date": "2023-12-10",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "RED",
+    "tournament": "M5 World Championship",
+    "match_id": "match-m5-ko-04-g1",
+    "season": "5",
+    "blue_team": "Burmese Ghouls",
+    "red_team": "Geek Fam Id\n\t|Substitutes={{Playersubstitutions\n\t\t\t|{{Substitution|In={{Opponentplayer|Caderaa",
+    "blue_picks": "Uranus, Akai, Valentina, Ixia, Guinevere",
+    "red_picks": "Yu Zhong, Baxia, Faramis, Bruno, Tigreal"
+  },
+  "document_id": "match_ev_match-m5-ko-04-g1",
+  "title": "Match Evidence: match-m5-ko-04-g1 (RED Win)",
+  "text": "Competitive Tournament Match Evidence: match-m5-ko-04-g1\nTournament: M5 World Championship (Knockout Stage) | Format: BO5 (Game 1)\nDate: 2023-12-10 | Patch: 1.8.44\nDuration: 20:33 (1233 seconds)\nBlue Side Team: Burmese Ghouls\n  - Blue Picks: Uranus, Akai, Valentina, Ixia, Guinevere\n  - Blue Bans : Lylia, Khaleed, Mathilda, Angela, Diggie\nRed Side Team: Geek Fam Id\n\t|Substitutes={{Playersubstitutions\n\t\t\t|{{Substitution|In={{Opponentplayer|Caderaa\n  - Red Picks : Yu Zhong, Baxia, Faramis, Bruno, Tigreal\n  - Red Bans  : Nolan, Wanwan, Joy, Minotaur, Claude\nResult: RED Side Victory (Geek Fam Id\n\t|Substitutes={{Playersubstitutions\n\t\t\t|{{Substitution|In={{Opponentplayer|Caderaa won)\nKey Observation: Geek Fam Id\n\t|Substitutes={{Playersubstitutions\n\t\t\t|{{Substitution|In={{Opponentplayer|Caderaa won on RED side executing the draft [Yu Zhong, Baxia, Faramis, Bruno, Tigreal].\n"
+}

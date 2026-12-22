@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "source": "hero_meta.csv",
+    "patch": "2.1.88",
+    "date": "2026-08-20",
+    "hero": "Bruno",
+    "source_type": "structured_feature_store",
+    "document_type": "hero_knowledge",
+    "role": "Marksman",
+    "tier": "D"
+  },
+  "document_id": "hero_kb_h012",
+  "title": "Hero Knowledge Profile: Bruno",
+  "text": "Hero: Bruno (ID: h012)\nPrimary Role: Marksman | Secondary: None\nRecommended Lane: Gold\nDamage Type: physical | Resource: mana\nSpecialties: Finisher, Burst\nBase Attributes (Lvl 1): HP=2270 (+160.0/lvl), Phys Atk=145 (+14.5/lvl), Phys Def=17, Magic Def=15, Move Speed=240\nCurrent Meta Tier: Tier D\nPro Tournament Stats: Win Rate=0.4857, Contest Rate=0.7544, Category=HIGH_CONTEST\nKey Counters: Claude (58.3%); Brody (57.1%); Mathilda (71.4%); Arlott (66.7%)\nKey Synergies: Valentina (55.6%); Terizla (57.1%); Baxia (50.0%); Paquito (60.0%)\n"
+}

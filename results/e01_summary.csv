@@ -1,0 +1,4 @@
+feature_set,mean_accuracy,std_accuracy,mean_f1,std_f1,mean_roc_auc,std_roc_auc,mean_log_loss,std_log_loss,mean_brier,std_brier
+SET_B,0.5697,0.1686,0.5512,0.1666,0.5951,0.1655,0.6498,0.1006,0.2284,0.0467
+SET_A,0.5323,0.1763,0.5094,0.1717,0.5827,0.1616,0.6629,0.0942,0.2344,0.043
+SET_C,0.5182,0.06,0.498,0.054,0.5379,0.0567,0.6936,0.0168,0.2495,0.0085

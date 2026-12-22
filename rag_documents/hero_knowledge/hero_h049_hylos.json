@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "source": "hero_meta.csv",
+    "patch": "2.1.88",
+    "date": "2026-08-20",
+    "hero": "Hylos",
+    "source_type": "structured_feature_store",
+    "document_type": "hero_knowledge",
+    "role": "Tank",
+    "tier": "C"
+  },
+  "document_id": "hero_kb_h049",
+  "title": "Hero Knowledge Profile: Hylos",
+  "text": "Hero: Hylos (ID: h049)\nPrimary Role: Tank | Secondary: None\nRecommended Lane: Roam\nDamage Type: magic | Resource: mana\nSpecialties: Guard, Initiator\nBase Attributes (Lvl 1): HP=2709 (+302.21/lvl), Phys Atk=105 (+6.64/lvl), Phys Def=17, Magic Def=15, Move Speed=260\nCurrent Meta Tier: Tier C\nPro Tournament Stats: Win Rate=nan, Contest Rate=nan, Category=nan\nKey Counters: No hard counters recorded\nKey Synergies: No established synergies recorded\n"
+}

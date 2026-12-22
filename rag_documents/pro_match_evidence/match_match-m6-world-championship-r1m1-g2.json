@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.9.32",
+    "date": "2024-12-07",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "RED",
+    "tournament": "M6 World Championship",
+    "match_id": "match-m6-world-championship-r1m1-g2",
+    "season": "6",
+    "blue_team": "Selangor Red Giants",
+    "red_team": "Fnatic ONIC PH",
+    "blue_picks": "Hilda, Suyou, Valentina, Harith, Grock",
+    "red_picks": "Gatotkaca, Joy, Yve, Granger, Tigreal"
+  },
+  "document_id": "match_ev_match-m6-world-championship-r1m1-g2",
+  "title": "Match Evidence: match-m6-world-championship-r1m1-g2 (RED Win)",
+  "text": "Competitive Tournament Match Evidence: match-m6-world-championship-r1m1-g2\nTournament: M6 World Championship (Knockout Stage) | Format: BO3 (Game 2)\nDate: 2024-12-07 | Patch: 1.9.32\nDuration: 12:15 (735 seconds)\nBlue Side Team: Selangor Red Giants\n  - Blue Picks: Hilda, Suyou, Valentina, Harith, Grock\n  - Blue Bans : Luo Yi, Chou, Bruno, Edith, Khaleed\nRed Side Team: Fnatic ONIC PH\n  - Red Picks : Gatotkaca, Joy, Yve, Granger, Tigreal\n  - Red Bans  : Fanny, Zhuxin, Alpha, Hylos, Akai\nResult: RED Side Victory (Fnatic ONIC PH won)\nKey Observation: Fnatic ONIC PH won on RED side executing the draft [Gatotkaca, Joy, Yve, Granger, Tigreal].\n"
+}

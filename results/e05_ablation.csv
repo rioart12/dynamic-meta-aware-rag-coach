@@ -1,0 +1,5 @@
+configuration,description,temporal_filter,patch_filter,recency_weight,source_weight,precision@3,recall@3,mrr,future_leakage_rate
+CONFIG_A,Lexical Only (Static),No,No,0.0,0.0,0.1667,0.1667,0.3403,0.2917
+CONFIG_B,Lexical + Temporal Filter,Yes,No,0.0,0.0,0.1944,0.1944,0.3681,0.0
+CONFIG_C,Lexical + Temporal + Patch Filter,Yes,Yes,0.0,0.0,0.1944,0.1944,0.3681,0.0
+CONFIG_D,Full Proposed Dynamic RAG,Yes,Yes,0.25,0.15,0.2083,0.2083,0.3472,0.0

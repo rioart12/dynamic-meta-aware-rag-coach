@@ -1,0 +1,14 @@
+{
+  "metadata": {
+    "source": "mlbb_api/patches/1.8.30",
+    "patch": "1.8.30",
+    "date": "2023-11-07",
+    "hero": "Natan",
+    "source_type": "official_patch_notes",
+    "document_type": "patch_changes",
+    "change_type": "ADJUSTMENT"
+  },
+  "document_id": "patch_1.8.30_020_natan",
+  "title": "Patch 1.8.30 - Natan (ADJUSTMENT)",
+  "text": "Patch 1.8.30 Balance Adjustment for HERO: Natan\nRelease Date: 2023-11-07 | Season: 30\nAdjustment Type: ADJUSTMENT\nDeveloper Rationale / Summary: Natan relies heavily on his Ultimate to deal damage. We're going to reduce the cooldown of his Ultimate slightly.\nStat & Skill Detail Changes: Ultimate - Entropy? Cooldown: 38-28s → 34-26s\n"
+}

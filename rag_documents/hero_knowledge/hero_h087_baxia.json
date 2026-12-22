@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "source": "hero_meta.csv",
+    "patch": "2.1.88",
+    "date": "2026-08-20",
+    "hero": "Baxia",
+    "source_type": "structured_feature_store",
+    "document_type": "hero_knowledge",
+    "role": "Tank",
+    "tier": "D"
+  },
+  "document_id": "hero_kb_h087",
+  "title": "Hero Knowledge Profile: Baxia",
+  "text": "Hero: Baxia (ID: h087)\nPrimary Role: Tank | Secondary: None\nRecommended Lane: Jungle\nDamage Type: magic | Resource: mana\nSpecialties: Support, Damage\nBase Attributes (Lvl 1): HP=2769 (+193.0/lvl), Phys Atk=125 (+5.64/lvl), Phys Def=23, Magic Def=15, Move Speed=240\nCurrent Meta Tier: Tier D\nPro Tournament Stats: Win Rate=0.4, Contest Rate=0.5789, Category=MEDIUM_CONTEST\nKey Counters: Valentina (63.6%); Fredrinn (75.0%); Beatrix (66.7%); Edith (66.7%)\nKey Synergies: Novaria (75.0%); Paquito (50.0%); Mathilda (50.0%); Valentina (100.0%)\n"
+}

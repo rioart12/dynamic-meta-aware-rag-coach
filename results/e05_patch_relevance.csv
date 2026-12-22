@@ -1,0 +1,3 @@
+retrieval_method,K,same_patch_rate,preceding_patch_rate,older_historical_patch_rate,future_patch_rate,mean_evidence_age_days,median_evidence_age_days
+Static RAG,3,0.5556,0.0417,0.1389,0.2639,-119.1,0.0
+Dynamic RAG,3,0.9861,0.0139,0.0,0.0,2.3,0.0

@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "source": "hero_meta.csv",
+    "patch": "2.1.88",
+    "date": "2026-08-20",
+    "hero": "Julian",
+    "source_type": "structured_feature_store",
+    "document_type": "hero_knowledge",
+    "role": "Fighter",
+    "tier": "C"
+  },
+  "document_id": "hero_kb_h116",
+  "title": "Hero Knowledge Profile: Julian",
+  "text": "Hero: Julian (ID: h116)\nPrimary Role: Fighter | Secondary: Assassin\nRecommended Lane: Jungle\nDamage Type: magic | Resource: mana\nSpecialties: Chase, Magic Damage\nBase Attributes (Lvl 1): HP=2878 (+199.0/lvl), Phys Atk=128 (+9.21/lvl), Phys Def=24, Magic Def=15, Move Speed=262\nCurrent Meta Tier: Tier C\nPro Tournament Stats: Win Rate=nan, Contest Rate=nan, Category=nan\nKey Counters: No hard counters recorded\nKey Synergies: No established synergies recorded\n"
+}

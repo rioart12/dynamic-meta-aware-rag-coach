@@ -1,0 +1,120 @@
+{
+  "query_id": "RAG-Q06-01",
+  "query_type": "Meta Change Explanation",
+  "decision_date": "2026-08-20",
+  "decision_patch": "2.1.88",
+  "query_text": "Mengapa Guinevere mengalami penurunan drastis dari Tier S ke Tier C pada Patch 2.1.88",
+  "retrieval_method": "dynamic_meta_aware",
+  "evidence": [
+    {
+      "document_id": "drift_h080_guinevere",
+      "rank": 1,
+      "source": "meta_drift.csv",
+      "date": "2026-08-20",
+      "patch": "2.1.88",
+      "source_type": "derived_drift_analytics",
+      "document_type": "meta_drift",
+      "title": "Meta Drift Analysis: Guinevere (S -> C (-3))",
+      "text": "Meta Drift Report: Guinevere (Role: Fighter, Lane: nan)\nChronological Transition: Patch 1.8.44 -> Patch 2.1.88\nTier Evolution: S -> C (-3)\nContest Rate Shift: -80.00% (Pick Shift: -18.07%, Ban Shift: -61.93%)\nObserved Win Rate Shift: +0.00%\nDrift Magnitude Score: 50.0/100 | Classification: META_COLLAPSE\nCoaching Implication: Guinevere experienced a Meta Collapse. Priority in draft planning should be adjusted accordingly.\n"
+    },
+    {
+      "document_id": "drift_ba_hirara_hirara",
+      "rank": 2,
+      "source": "meta_drift.csv",
+      "date": "2026-08-20",
+      "patch": "2.1.88",
+      "source_type": "derived_drift_analytics",
+      "document_type": "meta_drift",
+      "title": "Meta Drift Analysis: Hirara (C -> S (+3))",
+      "text": "Meta Drift Report: Hirara (Role: Assassin, Lane: Jungle)\nChronological Transition: Patch 1.8.44 -> Patch 2.1.88\nTier Evolution: C -> S (+3)\nContest Rate Shift: +87.80% (Pick Shift: +78.00%, Ban Shift: +9.80%)\nObserved Win Rate Shift: +0.70%\nDrift Magnitude Score: 53.33/100 | Classification: META_SURGE\nCoaching Implication: Hirara experienced a Meta Surge. Priority in draft planning should be adjusted accordingly.\n"
+    },
+    {
+      "document_id": "drift_h070_belerick",
+      "rank": 3,
+      "source": "meta_drift.csv",
+      "date": "2026-08-20",
+      "patch": "2.1.88",
+      "source_type": "derived_drift_analytics",
+      "document_type": "meta_drift",
+      "title": "Meta Drift Analysis: Belerick (C -> S (+3))",
+      "text": "Meta Drift Report: Belerick (Role: Tank, Lane: Roam)\nChronological Transition: Patch 1.8.44 -> Patch 2.1.88\nTier Evolution: C -> S (+3)\nContest Rate Shift: +73.00% (Pick Shift: +57.50%, Ban Shift: +15.50%)\nObserved Win Rate Shift: +11.80%\nDrift Magnitude Score: 50.74/100 | Classification: META_SURGE\nCoaching Implication: Belerick experienced a Meta Surge. Priority in draft planning should be adjusted accordingly.\n"
+    },
+    {
+      "document_id": "drift_h075_kadita",
+      "rank": 4,
+      "source": "meta_drift.csv",
+      "date": "2026-08-20",
+      "patch": "2.1.88",
+      "source_type": "derived_drift_analytics",
+      "document_type": "meta_drift",
+      "title": "Meta Drift Analysis: Kadita (S -> C (-3))",
+      "text": "Meta Drift Report: Kadita (Role: Assassin, Lane: Mid)\nChronological Transition: Patch 1.8.44 -> Patch 2.1.88\nTier Evolution: S -> C (-3)\nContest Rate Shift: +2.46% (Pick Shift: +1.23%, Ban Shift: +1.23%)\nObserved Win Rate Shift: +0.00%\nDrift Magnitude Score: 18.98/100 | Classification: META_COLLAPSE\nCoaching Implication: Kadita experienced a Meta Collapse. Priority in draft planning should be adjusted accordingly.\n"
+    },
+    {
+      "document_id": "drift_h093_atlas",
+      "rank": 5,
+      "source": "meta_drift.csv",
+      "date": "2026-08-20",
+      "patch": "2.1.88",
+      "source_type": "derived_drift_analytics",
+      "document_type": "meta_drift",
+      "title": "Meta Drift Analysis: Atlas (C -> S (+3))",
+      "text": "Meta Drift Report: Atlas (Role: Tank, Lane: Roam)\nChronological Transition: Patch 1.8.44 -> Patch 2.1.88\nTier Evolution: C -> S (+3)\nContest Rate Shift: +13.90% (Pick Shift: +3.80%, Ban Shift: +10.10%)\nObserved Win Rate Shift: +4.30%\nDrift Magnitude Score: 24.85/100 | Classification: META_SURGE\nCoaching Implication: Atlas experienced a Meta Surge. Priority in draft planning should be adjusted accordingly.\n"
+    },
+    {
+      "document_id": "drift_h114_melissa",
+      "rank": 6,
+      "source": "meta_drift.csv",
+      "date": "2026-08-20",
+      "patch": "2.1.88",
+      "source_type": "derived_drift_analytics",
+      "document_type": "meta_drift",
+      "title": "Meta Drift Analysis: Melissa (C -> S (+3))",
+      "text": "Meta Drift Report: Melissa (Role: Marksman, Lane: Gold)\nChronological Transition: Patch 1.8.44 -> Patch 2.1.88\nTier Evolution: C -> S (+3)\nContest Rate Shift: +6.50% (Pick Shift: +5.80%, Ban Shift: +0.70%)\nObserved Win Rate Shift: +2.50%\nDrift Magnitude Score: 21.35/100 | Classification: META_SURGE\nCoaching Implication: Melissa experienced a Meta Surge. Priority in draft planning should be adjusted accordingly.\n"
+    },
+    {
+      "document_id": "hero_kb_h080",
+      "rank": 7,
+      "source": "hero_meta.csv",
+      "date": "2026-08-20",
+      "patch": "2.1.88",
+      "source_type": "structured_feature_store",
+      "document_type": "hero_knowledge",
+      "title": "Hero Knowledge Profile: Guinevere",
+      "text": "Hero: Guinevere (ID: h080)\nPrimary Role: Fighter | Secondary: None\nRecommended Lane: nan\nDamage Type: magic | Resource: none\nSpecialties: Burst, Magic Damage\nBase Attributes (Lvl 1): HP=2350 (+212.0/lvl), Phys Atk=126 (+9.21/lvl), Phys Def=18, Magic Def=15, Move Speed=260\nCurrent Meta Tier: Tier C\nPro Tournament Stats: Win Rate=0.4375, Contest Rate=1.0, Category=HIGH_CONTEST\nKey Counters: Nolan (100.0%); Terizla (100.0%); Wanwan (66.7%); Beatrix (100.0%)\nKey Synergies: Dyrroth (50.0%); Lylia (50.0%); Yve (100.0%); Arlott (50.0%)\n"
+    },
+    {
+      "document_id": "drift_h103_paquito",
+      "rank": 8,
+      "source": "meta_drift.csv",
+      "date": "2026-08-20",
+      "patch": "2.1.88",
+      "source_type": "derived_drift_analytics",
+      "document_type": "meta_drift",
+      "title": "Meta Drift Analysis: Paquito (S (Unchanged))",
+      "text": "Meta Drift Report: Paquito (Role: Fighter, Lane: nan)\nChronological Transition: Patch 1.8.44 -> Patch 2.1.88\nTier Evolution: S (Unchanged)\nContest Rate Shift: +59.31% (Pick Shift: +27.85%, Ban Shift: +31.46%)\nObserved Win Rate Shift: -10.87%\nDrift Magnitude Score: 26.98/100 | Classification: META_SURGE\nCoaching Implication: Paquito experienced a Meta Surge. Priority in draft planning should be adjusted accordingly.\n"
+    },
+    {
+      "document_id": "drift_h019_minotaur",
+      "rank": 9,
+      "source": "meta_drift.csv",
+      "date": "2026-08-20",
+      "patch": "2.1.88",
+      "source_type": "derived_drift_analytics",
+      "document_type": "meta_drift",
+      "title": "Meta Drift Analysis: Minotaur (S -> B (-2))",
+      "text": "Meta Drift Report: Minotaur (Role: Tank, Lane: Roam)\nChronological Transition: Patch 1.8.44 -> Patch 2.1.88\nTier Evolution: S -> B (-2)\nContest Rate Shift: -53.68% (Pick Shift: -11.05%, Ban Shift: -42.63%)\nObserved Win Rate Shift: +0.00%\nDrift Magnitude Score: 33.47/100 | Classification: META_COLLAPSE\nCoaching Implication: Minotaur experienced a Meta Collapse. Priority in draft planning should be adjusted accordingly.\n"
+    },
+    {
+      "document_id": "drift_h034_estes",
+      "rank": 10,
+      "source": "meta_drift.csv",
+      "date": "2026-08-20",
+      "patch": "2.1.88",
+      "source_type": "derived_drift_analytics",
+      "document_type": "meta_drift",
+      "title": "Meta Drift Analysis: Estes (S -> B (-2))",
+      "text": "Meta Drift Report: Estes (Role: Support, Lane: Roam)\nChronological Transition: Patch 1.8.44 -> Patch 2.1.88\nTier Evolution: S -> B (-2)\nContest Rate Shift: +52.93% (Pick Shift: +1.14%, Ban Shift: +51.79%)\nObserved Win Rate Shift: -12.97%\nDrift Magnitude Score: 37.06/100 | Classification: META_SURGE\nCoaching Implication: Estes experienced a Meta Surge. Priority in draft planning should be adjusted accordingly.\n"
+    }
+  ]
+}

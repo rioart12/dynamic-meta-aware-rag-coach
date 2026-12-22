@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.7.44",
+    "date": "2023-01-13",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "BLUE",
+    "tournament": "M4 World Championship",
+    "match_id": "match-m4-world-championship-r6m1-g3",
+    "season": "4",
+    "blue_team": "ECHO",
+    "red_team": "Blacklist International",
+    "blue_picks": "Joy, Fredrinn, Faramis, Karrie, Lolita",
+    "red_picks": "Gloo, Kaja, Lunox, Beatrix, Estes"
+  },
+  "document_id": "match_ev_match-m4-world-championship-r6m1-g3",
+  "title": "Match Evidence: match-m4-world-championship-r6m1-g3 (BLUE Win)",
+  "text": "Competitive Tournament Match Evidence: match-m4-world-championship-r6m1-g3\nTournament: M4 World Championship (Knockout Stage) | Format: BO5 (Game 3)\nDate: 2023-01-13 | Patch: 1.7.44\nDuration: 18:38 (1118 seconds)\nBlue Side Team: ECHO\n  - Blue Picks: Joy, Fredrinn, Faramis, Karrie, Lolita\n  - Blue Bans : Benedetta, Pharsa, Diggie, Xavier, Valentina\nRed Side Team: Blacklist International\n  - Red Picks : Gloo, Kaja, Lunox, Beatrix, Estes\n  - Red Bans  : Wanwan, Yve, Chou, Franco, Valir\nResult: BLUE Side Victory (ECHO won)\nKey Observation: ECHO won on BLUE side executing the draft [Joy, Fredrinn, Faramis, Karrie, Lolita].\n"
+}

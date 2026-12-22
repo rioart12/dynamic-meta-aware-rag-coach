@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "source": "hero_meta.csv",
+    "patch": "2.1.88",
+    "date": "2026-08-20",
+    "hero": "Harley",
+    "source_type": "structured_feature_store",
+    "document_type": "hero_knowledge",
+    "role": "Assassin",
+    "tier": "B"
+  },
+  "document_id": "hero_kb_h042",
+  "title": "Hero Knowledge Profile: Harley",
+  "text": "Hero: Harley (ID: h042)\nPrimary Role: Assassin | Secondary: Mage\nRecommended Lane: Mid\nDamage Type: magic | Resource: mana\nSpecialties: Burst, Poke\nBase Attributes (Lvl 1): HP=2501 (+132.5/lvl), Phys Atk=114 (+6.21/lvl), Phys Def=19, Magic Def=15, Move Speed=240\nCurrent Meta Tier: Tier B\nPro Tournament Stats: Win Rate=nan, Contest Rate=nan, Category=nan\nKey Counters: No hard counters recorded\nKey Synergies: No established synergies recorded\n"
+}

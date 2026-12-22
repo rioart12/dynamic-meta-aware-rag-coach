@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "source": "hero_meta.csv",
+    "patch": "2.1.88",
+    "date": "2026-08-20",
+    "hero": "Guinevere",
+    "source_type": "structured_feature_store",
+    "document_type": "hero_knowledge",
+    "role": "Fighter",
+    "tier": "C"
+  },
+  "document_id": "hero_kb_h080",
+  "title": "Hero Knowledge Profile: Guinevere",
+  "text": "Hero: Guinevere (ID: h080)\nPrimary Role: Fighter | Secondary: None\nRecommended Lane: nan\nDamage Type: magic | Resource: none\nSpecialties: Burst, Magic Damage\nBase Attributes (Lvl 1): HP=2350 (+212.0/lvl), Phys Atk=126 (+9.21/lvl), Phys Def=18, Magic Def=15, Move Speed=260\nCurrent Meta Tier: Tier C\nPro Tournament Stats: Win Rate=0.4375, Contest Rate=1.0, Category=HIGH_CONTEST\nKey Counters: Nolan (100.0%); Terizla (100.0%); Wanwan (66.7%); Beatrix (100.0%)\nKey Synergies: Dyrroth (50.0%); Lylia (50.0%); Yve (100.0%); Arlott (50.0%)\n"
+}

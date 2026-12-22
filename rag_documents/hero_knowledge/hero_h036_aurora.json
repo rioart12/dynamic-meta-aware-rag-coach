@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "source": "hero_meta.csv",
+    "patch": "2.1.88",
+    "date": "2026-08-20",
+    "hero": "Aurora",
+    "source_type": "structured_feature_store",
+    "document_type": "hero_knowledge",
+    "role": "Mage",
+    "tier": "C"
+  },
+  "document_id": "hero_kb_h036",
+  "title": "Hero Knowledge Profile: Aurora",
+  "text": "Hero: Aurora (ID: h036)\nPrimary Role: Mage | Secondary: None\nRecommended Lane: Mid\nDamage Type: magic | Resource: mana\nSpecialties: Crowd Control, Poke\nBase Attributes (Lvl 1): HP=2380 (+151.14/lvl), Phys Atk=110 (+8.21/lvl), Phys Def=17, Magic Def=15, Move Speed=250\nCurrent Meta Tier: Tier C\nPro Tournament Stats: Win Rate=nan, Contest Rate=nan, Category=nan\nKey Counters: No hard counters recorded\nKey Synergies: No established synergies recorded\n"
+}

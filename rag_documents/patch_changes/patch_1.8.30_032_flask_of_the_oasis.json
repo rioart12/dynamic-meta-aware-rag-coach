@@ -1,0 +1,14 @@
+{
+  "metadata": {
+    "source": "mlbb_api/patches/1.8.30",
+    "patch": "1.8.30",
+    "date": "2023-11-07",
+    "hero": "EQUIPMENT",
+    "source_type": "official_patch_notes",
+    "document_type": "patch_changes",
+    "change_type": "NERF"
+  },
+  "document_id": "patch_1.8.30_032_flask_of_the_oasis",
+  "title": "Patch 1.8.30 - Flask of the Oasis (NERF)",
+  "text": "Patch 1.8.30 Balance Adjustment for EQUIPMENT: Flask of the Oasis\nRelease Date: 2023-11-07 | Season: 30\nAdjustment Type: NERF\nDeveloper Rationale / Summary: Flask of the Oasis allowed some Support heroes to better protect their teammates, but it also made it difficult for some Assassin heroes to kill their targets. So we're nerfing the shield in the early to mid game while maintaining its power in the late game to give Assassin heroes a better chance.\nStat & Skill Detail Changes: Unique Passive - Blessing Shield: 660-1500 → 100-1500\n"
+}

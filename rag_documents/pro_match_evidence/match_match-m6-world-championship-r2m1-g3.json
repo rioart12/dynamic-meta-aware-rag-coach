@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.9.32",
+    "date": "2024-12-08",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "BLUE",
+    "tournament": "M6 World Championship",
+    "match_id": "match-m6-world-championship-r2m1-g3",
+    "season": "6",
+    "blue_team": "Falcon Esports",
+    "red_team": "Fnatic ONIC PH",
+    "blue_picks": "Phoveus, Fredrinn, Pharsa, Bruno, Mathilda",
+    "red_picks": "Yu Zhong, Joy, Vexana, Moskov, Khaleed"
+  },
+  "document_id": "match_ev_match-m6-world-championship-r2m1-g3",
+  "title": "Match Evidence: match-m6-world-championship-r2m1-g3 (BLUE Win)",
+  "text": "Competitive Tournament Match Evidence: match-m6-world-championship-r2m1-g3\nTournament: M6 World Championship (Knockout Stage) | Format: BO5 (Game 3)\nDate: 2024-12-08 | Patch: 1.9.32\nDuration: 11:44 (704 seconds)\nBlue Side Team: Falcon Esports\n  - Blue Picks: Phoveus, Fredrinn, Pharsa, Bruno, Mathilda\n  - Blue Bans : Luo Yi, Chou, Granger, Beatrix, Layla\nRed Side Team: Fnatic ONIC PH\n  - Red Picks : Yu Zhong, Joy, Vexana, Moskov, Khaleed\n  - Red Bans  : Fanny, Zhuxin, Hylos, Cici, Faramis\nResult: BLUE Side Victory (Falcon Esports won)\nKey Observation: Falcon Esports won on BLUE side executing the draft [Phoveus, Fredrinn, Pharsa, Bruno, Mathilda].\n"
+}

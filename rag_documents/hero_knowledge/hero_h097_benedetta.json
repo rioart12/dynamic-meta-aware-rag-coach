@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "source": "hero_meta.csv",
+    "patch": "2.1.88",
+    "date": "2026-08-20",
+    "hero": "Benedetta",
+    "source_type": "structured_feature_store",
+    "document_type": "hero_knowledge",
+    "role": "Fighter",
+    "tier": "D"
+  },
+  "document_id": "hero_kb_h097",
+  "title": "Hero Knowledge Profile: Benedetta",
+  "text": "Hero: Benedetta (ID: h097)\nPrimary Role: Fighter | Secondary: Assassin\nRecommended Lane: nan\nDamage Type: physical | Resource: mana\nSpecialties: Chase, Burst\nBase Attributes (Lvl 1): HP=2569 (+163.0/lvl), Phys Atk=113 (+10.21/lvl), Phys Def=18, Magic Def=15, Move Speed=255\nCurrent Meta Tier: Tier D\nPro Tournament Stats: Win Rate=0.5, Contest Rate=0.0702, Category=LOW_CONTEST\nKey Counters: Khaleed (100.0%)\nKey Synergies: Nolan (100.0%)\n"
+}

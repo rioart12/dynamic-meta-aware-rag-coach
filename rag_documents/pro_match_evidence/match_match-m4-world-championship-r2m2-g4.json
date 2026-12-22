@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.7.44",
+    "date": "2023-01-07",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "RED",
+    "tournament": "M4 World Championship",
+    "match_id": "match-m4-world-championship-r2m2-g4",
+    "season": "4",
+    "blue_team": "ECHO",
+    "red_team": "team haq",
+    "blue_picks": "Yz, Yss, Yve, Harith, Ruby",
+    "red_picks": "Phoveus, Ling, Valentina, Claude, Chou"
+  },
+  "document_id": "match_ev_match-m4-world-championship-r2m2-g4",
+  "title": "Match Evidence: match-m4-world-championship-r2m2-g4 (RED Win)",
+  "text": "Competitive Tournament Match Evidence: match-m4-world-championship-r2m2-g4\nTournament: M4 World Championship (Knockout Stage) | Format: BO5 (Game 4)\nDate: 2023-01-07 | Patch: 1.7.44\nDuration: 18:20 (1100 seconds)\nBlue Side Team: ECHO\n  - Blue Picks: Yz, Yss, Yve, Harith, Ruby\n  - Blue Bans : Kaja, Gloo, Joy, Hilda, Hayabusa\nRed Side Team: team haq\n  - Red Picks : Phoveus, Ling, Valentina, Claude, Chou\n  - Red Bans  : Karrie, Wanwan, Grock, Martis, Khufra\nResult: RED Side Victory (team haq won)\nKey Observation: team haq won on RED side executing the draft [Phoveus, Ling, Valentina, Claude, Chou].\n"
+}

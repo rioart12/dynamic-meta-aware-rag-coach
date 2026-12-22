@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "source": "meta_drift.csv",
+    "patch": "2.1.88",
+    "date": "2026-08-20",
+    "hero": "Leomord",
+    "source_type": "derived_drift_analytics",
+    "document_type": "meta_drift",
+    "shift_category": "META_COLLAPSE",
+    "tier_step_delta": -2
+  },
+  "document_id": "drift_h067_leomord",
+  "title": "Meta Drift Analysis: Leomord (B -> D (-2))",
+  "text": "Meta Drift Report: Leomord (Role: Fighter, Lane: Jungle)\nChronological Transition: Patch 1.8.44 -> Patch 2.1.88\nTier Evolution: B -> D (-2)\nContest Rate Shift: +14.74% (Pick Shift: +6.49%, Ban Shift: +8.25%)\nObserved Win Rate Shift: +0.00%\nDrift Magnitude Score: 17.9/100 | Classification: META_COLLAPSE\nCoaching Implication: Leomord experienced a Meta Collapse. Priority in draft planning should be adjusted accordingly.\n"
+}

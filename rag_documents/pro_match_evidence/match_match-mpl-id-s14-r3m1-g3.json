@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.9.20",
+    "date": "2024-10-25",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "BLUE",
+    "tournament": "MPL Indonesia Season 14",
+    "match_id": "match-mpl-id-s14-r3m1-g3",
+    "season": "14",
+    "blue_team": "rrq hoshi",
+    "red_team": "team liquid id",
+    "blue_picks": "Terizla, Suyou, Yve, Claude, Edith",
+    "red_picks": "Phoveus, Nolan, Zhuxin, Harith, Grock"
+  },
+  "document_id": "match_ev_match-mpl-id-s14-r3m1-g3",
+  "title": "Match Evidence: match-mpl-id-s14-r3m1-g3 (BLUE Win)",
+  "text": "Competitive Tournament Match Evidence: match-mpl-id-s14-r3m1-g3\nTournament: MPL Indonesia Season 14 (Playoffs) | Format: BO5 (Game 3)\nDate: 2024-10-25 | Patch: 1.9.20\nDuration: 15:07 (907 seconds)\nBlue Side Team: rrq hoshi\n  - Blue Picks: Terizla, Suyou, Yve, Claude, Edith\n  - Blue Bans : Fanny, Angela, Chou, Hylos, Gatotkaca\nRed Side Team: team liquid id\n  - Red Picks : Phoveus, Nolan, Zhuxin, Harith, Grock\n  - Red Bans  : Chip, Mathilda, Natan, Franco, Tigreal\nResult: BLUE Side Victory (rrq hoshi won)\nKey Observation: rrq hoshi won on BLUE side executing the draft [Terizla, Suyou, Yve, Claude, Edith].\n"
+}

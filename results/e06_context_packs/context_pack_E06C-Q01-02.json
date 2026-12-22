@@ -1,0 +1,44 @@
+{
+  "query_id": "E06C-Q01-02",
+  "sub_experiment": "E06-C_Terminology_Drift",
+  "query_type": "Draft Recommendation",
+  "query_date": "2023-01-14",
+  "target_patch": "1.7.44",
+  "query_text": "First pick priority hero copy ulti Valentina buat gameplay fleksibel di knockout M4",
+  "retrieval_method": "dynamic_meta_aware",
+  "evidence": [
+    {
+      "document_id": "match_ev_match-m4-world-championship-r5m1-g2",
+      "rank": 1,
+      "score": 0.9961,
+      "source": "matches_extended.csv",
+      "date": "2023-01-14",
+      "patch": "1.7.44",
+      "source_type": "esports_match_record",
+      "title": "Match Evidence: match-m4-world-championship-r5m1-g2 (RED Win)",
+      "text": "Competitive Tournament Match Evidence: match-m4-world-championship-r5m1-g2\nTournament: M4 World Championship (Knockout Stage) | Format: BO5 (Game 2)\nDate: 2023-01-14 | Patch: 1.7.44\nDuration: 14:23 (863 seconds)\nBlue Side Team: onic esports\n  - Blue Picks: Grock, Fanny, Faramis, Beatrix, Jawhead\n  - Blue Bans : Joy, Gloo, Yve, Hayabusa, Yz\nRed Side Team: rrq hoshi\n  - Red Picks : Terizla, Baxia, Valentina, Karrie, Hilda\n  - Red Bans  : Wanwan, Fredrinn, Kaja, Chou, Lolita\nResult: RED Side Victory (rrq hoshi won)\nKey Observation: rrq hoshi won on RED side executing the draft [Terizla, Baxia, Valentina, Karrie, Hilda].\n"
+    },
+    {
+      "document_id": "match_ev_match-m4-world-championship-r4m4-g1",
+      "rank": 2,
+      "score": 0.9959,
+      "source": "matches_extended.csv",
+      "date": "2023-01-13",
+      "patch": "1.7.44",
+      "source_type": "esports_match_record",
+      "title": "Match Evidence: match-m4-world-championship-r4m4-g1 (RED Win)",
+      "text": "Competitive Tournament Match Evidence: match-m4-world-championship-r4m4-g1\nTournament: M4 World Championship (Knockout Stage) | Format: BO5 (Game 1)\nDate: 2023-01-13 | Patch: 1.7.44\nDuration: 24:33 (1473 seconds)\nBlue Side Team: ONIC\n  - Blue Picks: Benedetta, Karina, Yve, Moskov, Grock\n  - Blue Bans : Lolita, Fredrinn, Joy, Mathilda, Lylia\nRed Side Team: The Valley\n  - Red Picks : Gloo, Barats, Valentina, Karrie, Khufra\n  - Red Bans  : Fanny, Hayabusa, Wanwan, Lesley, Kaja\nResult: RED Side Victory (The Valley won)\nKey Observation: The Valley won on RED side executing the draft [Gloo, Barats, Valentina, Karrie, Khufra].\n"
+    },
+    {
+      "document_id": "match_ev_match-m4-world-championship-r6m1-g4",
+      "rank": 3,
+      "score": 0.9959,
+      "source": "matches_extended.csv",
+      "date": "2023-01-13",
+      "patch": "1.7.44",
+      "source_type": "esports_match_record",
+      "title": "Match Evidence: match-m4-world-championship-r6m1-g4 (BLUE Win)",
+      "text": "Competitive Tournament Match Evidence: match-m4-world-championship-r6m1-g4\nTournament: M4 World Championship (Knockout Stage) | Format: BO5 (Game 4)\nDate: 2023-01-13 | Patch: 1.7.44\nDuration: 16:06 (966 seconds)\nBlue Side Team: Blacklist International\n  - Blue Picks: Lapu-Lapu, Barats, Valentina, Karrie, Lolita\n  - Blue Bans : Chou, Fredrinn, Kaja, Franco, Ruby\nRed Side Team: ECHO\n  - Red Picks : Yz, Ling, Yve, Harith, Grock\n  - Red Bans  : Wanwan, Benedetta, Pharsa, Gloo, Joy\nResult: BLUE Side Victory (Blacklist International won)\nKey Observation: Blacklist International won on BLUE side executing the draft [Lapu-Lapu, Barats, Valentina, Karrie, Lolita].\n"
+    }
+  ]
+}

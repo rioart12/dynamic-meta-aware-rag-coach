@@ -1,0 +1,14 @@
+{
+  "metadata": {
+    "source": "mlbb_api/patches/1.8.30",
+    "patch": "1.8.30",
+    "date": "2023-11-07",
+    "hero": "Harith",
+    "source_type": "official_patch_notes",
+    "document_type": "patch_changes",
+    "change_type": "ADJUSTMENT"
+  },
+  "document_id": "patch_1.8.30_009_harith",
+  "title": "Patch 1.8.30 - Harith (ADJUSTMENT)",
+  "text": "Patch 1.8.30 Balance Adjustment for HERO: Harith\nRelease Date: 2023-11-07 | Season: 30\nAdjustment Type: ADJUSTMENT\nDeveloper Rationale / Summary: Experimental adjustments: Harith's Passive does not work well against the high level CCs. So, we've changed it to enhance Harith's survivability.\nStat & Skill Detail Changes: Passive - Key Insight Revamped Effect: According to the number of nearby enemy heroes, Harith gains up to 45% Resilience → up to 35% Hybrid Lifesteal. Ultimate - {{ai|Harith|Zaman Fo\n"
+}

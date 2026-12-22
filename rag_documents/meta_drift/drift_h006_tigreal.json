@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "source": "meta_drift.csv",
+    "patch": "2.1.88",
+    "date": "2026-08-20",
+    "hero": "Tigreal",
+    "source_type": "derived_drift_analytics",
+    "document_type": "meta_drift",
+    "shift_category": "META_COLLAPSE",
+    "tier_step_delta": 1
+  },
+  "document_id": "drift_h006_tigreal",
+  "title": "Meta Drift Analysis: Tigreal (C -> B (+1))",
+  "text": "Meta Drift Report: Tigreal (Role: Tank, Lane: Roam)\nChronological Transition: Patch 1.8.44 -> Patch 2.1.88\nTier Evolution: C -> B (+1)\nContest Rate Shift: -30.88% (Pick Shift: -16.32%, Ban Shift: -14.56%)\nObserved Win Rate Shift: +0.00%\nDrift Magnitude Score: 18.35/100 | Classification: META_COLLAPSE\nCoaching Implication: Tigreal experienced a Meta Collapse. Priority in draft planning should be adjusted accordingly.\n"
+}

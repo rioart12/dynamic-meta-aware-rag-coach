@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "source": "hero_meta.csv",
+    "patch": "2.1.88",
+    "date": "2026-08-20",
+    "hero": "Wanwan",
+    "source_type": "structured_feature_store",
+    "document_type": "hero_knowledge",
+    "role": "Marksman",
+    "tier": "D"
+  },
+  "document_id": "hero_kb_h089",
+  "title": "Hero Knowledge Profile: Wanwan",
+  "text": "Hero: Wanwan (ID: h089)\nPrimary Role: Marksman | Secondary: None\nRecommended Lane: Gold\nDamage Type: physical | Resource: mana\nSpecialties: Finisher, Burst\nBase Attributes (Lvl 1): HP=2540 (+133.5/lvl), Phys Atk=95 (+10.5/lvl), Phys Def=15, Magic Def=15, Move Speed=245\nCurrent Meta Tier: Tier D\nPro Tournament Stats: Win Rate=0.7143, Contest Rate=0.9298, Category=HIGH_CONTEST\nKey Counters: Phoveus (100.0%)\nKey Synergies: Valentina (66.7%); Fredrinn (66.7%); Novaria (66.7%); Paquito (100.0%)\n"
+}

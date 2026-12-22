@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "source": "meta_drift.csv",
+    "patch": "2.1.88",
+    "date": "2026-08-20",
+    "hero": "Arlott",
+    "source_type": "derived_drift_analytics",
+    "document_type": "meta_drift",
+    "shift_category": "META_COLLAPSE",
+    "tier_step_delta": 0
+  },
+  "document_id": "drift_h120_arlott",
+  "title": "Meta Drift Analysis: Arlott (C (Unchanged))",
+  "text": "Meta Drift Report: Arlott (Role: Fighter, Lane: nan)\nChronological Transition: Patch 1.8.44 -> Patch 2.1.88\nTier Evolution: C (Unchanged)\nContest Rate Shift: -37.89% (Pick Shift: -26.84%, Ban Shift: -11.05%)\nObserved Win Rate Shift: +0.00%\nDrift Magnitude Score: 15.16/100 | Classification: META_COLLAPSE\nCoaching Implication: Arlott experienced a Meta Collapse. Priority in draft planning should be adjusted accordingly.\n"
+}

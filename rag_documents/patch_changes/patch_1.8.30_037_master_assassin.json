@@ -1,0 +1,14 @@
+{
+  "metadata": {
+    "source": "mlbb_api/patches/1.8.30",
+    "patch": "1.8.30",
+    "date": "2023-11-07",
+    "hero": "EQUIPMENT",
+    "source_type": "official_patch_notes",
+    "document_type": "patch_changes",
+    "change_type": "ADJUSTMENT"
+  },
+  "document_id": "patch_1.8.30_037_master_assassin",
+  "title": "Patch 1.8.30 - Master Assassin (ADJUSTMENT)",
+  "text": "Patch 1.8.30 Balance Adjustment for EQUIPMENT: Master Assassin\nRelease Date: 2023-11-07 | Season: 30\nAdjustment Type: ADJUSTMENT\nDeveloper Rationale / Summary: nan\nStat & Skill Detail Changes: Damage Increase 5% → 7%\n"
+}

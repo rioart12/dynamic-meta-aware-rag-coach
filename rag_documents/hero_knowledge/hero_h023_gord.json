@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "source": "hero_meta.csv",
+    "patch": "2.1.88",
+    "date": "2026-08-20",
+    "hero": "Gord",
+    "source_type": "structured_feature_store",
+    "document_type": "hero_knowledge",
+    "role": "Mage",
+    "tier": "C"
+  },
+  "document_id": "hero_kb_h023",
+  "title": "Hero Knowledge Profile: Gord",
+  "text": "Hero: Gord (ID: h023)\nPrimary Role: Mage | Secondary: None\nRecommended Lane: Mid\nDamage Type: magic | Resource: mana\nSpecialties: Poke, Burst\nBase Attributes (Lvl 1): HP=2478 (+175.0/lvl), Phys Atk=110 (+6.14/lvl), Phys Def=13, Magic Def=15, Move Speed=240\nCurrent Meta Tier: Tier C\nPro Tournament Stats: Win Rate=1.0, Contest Rate=0.1228, Category=LOW_CONTEST\nKey Counters: No hard counters recorded\nKey Synergies: Fredrinn (100.0%); Wanwan (100.0%); Terizla (100.0%); Dyrroth (100.0%)\n"
+}

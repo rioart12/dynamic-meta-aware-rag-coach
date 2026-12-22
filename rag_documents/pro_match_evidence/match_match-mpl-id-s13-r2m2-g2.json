@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.8.84",
+    "date": "2024-06-09",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "RED",
+    "tournament": "MPL Indonesia Season 13",
+    "match_id": "match-mpl-id-s13-r2m2-g2",
+    "season": "13",
+    "blue_team": "btr",
+    "red_team": "evos",
+    "blue_picks": "Paquito, Roger, Pharsa, Natan, Chip",
+    "red_picks": "Terizla, Fredrinn, Valentina, Claude, Edith"
+  },
+  "document_id": "match_ev_match-mpl-id-s13-r2m2-g2",
+  "title": "Match Evidence: match-mpl-id-s13-r2m2-g2 (RED Win)",
+  "text": "Competitive Tournament Match Evidence: match-mpl-id-s13-r2m2-g2\nTournament: MPL Indonesia Season 13 (Playoffs) | Format: BO5 (Game 2)\nDate: 2024-06-09 | Patch: 1.8.84\nDuration: 14:52 (892 seconds)\nBlue Side Team: btr\n  - Blue Picks: Paquito, Roger, Pharsa, Natan, Chip\n  - Blue Bans : X.Borg, Luo Yi, Angela, Carmilla, Yu Zhong\nRed Side Team: evos\n  - Red Picks : Terizla, Fredrinn, Valentina, Claude, Edith\n  - Red Bans  : Moskov, Mathilda, Harith, Baxia, Barats\nResult: RED Side Victory (evos won)\nKey Observation: evos won on RED side executing the draft [Terizla, Fredrinn, Valentina, Claude, Edith].\n"
+}

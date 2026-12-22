@@ -1,0 +1,14 @@
+{
+  "metadata": {
+    "source": "mlbb_api/patches/1.8.30",
+    "patch": "1.8.30",
+    "date": "2023-11-07",
+    "hero": "Mathilda",
+    "source_type": "official_patch_notes",
+    "document_type": "patch_changes",
+    "change_type": "ADJUSTMENT"
+  },
+  "document_id": "patch_1.8.30_024_mathilda",
+  "title": "Patch 1.8.30 - Mathilda (ADJUSTMENT)",
+  "text": "Patch 1.8.30 Balance Adjustment for HERO: Mathilda\nRelease Date: 2023-11-07 | Season: 30\nAdjustment Type: ADJUSTMENT\nDeveloper Rationale / Summary: Mathilda's Ultimate now has more potential with the new 2nd strike option. We hope to give her opponent more ways to counter it.\nStat & Skill Detail Changes: Skill 2 - Guiding Wind Cooldown: 12-11s → 13.5-11s Ultimate - Circling Eagle Slow Effect: 35% → 15%\n"
+}

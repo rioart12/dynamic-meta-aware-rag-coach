@@ -1,0 +1,10 @@
+{
+  "manifest_name": "MLBB Dynamic RAG Document Corpus",
+  "total_documents": 700,
+  "categories": {
+    "hero_knowledge": 133,
+    "patch_changes": 148,
+    "meta_drift": 133,
+    "pro_match_evidence": 286
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.8.44",
+    "date": "2023-12-17",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "BLUE",
+    "tournament": "M5 World Championship",
+    "match_id": "match-m5-ko-14-g2",
+    "season": "5",
+    "blue_team": "Onic",
+    "red_team": "Ap.Bren",
+    "blue_picks": "Terizla, Joy, Gord, Claude, Ruby",
+    "red_picks": "Paquito, Martis, Valentina, Bruno, Tigreal"
+  },
+  "document_id": "match_ev_match-m5-ko-14-g2",
+  "title": "Match Evidence: match-m5-ko-14-g2 (BLUE Win)",
+  "text": "Competitive Tournament Match Evidence: match-m5-ko-14-g2\nTournament: M5 World Championship (Knockout Stage) | Format: BO7 (Game 2)\nDate: 2023-12-17 | Patch: 1.8.44\nDuration: 22:48 (1368 seconds)\nBlue Side Team: Onic\n  - Blue Picks: Terizla, Joy, Gord, Claude, Ruby\n  - Blue Bans : Faramis, Mathilda, Wanwan, Baxia, Fredrinn\nRed Side Team: Ap.Bren\n  - Red Picks : Paquito, Martis, Valentina, Bruno, Tigreal\n  - Red Bans  : Kaja, Nolan, Guinevere, Lylia, Kadita\nResult: BLUE Side Victory (Onic won)\nKey Observation: Onic won on BLUE side executing the draft [Terizla, Joy, Gord, Claude, Ruby].\n"
+}

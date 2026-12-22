@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.8.44",
+    "date": "2023-12-16",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "RED",
+    "tournament": "M5 World Championship",
+    "match_id": "match-m5-ko-13-g3",
+    "season": "5",
+    "blue_team": "Blck",
+    "red_team": "Ap.Bren",
+    "blue_picks": "Paquito, Fredrinn, Valentina, Beatrix, Estes",
+    "red_picks": "Gloo, Martis, Faramis, Brody, Mathilda"
+  },
+  "document_id": "match_ev_match-m5-ko-13-g3",
+  "title": "Match Evidence: match-m5-ko-13-g3 (RED Win)",
+  "text": "Competitive Tournament Match Evidence: match-m5-ko-13-g3\nTournament: M5 World Championship (Knockout Stage) | Format: BO5 (Game 3)\nDate: 2023-12-16 | Patch: 1.8.44\nDuration: 18:21 (1101 seconds)\nBlue Side Team: Blck\n  - Blue Picks: Paquito, Fredrinn, Valentina, Beatrix, Estes\n  - Blue Bans : Nolan, Joy, Fanny, Ixia, Wanwan\nRed Side Team: Ap.Bren\n  - Red Picks : Gloo, Martis, Faramis, Brody, Mathilda\n  - Red Bans  : Baxia, Guinevere, Akai, Khaleed, Bruno\nResult: RED Side Victory (Ap.Bren won)\nKey Observation: Ap.Bren won on RED side executing the draft [Gloo, Martis, Faramis, Brody, Mathilda].\n"
+}

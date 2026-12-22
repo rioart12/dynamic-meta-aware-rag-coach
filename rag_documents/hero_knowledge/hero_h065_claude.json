@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "source": "hero_meta.csv",
+    "patch": "2.1.88",
+    "date": "2026-08-20",
+    "hero": "Claude",
+    "source_type": "structured_feature_store",
+    "document_type": "hero_knowledge",
+    "role": "Marksman",
+    "tier": "A"
+  },
+  "document_id": "hero_kb_h065",
+  "title": "Hero Knowledge Profile: Claude",
+  "text": "Hero: Claude (ID: h065)\nPrimary Role: Marksman | Secondary: None\nRecommended Lane: Gold\nDamage Type: physical | Resource: mana\nSpecialties: Burst, Chase\nBase Attributes (Lvl 1): HP=2370 (+127.5/lvl), Phys Atk=97 (+7.0/lvl), Phys Def=14, Magic Def=15, Move Speed=240\nCurrent Meta Tier: Tier A\nPro Tournament Stats: Win Rate=0.4138, Contest Rate=0.7018, Category=MEDIUM_CONTEST\nKey Counters: Wanwan (72.7%); Faramis (71.4%); Novaria (71.4%); Khaleed (66.7%)\nKey Synergies: Valentina (53.8%); Guinevere (60.0%); Dyrroth (50.0%); Fredrinn (50.0%)\n"
+}

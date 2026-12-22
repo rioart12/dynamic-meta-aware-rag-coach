@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.8.20",
+    "date": "2023-10-15",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "BLUE",
+    "tournament": "MPL Indonesia Season 12",
+    "match_id": "match-mpl-id-s12-r1m2-g3",
+    "season": "12",
+    "blue_team": "btr",
+    "red_team": "rebellion zion",
+    "blue_picks": "Paquito, Akai, Kadita, Irithel, Grock",
+    "red_picks": "Edith, Fredrinn, Novaria, Bruno, Franco"
+  },
+  "document_id": "match_ev_match-mpl-id-s12-r1m2-g3",
+  "title": "Match Evidence: match-mpl-id-s12-r1m2-g3 (BLUE Win)",
+  "text": "Competitive Tournament Match Evidence: match-mpl-id-s12-r1m2-g3\nTournament: MPL Indonesia Season 12 (Playoffs) | Format: BO3 (Game 3)\nDate: 2023-10-15 | Patch: 1.8.20\nDuration: 17:33 (1053 seconds)\nBlue Side Team: btr\n  - Blue Picks: Paquito, Akai, Kadita, Irithel, Grock\n  - Blue Bans : Terizla, Baxia, Kaja, Yu Zhong, Uranus\nRed Side Team: rebellion zion\n  - Red Picks : Edith, Fredrinn, Novaria, Bruno, Franco\n  - Red Bans  : Angela, Mathilda, Valentina, Atlas, Minotaur\nResult: BLUE Side Victory (btr won)\nKey Observation: btr won on BLUE side executing the draft [Paquito, Akai, Kadita, Irithel, Grock].\n"
+}

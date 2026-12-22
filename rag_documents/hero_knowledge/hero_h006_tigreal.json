@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "source": "hero_meta.csv",
+    "patch": "2.1.88",
+    "date": "2026-08-20",
+    "hero": "Tigreal",
+    "source_type": "structured_feature_store",
+    "document_type": "hero_knowledge",
+    "role": "Tank",
+    "tier": "B"
+  },
+  "document_id": "hero_kb_h006",
+  "title": "Hero Knowledge Profile: Tigreal",
+  "text": "Hero: Tigreal (ID: h006)\nPrimary Role: Tank | Secondary: None\nRecommended Lane: Roam\nDamage Type: physical | Resource: mana\nSpecialties: Crowd Control\nBase Attributes (Lvl 1): HP=2581 (+307.0/lvl), Phys Atk=112 (+6.79/lvl), Phys Def=20, Magic Def=15, Move Speed=260\nCurrent Meta Tier: Tier B\nPro Tournament Stats: Win Rate=0.4667, Contest Rate=0.5088, Category=MEDIUM_CONTEST\nKey Counters: Bruno (66.7%); Uranus (66.7%); Ruby (66.7%); Novaria (100.0%)\nKey Synergies: Bruno (62.5%); Terizla (50.0%); Lylia (75.0%); Beatrix (50.0%)\n"
+}

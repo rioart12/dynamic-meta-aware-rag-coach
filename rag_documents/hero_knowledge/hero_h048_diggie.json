@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "source": "hero_meta.csv",
+    "patch": "2.1.88",
+    "date": "2026-08-20",
+    "hero": "Diggie",
+    "source_type": "structured_feature_store",
+    "document_type": "hero_knowledge",
+    "role": "Support",
+    "tier": "D"
+  },
+  "document_id": "hero_kb_h048",
+  "title": "Hero Knowledge Profile: Diggie",
+  "text": "Hero: Diggie (ID: h048)\nPrimary Role: Support | Secondary: None\nRecommended Lane: Roam\nDamage Type: magic | Resource: mana\nSpecialties: Guard, Poke\nBase Attributes (Lvl 1): HP=2468 (+122.5/lvl), Phys Atk=115 (+7.21/lvl), Phys Def=20, Magic Def=15, Move Speed=250\nCurrent Meta Tier: Tier D\nPro Tournament Stats: Win Rate=1.0, Contest Rate=0.3333, Category=MEDIUM_CONTEST\nKey Counters: No hard counters recorded\nKey Synergies: Terizla (100.0%); Baxia (100.0%); Novaria (100.0%); Uranus (100.0%)\n"
+}

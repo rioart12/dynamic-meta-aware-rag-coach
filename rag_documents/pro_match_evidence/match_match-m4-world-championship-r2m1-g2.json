@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.7.44",
+    "date": "2023-01-07",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "RED",
+    "tournament": "M4 World Championship",
+    "match_id": "match-m4-world-championship-r2m1-g2",
+    "season": "4",
+    "blue_team": "Falcon Esports",
+    "red_team": "Onic Esports",
+    "blue_picks": "Uranus, Fanny, Kagura, Harith, Atlas",
+    "red_picks": "Gloo, Martis, Kadita, Karrie, Kaja"
+  },
+  "document_id": "match_ev_match-m4-world-championship-r2m1-g2",
+  "title": "Match Evidence: match-m4-world-championship-r2m1-g2 (RED Win)",
+  "text": "Competitive Tournament Match Evidence: match-m4-world-championship-r2m1-g2\nTournament: M4 World Championship (Knockout Stage) | Format: BO5 (Game 2)\nDate: 2023-01-07 | Patch: 1.7.44\nDuration: 18:06 (1086 seconds)\nBlue Side Team: Falcon Esports\n  - Blue Picks: Uranus, Fanny, Kagura, Harith, Atlas\n  - Blue Bans : Joy, Yve, Wanwan, Hayabusa, Ling\nRed Side Team: Onic Esports\n  - Red Picks : Gloo, Martis, Kadita, Karrie, Kaja\n  - Red Bans  : Faramis, Natalia, Valentina, Lapu-Lapu, Grock\nResult: RED Side Victory (Onic Esports won)\nKey Observation: Onic Esports won on RED side executing the draft [Gloo, Martis, Kadita, Karrie, Kaja].\n"
+}

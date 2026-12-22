@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "source": "hero_meta.csv",
+    "patch": "2.1.88",
+    "date": "2026-08-20",
+    "hero": "Khufra",
+    "source_type": "structured_feature_store",
+    "document_type": "hero_knowledge",
+    "role": "Tank",
+    "tier": "D"
+  },
+  "document_id": "hero_kb_h078",
+  "title": "Hero Knowledge Profile: Khufra",
+  "text": "Hero: Khufra (ID: h078)\nPrimary Role: Tank | Secondary: None\nRecommended Lane: Roam\nDamage Type: physical | Resource: mana\nSpecialties: Initiator, Crowd Control\nBase Attributes (Lvl 1): HP=2779 (+240.0/lvl), Phys Atk=117 (+6.21/lvl), Phys Def=19, Magic Def=15, Move Speed=255\nCurrent Meta Tier: Tier D\nPro Tournament Stats: Win Rate=0.3333, Contest Rate=0.0702, Category=LOW_CONTEST\nKey Counters: Guinevere (100.0%); Khaleed (100.0%); Terizla (100.0%); Nolan (100.0%)\nKey Synergies: No established synergies recorded\n"
+}

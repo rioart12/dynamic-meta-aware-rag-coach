@@ -1,0 +1,120 @@
+{
+  "query_id": "RAG-Q06-03",
+  "query_type": "Meta Change Explanation",
+  "decision_date": "2023-10-15",
+  "decision_patch": "1.8.20",
+  "query_text": "Pergeseran meta jungler dari assassin ke utility tank jungler (Baxia, Fredrinn) di MPL ID S12",
+  "retrieval_method": "dynamic_meta_aware",
+  "evidence": [
+    {
+      "document_id": "match_ev_match-mpl-id-s12-r3m1-g3",
+      "rank": 1,
+      "source": "matches_extended.csv",
+      "date": "2023-10-15",
+      "patch": "1.8.20",
+      "source_type": "esports_match_record",
+      "document_type": "pro_match_evidence",
+      "title": "Match Evidence: match-mpl-id-s12-r3m1-g3 (BLUE Win)",
+      "text": "Competitive Tournament Match Evidence: match-mpl-id-s12-r3m1-g3\nTournament: MPL Indonesia Season 12 (Playoffs) | Format: BO3 (Game 3)\nDate: 2023-10-15 | Patch: 1.8.20\nDuration: 27:20 (1640 seconds)\nBlue Side Team: Geek Fam ID\n  - Blue Picks: X.Borg, Baxia, Faramis, Irithel, Rafaela\n  - Blue Bans : Fanny, Joy, Kadita, Uranus, Claude\nRed Side Team: ONIC Esports\n  - Red Picks : Fredrinn, Lancelot, Valentina, Beatrix, Edith\n  - Red Bans  : Mathilda, Angela, Paquito, Terizla, Yu Zhong\nResult: BLUE Side Victory (Geek Fam ID won)\nKey Observation: Geek Fam ID won on BLUE side executing the draft [X.Borg, Baxia, Faramis, Irithel, Rafaela].\n"
+    },
+    {
+      "document_id": "match_ev_match-mpl-id-s12-r3m1-g4",
+      "rank": 2,
+      "source": "matches_extended.csv",
+      "date": "2023-10-15",
+      "patch": "1.8.20",
+      "source_type": "esports_match_record",
+      "document_type": "pro_match_evidence",
+      "title": "Match Evidence: match-mpl-id-s12-r3m1-g4 (BLUE Win)",
+      "text": "Competitive Tournament Match Evidence: match-mpl-id-s12-r3m1-g4\nTournament: MPL Indonesia Season 12 (Playoffs) | Format: BO3 (Game 4)\nDate: 2023-10-15 | Patch: 1.8.20\nDuration: 31:14 (1874 seconds)\nBlue Side Team: Geek Fam ID\n  - Blue Picks: Lapu-Lapu, Baxia, Faramis, Irithel, Rafaela\n  - Blue Bans : Fanny, Joy, Kadita, Claude, Uranus\nRed Side Team: ONIC Esports\n  - Red Picks : X.Borg, Fredrinn, Valentina, Ixia, Edith\n  - Red Bans  : Mathilda, Angela, Paquito, Yu Zhong, Khaleed\nResult: BLUE Side Victory (Geek Fam ID won)\nKey Observation: Geek Fam ID won on BLUE side executing the draft [Lapu-Lapu, Baxia, Faramis, Irithel, Rafaela].\n"
+    },
+    {
+      "document_id": "match_ev_match-mpl-id-s12-r3m2-g5",
+      "rank": 3,
+      "source": "matches_extended.csv",
+      "date": "2023-10-15",
+      "patch": "1.8.20",
+      "source_type": "esports_match_record",
+      "document_type": "pro_match_evidence",
+      "title": "Match Evidence: match-mpl-id-s12-r3m2-g5 (BLUE Win)",
+      "text": "Competitive Tournament Match Evidence: match-mpl-id-s12-r3m2-g5\nTournament: MPL Indonesia Season 12 (Playoffs) | Format: BO3 (Game 5)\nDate: 2023-10-15 | Patch: 1.8.20\nDuration: 13:26 (806 seconds)\nBlue Side Team: Geek Fam ID\n  - Blue Picks: Edith, Fredrinn, Angela, Claude, Ruby\n  - Blue Bans : Fanny, Joy, Paquito, Terizla, Diggie\nRed Side Team: Bigetron Alpha\n  - Red Picks : Uranus, Lancelot, Valentina, Irithel, Minotaur\n  - Red Bans  : Faramis, Baxia, Mathilda, Yu Zhong, Khaleed\nResult: BLUE Side Victory (Geek Fam ID won)\nKey Observation: Geek Fam ID won on BLUE side executing the draft [Edith, Fredrinn, Angela, Claude, Ruby].\n"
+    },
+    {
+      "document_id": "match_ev_match-mpl-id-s12-r4m1-g1",
+      "rank": 4,
+      "source": "matches_extended.csv",
+      "date": "2023-10-15",
+      "patch": "1.8.20",
+      "source_type": "esports_match_record",
+      "document_type": "pro_match_evidence",
+      "title": "Match Evidence: match-mpl-id-s12-r4m1-g1 (RED Win)",
+      "text": "Competitive Tournament Match Evidence: match-mpl-id-s12-r4m1-g1\nTournament: MPL Indonesia Season 12 (Playoffs) | Format: BO7 (Game 1)\nDate: 2023-10-15 | Patch: 1.8.20\nDuration: 14:57 (897 seconds)\nBlue Side Team: geek fam id\n  - Blue Picks: Paquito, Akai, Valentina, Karrie, Ruby\n  - Blue Bans : Joy, Kadita, Mathilda, Novaria, Lancelot\nRed Side Team: onic\n  - Red Picks : Dyrroth, Fredrinn, Gord, Claude, Rafaela\n  - Red Bans  : Faramis, Baxia, Angela, Irithel, Bruno\nResult: RED Side Victory (onic won)\nKey Observation: onic won on RED side executing the draft [Dyrroth, Fredrinn, Gord, Claude, Rafaela].\n"
+    },
+    {
+      "document_id": "match_ev_match-mpl-id-s12-r4m1-g2",
+      "rank": 5,
+      "source": "matches_extended.csv",
+      "date": "2023-10-15",
+      "patch": "1.8.20",
+      "source_type": "esports_match_record",
+      "document_type": "pro_match_evidence",
+      "title": "Match Evidence: match-mpl-id-s12-r4m1-g2 (RED Win)",
+      "text": "Competitive Tournament Match Evidence: match-mpl-id-s12-r4m1-g2\nTournament: MPL Indonesia Season 12 (Playoffs) | Format: BO7 (Game 2)\nDate: 2023-10-15 | Patch: 1.8.20\nDuration: 19:09 (1149 seconds)\nBlue Side Team: geek fam id\n  - Blue Picks: Paquito, Akai, Valentina, Claude, Ruby\n  - Blue Bans : Joy, Kadita, Mathilda, Novaria, Dyrroth\nRed Side Team: onic\n  - Red Picks : Terizla, Fredrinn, Gord, Irithel, Rafaela\n  - Red Bans  : Faramis, Baxia, Angela, Lapu-Lapu, Khaleed\nResult: RED Side Victory (onic won)\nKey Observation: onic won on RED side executing the draft [Terizla, Fredrinn, Gord, Irithel, Rafaela].\n"
+    },
+    {
+      "document_id": "match_ev_match-mpl-id-s12-r4m1-g6",
+      "rank": 6,
+      "source": "matches_extended.csv",
+      "date": "2023-10-15",
+      "patch": "1.8.20",
+      "source_type": "esports_match_record",
+      "document_type": "pro_match_evidence",
+      "title": "Match Evidence: match-mpl-id-s12-r4m1-g6 (RED Win)",
+      "text": "Competitive Tournament Match Evidence: match-mpl-id-s12-r4m1-g6\nTournament: MPL Indonesia Season 12 (Playoffs) | Format: BO7 (Game 6)\nDate: 2023-10-15 | Patch: 1.8.20\nDuration: 16:49 (1009 seconds)\nBlue Side Team: geek fam id\n  - Blue Picks: Khaleed, Lancelot, Lylia, Karrie, Mathilda\n  - Blue Bans : Joy, Kadita, Valentina, Fanny, Ling\nRed Side Team: onic\n  - Red Picks : Dyrroth, Fredrinn, Angela, Claude, Hilda\n  - Red Bans  : Faramis, Baxia, Akai, Bruno, Irithel\nResult: RED Side Victory (onic won)\nKey Observation: onic won on RED side executing the draft [Dyrroth, Fredrinn, Angela, Claude, Hilda].\n"
+    },
+    {
+      "document_id": "match_ev_match-mpl-id-s12-r3m1-g1",
+      "rank": 7,
+      "source": "matches_extended.csv",
+      "date": "2023-10-15",
+      "patch": "1.8.20",
+      "source_type": "esports_match_record",
+      "document_type": "pro_match_evidence",
+      "title": "Match Evidence: match-mpl-id-s12-r3m1-g1 (RED Win)",
+      "text": "Competitive Tournament Match Evidence: match-mpl-id-s12-r3m1-g1\nTournament: MPL Indonesia Season 12 (Playoffs) | Format: BO3 (Game 1)\nDate: 2023-10-15 | Patch: 1.8.20\nDuration: 21:58 (1318 seconds)\nBlue Side Team: Geek Fam ID\n  - Blue Picks: Yu Zhong, Baxia, Faramis, Irithel, Rafaela\n  - Blue Bans : Fanny, Joy, Kadita, Lancelot, Uranus\nRed Side Team: ONIC Esports\n  - Red Picks : X.Borg, Fredrinn, Valentina, Claude, Edith\n  - Red Bans  : Mathilda, Angela, Paquito, Terizla, Bruno\nResult: RED Side Victory (ONIC Esports won)\nKey Observation: ONIC Esports won on RED side executing the draft [X.Borg, Fredrinn, Valentina, Claude, Edith].\n"
+    },
+    {
+      "document_id": "match_ev_match-mpl-id-s12-r3m1-g2",
+      "rank": 8,
+      "source": "matches_extended.csv",
+      "date": "2023-10-15",
+      "patch": "1.8.20",
+      "source_type": "esports_match_record",
+      "document_type": "pro_match_evidence",
+      "title": "Match Evidence: match-mpl-id-s12-r3m1-g2 (RED Win)",
+      "text": "Competitive Tournament Match Evidence: match-mpl-id-s12-r3m1-g2\nTournament: MPL Indonesia Season 12 (Playoffs) | Format: BO3 (Game 2)\nDate: 2023-10-15 | Patch: 1.8.20\nDuration: 16:12 (972 seconds)\nBlue Side Team: Geek Fam ID\n  - Blue Picks: X.Borg, Baxia, Faramis, Irithel, Rafaela\n  - Blue Bans : Fanny, Joy, Kadita, Uranus, Claude\nRed Side Team: ONIC Esports\n  - Red Picks : Dyrroth, Fredrinn, Valentina, Ixia, Edith\n  - Red Bans  : Mathilda, Angela, Paquito, Terizla, Yu Zhong\nResult: RED Side Victory (ONIC Esports won)\nKey Observation: ONIC Esports won on RED side executing the draft [Dyrroth, Fredrinn, Valentina, Ixia, Edith].\n"
+    },
+    {
+      "document_id": "match_ev_match-mpl-id-s12-r1m2-g1",
+      "rank": 9,
+      "source": "matches_extended.csv",
+      "date": "2023-10-15",
+      "patch": "1.8.20",
+      "source_type": "esports_match_record",
+      "document_type": "pro_match_evidence",
+      "title": "Match Evidence: match-mpl-id-s12-r1m2-g1 (RED Win)",
+      "text": "Competitive Tournament Match Evidence: match-mpl-id-s12-r1m2-g1\nTournament: MPL Indonesia Season 12 (Playoffs) | Format: BO3 (Game 1)\nDate: 2023-10-15 | Patch: 1.8.20\nDuration: 16:48 (1008 seconds)\nBlue Side Team: rebellion zion\n  - Blue Picks: Uranus, Martis, Angela, Beatrix, Edith\n  - Blue Bans : Joy, Valentina, Mathilda, Atlas, X.Borg\nRed Side Team: btr\n  - Red Picks : Grock, Baxia, Novaria, Bruno, Diggie\n  - Red Bans  : Kaja, Irithel, Paquito, Fredrinn, Akai\nResult: RED Side Victory (btr won)\nKey Observation: btr won on RED side executing the draft [Grock, Baxia, Novaria, Bruno, Diggie].\n"
+    },
+    {
+      "document_id": "match_ev_match-mpl-id-s12-r1m2-g2",
+      "rank": 10,
+      "source": "matches_extended.csv",
+      "date": "2023-10-15",
+      "patch": "1.8.20",
+      "source_type": "esports_match_record",
+      "document_type": "pro_match_evidence",
+      "title": "Match Evidence: match-mpl-id-s12-r1m2-g2 (RED Win)",
+      "text": "Competitive Tournament Match Evidence: match-mpl-id-s12-r1m2-g2\nTournament: MPL Indonesia Season 12 (Playoffs) | Format: BO3 (Game 2)\nDate: 2023-10-15 | Patch: 1.8.20\nDuration: 43:12 (2592 seconds)\nBlue Side Team: rebellion zion\n  - Blue Picks: Yu Zhong, Fredrinn, Gord, Bruno, Mathilda\n  - Blue Bans : Joy, Valentina, Angela, Brody, Beatrix\nRed Side Team: btr\n  - Red Picks : Baxia, Fanny, Novaria, Ixia, Edith\n  - Red Bans  : Irithel, Paquito, Kaja, Uranus, Terizla\nResult: RED Side Victory (btr won)\nKey Observation: btr won on RED side executing the draft [Baxia, Fanny, Novaria, Ixia, Edith].\n"
+    }
+  ]
+}

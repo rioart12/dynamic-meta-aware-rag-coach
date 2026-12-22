@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "source": "hero_meta.csv",
+    "patch": "2.1.88",
+    "date": "2026-08-20",
+    "hero": "Mathilda",
+    "source_type": "structured_feature_store",
+    "document_type": "hero_knowledge",
+    "role": "Assassin",
+    "tier": "A"
+  },
+  "document_id": "hero_kb_h102",
+  "title": "Hero Knowledge Profile: Mathilda",
+  "text": "Hero: Mathilda (ID: h102)\nPrimary Role: Assassin | Secondary: Support\nRecommended Lane: Roam\nDamage Type: magic | Resource: mana\nSpecialties: Initiator, Guard\nBase Attributes (Lvl 1): HP=2530 (+201.0/lvl), Phys Atk=120 (+6.71/lvl), Phys Def=22, Magic Def=15, Move Speed=252\nCurrent Meta Tier: Tier A\nPro Tournament Stats: Win Rate=0.5333, Contest Rate=0.7544, Category=HIGH_CONTEST\nKey Counters: Arlott (75.0%); Nolan (100.0%)\nKey Synergies: Fredrinn (80.0%); Novaria (100.0%); Phoveus (50.0%); Ixia (100.0%)\n"
+}

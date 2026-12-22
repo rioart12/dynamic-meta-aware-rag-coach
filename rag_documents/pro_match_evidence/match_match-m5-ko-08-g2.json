@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.8.44",
+    "date": "2023-12-11",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "BLUE",
+    "tournament": "M5 World Championship",
+    "match_id": "match-m5-ko-08-g2",
+    "season": "5",
+    "blue_team": "Fire Flux Esports",
+    "red_team": "Blck",
+    "blue_picks": "Gloo, Leomord, Lylia, Ixia, Tigreal",
+    "red_picks": "Terizla, Fredrinn, Valentina, Karrie, Hilda"
+  },
+  "document_id": "match_ev_match-m5-ko-08-g2",
+  "title": "Match Evidence: match-m5-ko-08-g2 (BLUE Win)",
+  "text": "Competitive Tournament Match Evidence: match-m5-ko-08-g2\nTournament: M5 World Championship (Knockout Stage) | Format: BO5 (Game 2)\nDate: 2023-12-11 | Patch: 1.8.44\nDuration: 15:08 (908 seconds)\nBlue Side Team: Fire Flux Esports\n  - Blue Picks: Gloo, Leomord, Lylia, Ixia, Tigreal\n  - Blue Bans : Wanwan, Mathilda, Diggie, Claude, Rafaela\nRed Side Team: Blck\n  - Red Picks : Terizla, Fredrinn, Valentina, Karrie, Hilda\n  - Red Bans  : Joy, Nolan, Guinevere, Baxia, X.Borg\nResult: BLUE Side Victory (Fire Flux Esports won)\nKey Observation: Fire Flux Esports won on BLUE side executing the draft [Gloo, Leomord, Lylia, Ixia, Tigreal].\n"
+}

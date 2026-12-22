@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "source": "hero_meta.csv",
+    "patch": "2.1.88",
+    "date": "2026-08-20",
+    "hero": "Xavier",
+    "source_type": "structured_feature_store",
+    "document_type": "hero_knowledge",
+    "role": "Mage",
+    "tier": "D"
+  },
+  "document_id": "hero_kb_h115",
+  "title": "Hero Knowledge Profile: Xavier",
+  "text": "Hero: Xavier (ID: h115)\nPrimary Role: Mage | Secondary: None\nRecommended Lane: Mid\nDamage Type: magic | Resource: mana\nSpecialties: Damage, Guard\nBase Attributes (Lvl 1): HP=2616 (+142.5/lvl), Phys Atk=111 (+6.21/lvl), Phys Def=15, Magic Def=15, Move Speed=250\nCurrent Meta Tier: Tier D\nPro Tournament Stats: Win Rate=nan, Contest Rate=nan, Category=nan\nKey Counters: No hard counters recorded\nKey Synergies: No established synergies recorded\n"
+}

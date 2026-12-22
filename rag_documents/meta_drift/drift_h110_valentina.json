@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "source": "meta_drift.csv",
+    "patch": "2.1.88",
+    "date": "2026-08-20",
+    "hero": "Valentina",
+    "source_type": "derived_drift_analytics",
+    "document_type": "meta_drift",
+    "shift_category": "META_SURGE",
+    "tier_step_delta": 2
+  },
+  "document_id": "drift_h110_valentina",
+  "title": "Meta Drift Analysis: Valentina (D -> B (+2))",
+  "text": "Meta Drift Report: Valentina (Role: Mage, Lane: Mid)\nChronological Transition: Patch 1.8.44 -> Patch 2.1.88\nTier Evolution: D -> B (+2)\nContest Rate Shift: -64.21% (Pick Shift: -51.40%, Ban Shift: -12.81%)\nObserved Win Rate Shift: +0.00%\nDrift Magnitude Score: 37.68/100 | Classification: META_SURGE\nCoaching Implication: Valentina experienced a Meta Surge. Priority in draft planning should be adjusted accordingly.\n"
+}

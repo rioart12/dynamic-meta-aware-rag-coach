@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "source": "hero_meta.csv",
+    "patch": "2.1.88",
+    "date": "2026-08-20",
+    "hero": "Martis",
+    "source_type": "structured_feature_store",
+    "document_type": "hero_knowledge",
+    "role": "Fighter",
+    "tier": "D"
+  },
+  "document_id": "hero_kb_h058",
+  "title": "Hero Knowledge Profile: Martis",
+  "text": "Hero: Martis (ID: h058)\nPrimary Role: Fighter | Secondary: None\nRecommended Lane: Jungle\nDamage Type: physical | Resource: none\nSpecialties: Finisher, Charge\nBase Attributes (Lvl 1): HP=2738 (+204.0/lvl), Phys Atk=128 (+8.71/lvl), Phys Def=25, Magic Def=15, Move Speed=260\nCurrent Meta Tier: Tier D\nPro Tournament Stats: Win Rate=0.4615, Contest Rate=0.2982, Category=LOW_CONTEST\nKey Counters: Terizla (60.0%); Baxia (60.0%); Claude (60.0%); Novaria (100.0%)\nKey Synergies: Valentina (50.0%); Wanwan (75.0%); Mathilda (50.0%); Terizla (50.0%)\n"
+}

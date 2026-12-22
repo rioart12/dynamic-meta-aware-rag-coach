@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.8.44",
+    "date": "2023-12-12",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "RED",
+    "tournament": "M5 World Championship",
+    "match_id": "match-m5-ko-06-g1",
+    "season": "5",
+    "blue_team": "Geek Fam Id\n\t\t|Substitutes={{Playersubstitutions\n\t\t\t|{{Substitution|In={{Opponentplayer|Caderaa",
+    "red_team": "Ap.Bren",
+    "blue_picks": "X.Borg, Akai, Valentina, Bruno, Tigreal",
+    "red_picks": "Dyrroth, Baxia, Novaria, Brody, Mathilda"
+  },
+  "document_id": "match_ev_match-m5-ko-06-g1",
+  "title": "Match Evidence: match-m5-ko-06-g1 (RED Win)",
+  "text": "Competitive Tournament Match Evidence: match-m5-ko-06-g1\nTournament: M5 World Championship (Knockout Stage) | Format: BO5 (Game 1)\nDate: 2023-12-12 | Patch: 1.8.44\nDuration: 22:39 (1359 seconds)\nBlue Side Team: Geek Fam Id\n\t\t|Substitutes={{Playersubstitutions\n\t\t\t|{{Substitution|In={{Opponentplayer|Caderaa\n  - Blue Picks: X.Borg, Akai, Valentina, Bruno, Tigreal\n  - Blue Bans : Joy, Arlott, Nolan, Paquito, Benedetta\nRed Side Team: Ap.Bren\n  - Red Picks : Dyrroth, Baxia, Novaria, Brody, Mathilda\n  - Red Bans  : Wanwan, Guinevere, Faramis, Terizla, Minotaur\nResult: RED Side Victory (Ap.Bren won)\nKey Observation: Ap.Bren won on RED side executing the draft [Dyrroth, Baxia, Novaria, Brody, Mathilda].\n"
+}

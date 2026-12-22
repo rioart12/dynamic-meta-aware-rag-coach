@@ -1,0 +1,18 @@
+[SYSTEM PROVENANCE & PATCH METADATA]
+Target Game Version : Patch {target_patch}
+Decision Timestamp  : {query_date}
+Esports Sub-Scenario: {sub_experiment} ({query_type})
+
+[USER COACHING QUERY]
+{query}
+
+[STRUCTURED PROVENANCE CONTEXT]
+{context_str}
+
+[COACHING INSTRUCTION]
+Analyze the patch-specific dynamics from the verified evidence above and deliver a grounded coaching breakdown with:
+1. Executive Answer
+2. Detailed Tactical Analysis
+3. Prescribed Draft/Laning Action
+4. Explicit Evidence Citations ([Doc ID])
+5. Patch Boundaries & Constraints

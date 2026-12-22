@@ -1,0 +1,5 @@
+patch,static_model_accuracy,meta_turnover_k10,performance_drift,hypothesis_dynamic_gain
+1.8.44,0.7544,0.4,0.0,MODERATE
+1.8.84,0.5,0.8,-0.2544,HIGH (Requires Patch-Aware Adaptation)
+1.9.20,0.3714,0.9,-0.1286,HIGH (Requires Patch-Aware Adaptation)
+1.9.32,0.6531,0.5,0.2817,MODERATE

@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "source": "meta_drift.csv",
+    "patch": "2.1.88",
+    "date": "2026-08-20",
+    "hero": "Barats",
+    "source_type": "derived_drift_analytics",
+    "document_type": "meta_drift",
+    "shift_category": "META_SURGE",
+    "tier_step_delta": 2
+  },
+  "document_id": "drift_h099_barats",
+  "title": "Meta Drift Analysis: Barats (C -> A (+2))",
+  "text": "Meta Drift Report: Barats (Role: Tank, Lane: Jungle)\nChronological Transition: Patch 1.8.44 -> Patch 2.1.88\nTier Evolution: C -> A (+2)\nContest Rate Shift: -4.00% (Pick Shift: -0.50%, Ban Shift: -3.50%)\nObserved Win Rate Shift: +2.30%\nDrift Magnitude Score: 14.29/100 | Classification: META_SURGE\nCoaching Implication: Barats experienced a Meta Surge. Priority in draft planning should be adjusted accordingly.\n"
+}

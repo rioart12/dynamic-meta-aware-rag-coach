@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "source": "hero_meta.csv",
+    "patch": "2.1.88",
+    "date": "2026-08-20",
+    "hero": "Angela",
+    "source_type": "structured_feature_store",
+    "document_type": "hero_knowledge",
+    "role": "Support",
+    "tier": "B"
+  },
+  "document_id": "hero_kb_h055",
+  "title": "Hero Knowledge Profile: Angela",
+  "text": "Hero: Angela (ID: h055)\nPrimary Role: Support | Secondary: None\nRecommended Lane: Roam\nDamage Type: magic | Resource: mana\nSpecialties: Guard, Support\nBase Attributes (Lvl 1): HP=2300 (+136.14/lvl), Phys Atk=115 (+7.21/lvl), Phys Def=15, Magic Def=15, Move Speed=240\nCurrent Meta Tier: Tier B\nPro Tournament Stats: Win Rate=0.1667, Contest Rate=0.4737, Category=MEDIUM_CONTEST\nKey Counters: Valentina (75.0%); Fredrinn (80.0%); Claude (75.0%); Yu Zhong (66.7%)\nKey Synergies: Wanwan (50.0%); Thamuz (100.0%); Edith (100.0%)\n"
+}

@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "source": "meta_drift.csv",
+    "patch": "2.1.88",
+    "date": "2026-08-20",
+    "hero": "Ruby",
+    "source_type": "derived_drift_analytics",
+    "document_type": "meta_drift",
+    "shift_category": "STABLE",
+    "tier_step_delta": 0
+  },
+  "document_id": "drift_h029_ruby",
+  "title": "Meta Drift Analysis: Ruby (B (Unchanged))",
+  "text": "Meta Drift Report: Ruby (Role: Fighter, Lane: nan)\nChronological Transition: Patch 1.8.44 -> Patch 2.1.88\nTier Evolution: B (Unchanged)\nContest Rate Shift: -1.05% (Pick Shift: -4.04%, Ban Shift: +2.98%)\nObserved Win Rate Shift: +0.00%\nDrift Magnitude Score: 0.42/100 | Classification: STABLE\nCoaching Implication: Ruby experienced a Stable. Priority in draft planning should be adjusted accordingly.\n"
+}

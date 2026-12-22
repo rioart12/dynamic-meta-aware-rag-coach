@@ -1,0 +1,120 @@
+{
+  "query_id": "RAG-Q05-04",
+  "query_type": "Patch Adaptation",
+  "decision_date": "2026-08-20",
+  "decision_patch": "2.1.95",
+  "query_text": "Analisis dampak perubahan balance Patch 2.1.95 terhadap jarak poke dan vision Novaria",
+  "retrieval_method": "dynamic_meta_aware",
+  "evidence": [
+    {
+      "document_id": "patch_2.1.95_147_novaria",
+      "rank": 1,
+      "source": "mlbb_api/patches/2.1.95",
+      "date": "2026-08-04",
+      "patch": "2.1.95",
+      "source_type": "official_patch_notes",
+      "document_type": "patch_changes",
+      "title": "Patch 2.1.95 - Novaria (BUFF)",
+      "text": "Patch 2.1.95 Balance Adjustment for HERO: Novaria\nRelease Date: 2026-08-04 | Season: 35\nAdjustment Type: BUFF\nDeveloper Rationale / Summary: We've noticed that Novaria's Skill 2 had too large a gap between average and high-level performance. To address this, we've made it easier to use effectively without lowering its high-end potential.\nStat & Skill Detail Changes: Skill 2 - Astral Recall {{TextID|buff\n"
+    },
+    {
+      "document_id": "patch_2.1.95_146_gord",
+      "rank": 2,
+      "source": "mlbb_api/patches/2.1.95",
+      "date": "2026-08-04",
+      "patch": "2.1.95",
+      "source_type": "official_patch_notes",
+      "document_type": "patch_changes",
+      "title": "Patch 2.1.95 - Gord (NERF)",
+      "text": "Patch 2.1.95 Balance Adjustment for HERO: Gord\nRelease Date: 2026-08-04 | Season: 35\nAdjustment Type: NERF\nDeveloper Rationale / Summary: Slightly reduced his early-to-mid-game damage output.\nStat & Skill Detail Changes: Passive - Mystic Favor {{TextID|nerf\n"
+    },
+    {
+      "document_id": "patch_2.1.95_145_kaja",
+      "rank": 3,
+      "source": "mlbb_api/patches/2.1.95",
+      "date": "2026-08-04",
+      "patch": "2.1.95",
+      "source_type": "official_patch_notes",
+      "document_type": "patch_changes",
+      "title": "Patch 2.1.95 - Kaja (REVAMP)",
+      "text": "Patch 2.1.95 Balance Adjustment for HERO: Kaja\nRelease Date: 2026-08-04 | Season: 35\nAdjustment Type: REVAMP\nDeveloper Rationale / Summary: Hero Feature: A highly mobile control Support who masters Primal Lightning to soar freely across the battlefield.\nStat & Skill Detail Changes: Passive - {{ai|Kaja|Wings of Lightning\n"
+    },
+    {
+      "document_id": "hero_kb_h119",
+      "rank": 4,
+      "source": "hero_meta.csv",
+      "date": "2026-08-20",
+      "patch": "2.1.88",
+      "source_type": "structured_feature_store",
+      "document_type": "hero_knowledge",
+      "title": "Hero Knowledge Profile: Novaria",
+      "text": "Hero: Novaria (ID: h119)\nPrimary Role: Mage | Secondary: None\nRecommended Lane: Mid\nDamage Type: magic | Resource: mana\nSpecialties: Burst, Poke\nBase Attributes (Lvl 1): HP=2260 (+135.0/lvl), Phys Atk=115 (+6.21/lvl), Phys Def=15, Magic Def=15, Move Speed=240\nCurrent Meta Tier: Tier A\nPro Tournament Stats: Win Rate=0.5714, Contest Rate=0.3509, Category=MEDIUM_CONTEST\nKey Counters: Nolan (100.0%)\nKey Synergies: Nolan (100.0%)\n"
+    },
+    {
+      "document_id": "drift_h119_novaria",
+      "rank": 5,
+      "source": "meta_drift.csv",
+      "date": "2026-08-20",
+      "patch": "2.1.88",
+      "source_type": "derived_drift_analytics",
+      "document_type": "meta_drift",
+      "title": "Meta Drift Analysis: Novaria (B -> A (+1))",
+      "text": "Meta Drift Report: Novaria (Role: Mage, Lane: Mid)\nChronological Transition: Patch 1.8.44 -> Patch 2.1.88\nTier Evolution: B -> A (+1)\nContest Rate Shift: -15.09% (Pick Shift: -14.56%, Ban Shift: -0.53%)\nObserved Win Rate Shift: +0.00%\nDrift Magnitude Score: 12.04/100 | Classification: MODERATE_SHIFT\nCoaching Implication: Novaria experienced a Moderate Shift. Priority in draft planning should be adjusted accordingly.\n"
+    },
+    {
+      "document_id": "hero_kb_h046",
+      "rank": 6,
+      "source": "hero_meta.csv",
+      "date": "2026-08-20",
+      "patch": "2.1.88",
+      "source_type": "structured_feature_store",
+      "document_type": "hero_knowledge",
+      "title": "Hero Knowledge Profile: Odette",
+      "text": "Hero: Odette (ID: h046)\nPrimary Role: Mage | Secondary: None\nRecommended Lane: Mid\nDamage Type: magic | Resource: mana\nSpecialties: Burst, Poke\nBase Attributes (Lvl 1): HP=2440 (+175.0/lvl), Phys Atk=105 (+5.21/lvl), Phys Def=18, Magic Def=15, Move Speed=250\nCurrent Meta Tier: Tier D\nPro Tournament Stats: Win Rate=0.5, Contest Rate=0.0351, Category=LOW_CONTEST\nKey Counters: Nolan (100.0%); Novaria (100.0%)\nKey Synergies: Benedetta (100.0%); Nolan (100.0%)\n"
+    },
+    {
+      "document_id": "hero_kb_h048",
+      "rank": 7,
+      "source": "hero_meta.csv",
+      "date": "2026-08-20",
+      "patch": "2.1.88",
+      "source_type": "structured_feature_store",
+      "document_type": "hero_knowledge",
+      "title": "Hero Knowledge Profile: Diggie",
+      "text": "Hero: Diggie (ID: h048)\nPrimary Role: Support | Secondary: None\nRecommended Lane: Roam\nDamage Type: magic | Resource: mana\nSpecialties: Guard, Poke\nBase Attributes (Lvl 1): HP=2468 (+122.5/lvl), Phys Atk=115 (+7.21/lvl), Phys Def=20, Magic Def=15, Move Speed=250\nCurrent Meta Tier: Tier D\nPro Tournament Stats: Win Rate=1.0, Contest Rate=0.3333, Category=MEDIUM_CONTEST\nKey Counters: No hard counters recorded\nKey Synergies: Terizla (100.0%); Baxia (100.0%); Novaria (100.0%); Uranus (100.0%)\n"
+    },
+    {
+      "document_id": "hero_kb_h085",
+      "rank": 8,
+      "source": "hero_meta.csv",
+      "date": "2026-08-20",
+      "patch": "2.1.88",
+      "source_type": "structured_feature_store",
+      "document_type": "hero_knowledge",
+      "title": "Hero Knowledge Profile: Dyrroth",
+      "text": "Hero: Dyrroth (ID: h085)\nPrimary Role: Fighter | Secondary: None\nRecommended Lane: Jungle\nDamage Type: physical | Resource: none\nSpecialties: Charge, Burst\nBase Attributes (Lvl 1): HP=2758 (+215.0/lvl), Phys Atk=117 (+10.64/lvl), Phys Def=22, Magic Def=15, Move Speed=265\nCurrent Meta Tier: Tier B\nPro Tournament Stats: Win Rate=0.5455, Contest Rate=0.3158, Category=MEDIUM_CONTEST\nKey Counters: Novaria (66.7%); Arlott (66.7%); Brody (66.7%); Paquito (100.0%)\nKey Synergies: Valentina (50.0%); Novaria (50.0%); Fredrinn (100.0%); Brody (50.0%)\n"
+    },
+    {
+      "document_id": "hero_kb_h111",
+      "rank": 9,
+      "source": "hero_meta.csv",
+      "date": "2026-08-20",
+      "patch": "2.1.88",
+      "source_type": "structured_feature_store",
+      "document_type": "hero_knowledge",
+      "title": "Hero Knowledge Profile: Edith",
+      "text": "Hero: Edith (ID: h111)\nPrimary Role: Tank | Secondary: Marksman\nRecommended Lane: Roam\nDamage Type: physical | Resource: none\nSpecialties: Control, Burst\nBase Attributes (Lvl 1): HP=2549 (+210.0/lvl), Phys Atk=110 (+5.71/lvl), Phys Def=17, Magic Def=15, Move Speed=255\nCurrent Meta Tier: Tier D\nPro Tournament Stats: Win Rate=0.5714, Contest Rate=0.2456, Category=LOW_CONTEST\nKey Counters: Novaria (100.0%); Arlott (100.0%)\nKey Synergies: Fredrinn (66.7%)\n"
+    },
+    {
+      "document_id": "hero_kb_h117",
+      "rank": 10,
+      "source": "hero_meta.csv",
+      "date": "2026-08-20",
+      "patch": "2.1.88",
+      "source_type": "structured_feature_store",
+      "document_type": "hero_knowledge",
+      "title": "Hero Knowledge Profile: Fredrinn",
+      "text": "Hero: Fredrinn (ID: h117)\nPrimary Role: Tank | Secondary: Fighter\nRecommended Lane: Jungle\nDamage Type: physical | Resource: none\nSpecialties: Damage, Chase\nBase Attributes (Lvl 1): HP=2709 (+240.0/lvl), Phys Atk=126 (+8.14/lvl), Phys Def=20, Magic Def=15, Move Speed=260\nCurrent Meta Tier: Tier C\nPro Tournament Stats: Win Rate=0.619, Contest Rate=0.4912, Category=MEDIUM_CONTEST\nKey Counters: Ixia (66.7%)\nKey Synergies: Arlott (50.0%); Novaria (66.7%)\n"
+    }
+  ]
+}

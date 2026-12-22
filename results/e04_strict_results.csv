@@ -1,0 +1,73 @@
+patch,recent_N,condition,feature_set,train_count,test_count,accuracy,f1,roc_auc,log_loss,brier_score,meta_recovery_score,spearman,top10_overlap,top20_overlap,feasible,temporal_leakage,note
+1.8.84,0,HISTORICAL_ONLY,SET_B,168,9,0.6666666666666666,0.0,0.5555555555555556,0.6423059454324895,0.22141733348280404,0.36858056049881477,0.1114833629928888,0.2,0.35,True,False,Historical data strictly prior to target patch.
+1.8.84,0,HISTORICAL_ONLY,SET_A,168,9,0.6666666666666666,0.0,0.5555555555555556,0.632996435855882,0.21789364658576998,0.36858056049881477,0.1114833629928888,0.2,0.35,True,False,Historical data strictly prior to target patch.
+1.8.84,0,HISTORICAL_ONLY,SET_C,168,9,0.6666666666666666,0.0,0.7222222222222222,0.6087372082179452,0.20791793890709467,0.36858056049881477,0.1114833629928888,0.2,0.35,True,False,Historical data strictly prior to target patch.
+1.8.84,25,RECENT_25,SET_B,0,9,,,,,,,,,,False,False,INFEASIBLE under strict calendar cutoff (single-day date granularity in tournament records).
+1.8.84,25,RECENT_25,SET_A,0,9,,,,,,,,,,False,False,INFEASIBLE under strict calendar cutoff (single-day date granularity in tournament records).
+1.8.84,25,RECENT_25,SET_C,0,9,,,,,,,,,,False,False,INFEASIBLE under strict calendar cutoff (single-day date granularity in tournament records).
+1.8.84,50,RECENT_50,SET_B,0,9,,,,,,,,,,False,False,INFEASIBLE under strict calendar cutoff (single-day date granularity in tournament records).
+1.8.84,50,RECENT_50,SET_A,0,9,,,,,,,,,,False,False,INFEASIBLE under strict calendar cutoff (single-day date granularity in tournament records).
+1.8.84,50,RECENT_50,SET_C,0,9,,,,,,,,,,False,False,INFEASIBLE under strict calendar cutoff (single-day date granularity in tournament records).
+1.8.84,100,RECENT_100,SET_B,0,9,,,,,,,,,,False,False,INFEASIBLE under strict calendar cutoff (single-day date granularity in tournament records).
+1.8.84,100,RECENT_100,SET_A,0,9,,,,,,,,,,False,False,INFEASIBLE under strict calendar cutoff (single-day date granularity in tournament records).
+1.8.84,100,RECENT_100,SET_C,0,9,,,,,,,,,,False,False,INFEASIBLE under strict calendar cutoff (single-day date granularity in tournament records).
+1.8.84,150,RECENT_150,SET_B,0,9,,,,,,,,,,False,False,INFEASIBLE under strict calendar cutoff (single-day date granularity in tournament records).
+1.8.84,150,RECENT_150,SET_A,0,9,,,,,,,,,,False,False,INFEASIBLE under strict calendar cutoff (single-day date granularity in tournament records).
+1.8.84,150,RECENT_150,SET_C,0,9,,,,,,,,,,False,False,INFEASIBLE under strict calendar cutoff (single-day date granularity in tournament records).
+1.8.84,200,RECENT_200,SET_B,0,9,,,,,,,,,,False,False,INFEASIBLE under strict calendar cutoff (single-day date granularity in tournament records).
+1.8.84,200,RECENT_200,SET_A,0,9,,,,,,,,,,False,False,INFEASIBLE under strict calendar cutoff (single-day date granularity in tournament records).
+1.8.84,200,RECENT_200,SET_C,0,9,,,,,,,,,,False,False,INFEASIBLE under strict calendar cutoff (single-day date granularity in tournament records).
+1.9.20,0,HISTORICAL_ONLY,SET_B,202,10,0.3,0.2222222222222222,0.14285714285714285,0.9815765697772681,0.3812933192121625,0.32286481155637076,0.13718886933822472,0.1,0.3,True,False,Historical data strictly prior to target patch.
+1.9.20,0,HISTORICAL_ONLY,SET_A,202,10,0.2,0.2,0.14285714285714288,0.960368121379147,0.372500077551284,0.32286481155637076,0.13718886933822472,0.1,0.3,True,False,Historical data strictly prior to target patch.
+1.9.20,0,HISTORICAL_ONLY,SET_C,202,10,0.2,0.2,0.14285714285714288,0.9280735062668859,0.35519318005976946,0.32286481155637076,0.13718886933822472,0.1,0.3,True,False,Historical data strictly prior to target patch.
+1.9.20,25,RECENT_25,SET_B,227,10,0.3,0.36363636363636365,0.28571428571428575,0.8641395281704763,0.329025864380568,0.3704733757908684,0.3228402547452104,0.2,0.25,True,False,Strict temporal window: 2024-10-23 to 2024-10-25 (< 2024-10-26).
+1.9.20,25,RECENT_25,SET_A,227,10,0.3,0.36363636363636365,0.23809523809523814,0.8454212631448295,0.3211597158286093,0.3704733757908684,0.3228402547452104,0.2,0.25,True,False,Strict temporal window: 2024-10-23 to 2024-10-25 (< 2024-10-26).
+1.9.20,25,RECENT_25,SET_C,227,10,0.4,0.4,0.4285714285714286,0.8040141402469422,0.3007854242381653,0.3704733757908684,0.3228402547452104,0.2,0.25,True,False,Strict temporal window: 2024-10-23 to 2024-10-25 (< 2024-10-26).
+1.9.20,50,RECENT_50,SET_B,0,10,,,,,,,,,,False,False,INFEASIBLE (available strict recent matches: 25 < 50).
+1.9.20,50,RECENT_50,SET_A,0,10,,,,,,,,,,False,False,INFEASIBLE (available strict recent matches: 25 < 50).
+1.9.20,50,RECENT_50,SET_C,0,10,,,,,,,,,,False,False,INFEASIBLE (available strict recent matches: 25 < 50).
+1.9.20,100,RECENT_100,SET_B,0,10,,,,,,,,,,False,False,INFEASIBLE (available strict recent matches: 25 < 100).
+1.9.20,100,RECENT_100,SET_A,0,10,,,,,,,,,,False,False,INFEASIBLE (available strict recent matches: 25 < 100).
+1.9.20,100,RECENT_100,SET_C,0,10,,,,,,,,,,False,False,INFEASIBLE (available strict recent matches: 25 < 100).
+1.9.20,150,RECENT_150,SET_B,0,10,,,,,,,,,,False,False,INFEASIBLE (available strict recent matches: 25 < 150).
+1.9.20,150,RECENT_150,SET_A,0,10,,,,,,,,,,False,False,INFEASIBLE (available strict recent matches: 25 < 150).
+1.9.20,150,RECENT_150,SET_C,0,10,,,,,,,,,,False,False,INFEASIBLE (available strict recent matches: 25 < 150).
+1.9.20,200,RECENT_200,SET_B,0,10,,,,,,,,,,False,False,INFEASIBLE (available strict recent matches: 25 < 200).
+1.9.20,200,RECENT_200,SET_A,0,10,,,,,,,,,,False,False,INFEASIBLE (available strict recent matches: 25 < 200).
+1.9.20,200,RECENT_200,SET_C,0,10,,,,,,,,,,False,False,INFEASIBLE (available strict recent matches: 25 < 200).
+1.9.32,0,HISTORICAL_ONLY,SET_B,237,11,0.45454545454545453,0.4,0.4642857142857143,0.7198084814355421,0.2625190066914512,0.404594634735421,0.3275678084125261,0.3,0.25,True,False,Historical data strictly prior to target patch.
+1.9.32,0,HISTORICAL_ONLY,SET_A,237,11,0.5454545454545454,0.4444444444444444,0.4642857142857143,0.7018658756173081,0.2540890565748688,0.404594634735421,0.3275678084125261,0.3,0.25,True,False,Historical data strictly prior to target patch.
+1.9.32,0,HISTORICAL_ONLY,SET_C,237,11,0.6363636363636364,0.6,0.6785714285714285,0.6538707387482758,0.23054916963709687,0.404594634735421,0.3275678084125261,0.3,0.25,True,False,Historical data strictly prior to target patch.
+1.9.32,25,RECENT_25,SET_B,262,11,0.7272727272727273,0.5714285714285714,0.7857142857142857,0.6300184911502185,0.21867508385840836,0.442498705180999,0.45499223108599396,0.3,0.3,True,False,Strict temporal window: 2024-12-08 to 2024-12-11 (< 2024-12-14).
+1.9.32,25,RECENT_25,SET_A,262,11,0.7272727272727273,0.5714285714285714,0.8214285714285714,0.6138026177418269,0.21105134750916488,0.442498705180999,0.45499223108599396,0.3,0.3,True,False,Strict temporal window: 2024-12-08 to 2024-12-11 (< 2024-12-14).
+1.9.32,25,RECENT_25,SET_C,262,11,0.6363636363636364,0.6,0.7857142857142856,0.5998232999003249,0.20465146751194307,0.442498705180999,0.45499223108599396,0.3,0.3,True,False,Strict temporal window: 2024-12-08 to 2024-12-11 (< 2024-12-14).
+1.9.32,50,RECENT_50,SET_B,0,11,,,,,,,,,,False,False,INFEASIBLE (available strict recent matches: 38 < 50).
+1.9.32,50,RECENT_50,SET_A,0,11,,,,,,,,,,False,False,INFEASIBLE (available strict recent matches: 38 < 50).
+1.9.32,50,RECENT_50,SET_C,0,11,,,,,,,,,,False,False,INFEASIBLE (available strict recent matches: 38 < 50).
+1.9.32,100,RECENT_100,SET_B,0,11,,,,,,,,,,False,False,INFEASIBLE (available strict recent matches: 38 < 100).
+1.9.32,100,RECENT_100,SET_A,0,11,,,,,,,,,,False,False,INFEASIBLE (available strict recent matches: 38 < 100).
+1.9.32,100,RECENT_100,SET_C,0,11,,,,,,,,,,False,False,INFEASIBLE (available strict recent matches: 38 < 100).
+1.9.32,150,RECENT_150,SET_B,0,11,,,,,,,,,,False,False,INFEASIBLE (available strict recent matches: 38 < 150).
+1.9.32,150,RECENT_150,SET_A,0,11,,,,,,,,,,False,False,INFEASIBLE (available strict recent matches: 38 < 150).
+1.9.32,150,RECENT_150,SET_C,0,11,,,,,,,,,,False,False,INFEASIBLE (available strict recent matches: 38 < 150).
+1.9.32,200,RECENT_200,SET_B,0,11,,,,,,,,,,False,False,INFEASIBLE (available strict recent matches: 38 < 200).
+1.9.32,200,RECENT_200,SET_A,0,11,,,,,,,,,,False,False,INFEASIBLE (available strict recent matches: 38 < 200).
+1.9.32,200,RECENT_200,SET_C,0,11,,,,,,,,,,False,False,INFEASIBLE (available strict recent matches: 38 < 200).
+1.8.44,0,HISTORICAL_ONLY,SET_B,111,7,0.2857142857142857,0.0,0.5,0.9753803428301977,0.3799622806199787,0.4838832719423631,0.30329963165417817,0.4,0.4,True,False,Historical data strictly prior to target patch.
+1.8.44,0,HISTORICAL_ONLY,SET_A,111,7,0.2857142857142857,0.0,0.5,1.0168470125844125,0.3967168806580164,0.4838832719423631,0.30329963165417817,0.4,0.4,True,False,Historical data strictly prior to target patch.
+1.8.44,0,HISTORICAL_ONLY,SET_C,111,7,0.42857142857142855,0.3333333333333333,0.7,0.807355616003915,0.30441140979857056,0.4838832719423631,0.30329963165417817,0.4,0.4,True,False,Historical data strictly prior to target patch.
+1.8.44,25,RECENT_25,SET_B,136,7,0.8571428571428571,0.8888888888888888,0.9,0.5518787856250887,0.18469317334554575,0.5696191626741937,0.5177149760451621,0.5,0.45,True,False,Strict temporal window: 2023-12-12T14:00:00Z to 2023-12-16T19:00:00Z (< 2023-12-17T19:00:00Z).
+1.8.44,25,RECENT_25,SET_A,136,7,0.8571428571428571,0.8888888888888888,0.9,0.584026901010777,0.1995318249137496,0.5696191626741937,0.5177149760451621,0.5,0.45,True,False,Strict temporal window: 2023-12-12T14:00:00Z to 2023-12-16T19:00:00Z (< 2023-12-17T19:00:00Z).
+1.8.44,25,RECENT_25,SET_C,136,7,0.8571428571428571,0.8888888888888888,0.9,0.5636185431101577,0.18973310458470527,0.5696191626741937,0.5177149760451621,0.5,0.45,True,False,Strict temporal window: 2023-12-12T14:00:00Z to 2023-12-16T19:00:00Z (< 2023-12-17T19:00:00Z).
+1.8.44,50,RECENT_50,SET_B,161,7,0.8571428571428571,0.8888888888888888,1.0,0.3517871555647526,0.09460699818867845,0.6552762685005645,0.6316576110033875,0.7,0.45,True,False,Strict temporal window: 2023-12-09T14:00:00Z to 2023-12-16T19:00:00Z (< 2023-12-17T19:00:00Z).
+1.8.44,50,RECENT_50,SET_A,161,7,0.8571428571428571,0.8888888888888888,1.0,0.3459964039697025,0.09280599541705024,0.6552762685005645,0.6316576110033875,0.7,0.45,True,False,Strict temporal window: 2023-12-09T14:00:00Z to 2023-12-16T19:00:00Z (< 2023-12-17T19:00:00Z).
+1.8.44,50,RECENT_50,SET_C,161,7,1.0,1.0,1.0,0.37593066801248654,0.10381262864826787,0.6552762685005645,0.6316576110033875,0.7,0.45,True,False,Strict temporal window: 2023-12-09T14:00:00Z to 2023-12-16T19:00:00Z (< 2023-12-17T19:00:00Z).
+1.8.44,100,RECENT_100,SET_B,0,7,,,,,,,,,,False,False,INFEASIBLE (available strict recent matches: 50 < 100).
+1.8.44,100,RECENT_100,SET_A,0,7,,,,,,,,,,False,False,INFEASIBLE (available strict recent matches: 50 < 100).
+1.8.44,100,RECENT_100,SET_C,0,7,,,,,,,,,,False,False,INFEASIBLE (available strict recent matches: 50 < 100).
+1.8.44,150,RECENT_150,SET_B,0,7,,,,,,,,,,False,False,INFEASIBLE (available strict recent matches: 50 < 150).
+1.8.44,150,RECENT_150,SET_A,0,7,,,,,,,,,,False,False,INFEASIBLE (available strict recent matches: 50 < 150).
+1.8.44,150,RECENT_150,SET_C,0,7,,,,,,,,,,False,False,INFEASIBLE (available strict recent matches: 50 < 150).
+1.8.44,200,RECENT_200,SET_B,0,7,,,,,,,,,,False,False,INFEASIBLE (available strict recent matches: 50 < 200).
+1.8.44,200,RECENT_200,SET_A,0,7,,,,,,,,,,False,False,INFEASIBLE (available strict recent matches: 50 < 200).
+1.8.44,200,RECENT_200,SET_C,0,7,,,,,,,,,,False,False,INFEASIBLE (available strict recent matches: 50 < 200).

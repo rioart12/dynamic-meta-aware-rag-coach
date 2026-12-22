@@ -1,0 +1,14 @@
+{
+  "metadata": {
+    "source": "mlbb_api/patches/1.8.30",
+    "patch": "1.8.30",
+    "date": "2023-11-07",
+    "hero": "Cecilion",
+    "source_type": "official_patch_notes",
+    "document_type": "patch_changes",
+    "change_type": "ADJUSTMENT"
+  },
+  "document_id": "patch_1.8.30_015_cecilion",
+  "title": "Patch 1.8.30 - Cecilion (ADJUSTMENT)",
+  "text": "Patch 1.8.30 Balance Adjustment for HERO: Cecilion\nRelease Date: 2023-11-07 | Season: 30\nAdjustment Type: ADJUSTMENT\nDeveloper Rationale / Summary: Cecilion's damage output has decreased since the revamp of Lightning Truncheon. We'll make up for that in this patch.\nStat & Skill Detail Changes: Skill 1 - Bat Impact Path Damage Bonus from Max Mana: 5% → 7% End Damage Bonus from Max Mana: 10% → 14%\n"
+}

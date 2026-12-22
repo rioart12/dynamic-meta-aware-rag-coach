@@ -1,0 +1,14 @@
+{
+  "metadata": {
+    "source": "mlbb_api/patches/2.1.95",
+    "patch": "2.1.95",
+    "date": "2026-08-04",
+    "hero": "Gord",
+    "source_type": "official_patch_notes",
+    "document_type": "patch_changes",
+    "change_type": "NERF"
+  },
+  "document_id": "patch_2.1.95_146_gord",
+  "title": "Patch 2.1.95 - Gord (NERF)",
+  "text": "Patch 2.1.95 Balance Adjustment for HERO: Gord\nRelease Date: 2026-08-04 | Season: 35\nAdjustment Type: NERF\nDeveloper Rationale / Summary: Slightly reduced his early-to-mid-game damage output.\nStat & Skill Detail Changes: Passive - Mystic Favor {{TextID|nerf\n"
+}

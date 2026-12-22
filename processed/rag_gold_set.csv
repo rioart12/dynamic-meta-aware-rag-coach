@@ -1,0 +1,73 @@
+query_id,gold_document_id,relevance,reason
+RAG-Q01-01,patch_1.8.30_018_nolan,2,Official balance adjustment notes for Nolan energy consumption and rift damage
+RAG-Q01-01,patch_1.8.30_030_baxia,2,Official balance adjustment notes for Baxia tank jungle/roamer counter prior to M5
+RAG-Q01-01,match_ev_match-m5-ko-01-g1,1,M5 knockout match executing Nolan jungle in tournament draft
+RAG-Q01-02,match_ev_match-m4-world-championship-r1m2-g1,2,M4 knockout match record confirming Valentina first pick victory
+RAG-Q01-02,match_ev_match-m4-world-championship-r1m2-g2,2,M4 knockout game 2 Valentina draft priority and execution
+RAG-Q01-02,match_ev_match-m4-world-championship-r3m1-g1,1,Supporting M4 upper bracket match contesting Valentina draft priority
+RAG-Q01-03,match_ev_match-mpl-id-s14-r1m1-g1,2,MPL ID S14 playoff match record demonstrating gold lane drafting priority
+RAG-Q01-03,match_ev_match-mpl-id-s14-r1m1-g2,2,MPL ID S14 playoff game 2 marksman execution and priority
+RAG-Q01-03,patch_1.8.30_004_roger,1,Preceding official patch balance adjustment for Roger wolf form attributes
+RAG-Q01-04,hero_kb_h026,2,Chou official knowledge profile documenting kick initiation and roamer crowd control
+RAG-Q01-04,hero_kb_h010,2,Franco official knowledge profile documenting Iron Hook suppression lockdown
+RAG-Q01-04,drift_h026_chou,1,Chou derived meta drift report for current patch viability
+RAG-Q02-01,patch_1.8.44_062_brody,2,Official patch notes on Brody physical burst damage scaling
+RAG-Q02-01,patch_1.8.44_076_bruno,2,Official patch notes on Bruno critical strike burst scaling
+RAG-Q02-01,match_ev_match-m5-ko-01-g3,1,M5 knockout match record executing burst marksman in draft
+RAG-Q02-02,match_ev_match-mpl-id-s12-r1m1-g1,2,MPL ID S12 match record drafting Terizla and Baxia into Fredrinn
+RAG-Q02-02,match_ev_match-mpl-id-s12-r1m1-g2,2,MPL ID S12 game 2 draft countering Fredrinn frontline sustain
+RAG-Q02-02,match_ev_match-m4-world-championship-r1m2-g1,1,Historical competitive match record of Fredrinn draft baseline
+RAG-Q02-03,match_ev_match-mpl-id-s14-r1m1-g1,2,MPL ID S14 match record drafting zoning burst into Faramis
+RAG-Q02-03,match_ev_match-mpl-id-s14-r1m1-g2,2,MPL ID S14 game 2 match execution countering teamfight resurrection
+RAG-Q02-03,patch_1.8.44_071_faramis,1,Official balance adjustment details for Faramis Cult Altar cooldown
+RAG-Q02-04,hero_kb_h126,2,Suyou official knowledge profile documenting assassin/fighter dual stance mechanics
+RAG-Q02-04,hero_kb_h010,2,Franco knowledge profile confirming suppression counter against mobile assassins
+RAG-Q02-04,drift_h126_suyou,1,Suyou meta drift report establishing current tier standing
+RAG-Q03-01,match_ev_match-mpl-id-s12-r1m2-g1,2,MPL ID S12 match record with direct Terizla vs Yu Zhong EXP lane confrontation
+RAG-Q03-01,match_ev_match-mpl-id-s12-r1m2-g2,2,MPL ID S12 game 2 direct EXP lane rematch between Terizla and Yu Zhong
+RAG-Q03-01,match_ev_match-m4-world-championship-r2m1-g1,1,Historical tournament baseline for Yu Zhong early wave dominance
+RAG-Q03-02,match_ev_match-m4-world-championship-r1m1-g1,2,M4 match record showing Brody vs Beatrix head-to-head gold lane duel
+RAG-Q03-02,match_ev_match-m4-world-championship-r1m1-g2,2,M4 game 2 gold lane duel demonstrating power spike timing
+RAG-Q03-02,match_ev_match-m4-world-championship-r1m3-g2,1,Supporting M4 gold lane match record for Beatrix trading patterns
+RAG-Q03-03,match_ev_match-mpl-id-s13-r1m1-g1,2,MPL ID S13 match record featuring Pharsa artillery vs Novaria astral recall
+RAG-Q03-03,match_ev_match-mpl-id-s13-r1m1-g2,2,MPL ID S13 game 2 mid lane vision control execution
+RAG-Q03-03,patch_1.8.44_101_novaria,1,Official balance adjustment notes on Novaria Astral Sphere vision
+RAG-Q03-04,hero_kb_h026,2,Chou official attributes and passive Only Fast damage scaling at level 1
+RAG-Q03-04,hero_kb_h103,2,"Paquito official attributes, Champ Stance shield values, and early trade combos"
+RAG-Q03-04,drift_h026_chou,1,Chou meta drift analysis establishing lane viability
+RAG-Q04-01,match_ev_match-mpl-id-s13-r3m1-g1,2,MPL ID S13 match record executing Estes healer + Barats tank jungler victory
+RAG-Q04-01,match_ev_match-mpl-id-s13-r3m1-g2,2,MPL ID S13 game 2 sustain composition teamfight execution
+RAG-Q04-01,patch_1.8.44_045_barats,1,Official patch notes detailing Barats Big Guy stacks and hybrid defense
+RAG-Q04-02,match_ev_match-m4-world-championship-r3m1-g3,2,M4 knockout match record executing double suppression hook lockdown victory
+RAG-Q04-02,match_ev_match-m4-world-championship-r3m1-g2,2,M4 knockout game 2 executing coordinated pick-off rotation
+RAG-Q04-02,match_ev_match-m4-world-championship-r2m1-g3,1,Supporting M4 tournament match record for pick-off composition
+RAG-Q04-03,match_ev_match-m5-ko-01-g4,2,M5 knockout match record with Guinevere dive initiating victory
+RAG-Q04-03,match_ev_match-m5-ko-02-g2,2,M5 knockout match record demonstrating Diggie Time Journey protection
+RAG-Q04-03,patch_1.8.30_011_guinevere,1,Patch 1.8.30 official balance change introducing Guinevere airborne buff
+RAG-Q04-04,hero_kb_h049,2,Hylos knowledge profile documenting Glorious Pathway team acceleration and HP bulk
+RAG-Q04-04,hero_kb_h091,2,Cecilion knowledge profile documenting mana pool scaling and Bat Impact late burst
+RAG-Q04-04,drift_h049_hylos,1,Hylos meta drift report documenting Tier S frontline ranking
+RAG-Q05-01,patch_1.8.30_003_joy,2,Patch 1.8.30 official developer balance adjustments for Joy dash immunity and ultimate
+RAG-Q05-01,patch_1.8.30_001_masha,2,Patch 1.8.30 official balance adjustments for Masha HP bars and energy mechanics
+RAG-Q05-01,patch_1.8.30_000_moskov,1,Patch 1.8.30 anchor patch document defining update scope
+RAG-Q05-02,patch_1.8.44_041_vexana,2,Patch 1.8.44 official balance adjustments for Vexana Eternal Guard spawn attack
+RAG-Q05-02,patch_1.8.44_042_nana,2,Patch 1.8.44 official balance adjustments for Nana Molina Smooch morph burst
+RAG-Q05-02,patch_1.8.44_043_balmond,1,Patch 1.8.44 companion balance changes establishing jungle balance context
+RAG-Q05-03,patch_2.1.95_145_kaja,2,Patch 2.1.95 official balance adjustment notes for Kaja Wrath Sanction damage
+RAG-Q05-03,patch_2.1.95_146_gord,2,Patch 2.1.95 official balance adjustment notes for Gord Mystic Projectile radius
+RAG-Q05-03,patch_2.1.95_147_novaria,1,Companion balance adjustment notes in Patch 2.1.95
+RAG-Q05-04,patch_2.1.95_147_novaria,2,Patch 2.1.95 official balance adjustment notes for Novaria Astral Recall slow
+RAG-Q05-04,hero_kb_h119,1,Novaria hero knowledge base profile documenting skill mechanics and baseline range
+RAG-Q05-04,drift_h119_novaria,1,Novaria meta drift report documenting tier evolution
+RAG-Q06-01,drift_h080_guinevere,2,Guinevere meta drift report documenting drop from Tier S to Tier C (-2 tier steps)
+RAG-Q06-01,hero_kb_h080,2,Guinevere official knowledge profile showing current pro contest rate collapse to 0.0%
+RAG-Q06-01,patch_1.8.30_011_guinevere,1,Historical balance record highlighting previous peak strength mechanism
+RAG-Q06-02,patch_1.8.30_024_mathilda,2,Patch 1.8.30 balance notes buffing Mathilda Guiding Wind flight and shield
+RAG-Q06-02,match_ev_match-m5-ko-01-g1,2,M5 knockout match evidence confirming 100% contest priority for Mathilda
+RAG-Q06-02,match_ev_match-mpl-id-s12-r1m1-g1,1,Pre-buff MPL S12 tournament record establishing baseline contest rate
+RAG-Q06-03,match_ev_match-mpl-id-s12-r1m1-g1,2,MPL ID S12 match record demonstrating Baxia tank jungle objective control
+RAG-Q06-03,match_ev_match-mpl-id-s12-r1m2-g1,2,MPL ID S12 match record demonstrating Fredrinn frontline objective control
+RAG-Q06-03,match_ev_match-m4-world-championship-r1m2-g1,1,M4 historical competitive record showing transition from pure assassins to tanks
+RAG-Q06-04,match_ev_match-m4-world-championship-r1m4-g2,2,M4 match record showing Wanwan slipping through bans and picked
+RAG-Q06-04,match_ev_match-m4-world-championship-r2m1-g1,2,M4 match record showing counterplay against Wanwan Crossbow of Tang
+RAG-Q06-04,match_ev_match-m4-world-championship-r1m1-g1,1,Early M4 match record reflecting lingering ban priority

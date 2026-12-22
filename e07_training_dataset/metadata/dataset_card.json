@@ -1,0 +1,34 @@
+{
+  "dataset_name": "MLBB Dynamic Meta-Aware Coaching Benchmark (E07)",
+  "version": "1.0.0",
+  "description": "Grounded instruction-tuning and evaluation dataset for Mobile Legends: Bang Bang esports coaching under shifting patches and temporal constraints.",
+  "source": "Professional tournament records (M4, M5, M6, MPL S12, S13, S14), official Moonton patch notes, and empirical meta drift tracking.",
+  "creation_method": "Deterministic retrieval and temporal filtering from 700 verified corpus documents.",
+  "number_of_examples": 96,
+  "train_examples": 68,
+  "validation_examples": 16,
+  "test_examples": 12,
+  "categories": [
+    "Draft Recommendation",
+    "Counter Recommendation",
+    "Lane Matchup",
+    "Team Composition",
+    "Patch Adaptation",
+    "Meta Change Explanation"
+  ],
+  "patches": [
+    "1.7.44",
+    "1.8.20",
+    "1.8.30",
+    "1.8.44",
+    "1.8.84",
+    "1.9.20",
+    "1.9.32",
+    "2.1.88",
+    "2.1.95"
+  ],
+  "temporal_range": "2023-01-09 to 2026-08-20",
+  "leakage_checks": "100% verified temporal validity (doc.date <= query.query_date and doc.patch <= query.target_patch).",
+  "known_limitations": "Instruction-tuning targets reflect grounded retrieval evidence templates; human expert panel evaluation is structured via human_evaluation_template.csv.",
+  "license": "CC-BY-NC-4.0 (Research & Academic Use Only)"
+}

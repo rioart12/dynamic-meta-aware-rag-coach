@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "source": "hero_meta.csv",
+    "patch": "2.1.88",
+    "date": "2026-08-20",
+    "hero": "Esmeralda",
+    "source_type": "structured_feature_store",
+    "document_type": "hero_knowledge",
+    "role": "Tank",
+    "tier": "B"
+  },
+  "document_id": "hero_kb_h081",
+  "title": "Hero Knowledge Profile: Esmeralda",
+  "text": "Hero: Esmeralda (ID: h081)\nPrimary Role: Tank | Secondary: Mage\nRecommended Lane: nan\nDamage Type: magic | Resource: mana\nSpecialties: Regen, Mixed Damage\nBase Attributes (Lvl 1): HP=2573 (+191.5/lvl), Phys Atk=114 (+5.5/lvl), Phys Def=21, Magic Def=15, Move Speed=240\nCurrent Meta Tier: Tier B\nPro Tournament Stats: Win Rate=nan, Contest Rate=nan, Category=nan\nKey Counters: No hard counters recorded\nKey Synergies: No established synergies recorded\n"
+}

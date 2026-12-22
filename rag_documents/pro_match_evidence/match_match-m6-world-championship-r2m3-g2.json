@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.9.32",
+    "date": "2024-12-11",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "BLUE",
+    "tournament": "M6 World Championship",
+    "match_id": "match-m6-world-championship-r2m3-g2",
+    "season": "6",
+    "blue_team": "RRQ Hoshi",
+    "red_team": "Selangor Red Giants",
+    "blue_picks": "Gloo, Joy, Kadita, Bruno, Khaleed",
+    "red_picks": "Gatotkaca, Suyou, Vexana, Moskov, Guinevere"
+  },
+  "document_id": "match_ev_match-m6-world-championship-r2m3-g2",
+  "title": "Match Evidence: match-m6-world-championship-r2m3-g2 (BLUE Win)",
+  "text": "Competitive Tournament Match Evidence: match-m6-world-championship-r2m3-g2\nTournament: M6 World Championship (Knockout Stage) | Format: BO5 (Game 2)\nDate: 2024-12-11 | Patch: 1.9.32\nDuration: 14:40 (880 seconds)\nBlue Side Team: RRQ Hoshi\n  - Blue Picks: Gloo, Joy, Kadita, Bruno, Khaleed\n  - Blue Bans : Chou, Hilda, Mathilda, Chip, Belerick\nRed Side Team: Selangor Red Giants\n  - Red Picks : Gatotkaca, Suyou, Vexana, Moskov, Guinevere\n  - Red Bans  : Zhuxin, Phoveus, Fanny, Yve, Pharsa\nResult: BLUE Side Victory (RRQ Hoshi won)\nKey Observation: RRQ Hoshi won on BLUE side executing the draft [Gloo, Joy, Kadita, Bruno, Khaleed].\n"
+}

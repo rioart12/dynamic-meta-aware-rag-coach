@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "source": "hero_meta.csv",
+    "patch": "2.1.88",
+    "date": "2026-08-20",
+    "hero": "X.Borg",
+    "source_type": "structured_feature_store",
+    "document_type": "hero_knowledge",
+    "role": "Fighter",
+    "tier": "C"
+  },
+  "document_id": "hero_kb_h083",
+  "title": "Hero Knowledge Profile: X.Borg",
+  "text": "Hero: X.Borg (ID: h083)\nPrimary Role: Fighter | Secondary: None\nRecommended Lane: nan\nDamage Type: physical | Resource: energy\nSpecialties: Regen, Burst\nBase Attributes (Lvl 1): HP=998 (+109.0/lvl), Phys Atk=117 (+8.21/lvl), Phys Def=25, Magic Def=15, Move Speed=260\nCurrent Meta Tier: Tier C\nPro Tournament Stats: Win Rate=0.0, Contest Rate=0.0351, Category=LOW_CONTEST\nKey Counters: Dyrroth (100.0%); Baxia (100.0%); Novaria (100.0%); Brody (100.0%)\nKey Synergies: No established synergies recorded\n"
+}

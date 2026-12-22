@@ -1,0 +1,14 @@
+{
+  "metadata": {
+    "source": "mlbb_api/patches/1.8.30",
+    "patch": "1.8.30",
+    "date": "2023-11-07",
+    "hero": "Angela",
+    "source_type": "official_patch_notes",
+    "document_type": "patch_changes",
+    "change_type": "ADJUSTMENT"
+  },
+  "document_id": "patch_1.8.30_025_angela",
+  "title": "Patch 1.8.30 - Angela (ADJUSTMENT)",
+  "text": "Patch 1.8.30 Balance Adjustment for HERO: Angela\nRelease Date: 2023-11-07 | Season: 30\nAdjustment Type: ADJUSTMENT\nDeveloper Rationale / Summary: We noticed that Angela was being used for Mid Lane in higher play and tournament matches. We feel that this will reduce the usage rate of Mage Heroes, so we are nerfing Angela's lane-clearing efficiency to make her less competitive and take longer to reach maximum speed.\nStat & Skill Detail Changes: Passive - Smart Heart Each stack increases the Movement Speed by 15%, up to 2 stacks → Each stack increases the Movement Speed by 7.5%, up to 4 stacks. Skill 1 - {{ai|Angela|Love Wav\n"
+}

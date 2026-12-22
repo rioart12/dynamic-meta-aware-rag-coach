@@ -1,0 +1,44 @@
+{
+  "query_id": "E06B-Q03-04",
+  "sub_experiment": "E06-B_Temporal_Conflict",
+  "query_type": "Lane Matchup",
+  "query_date": "2026-08-20",
+  "target_patch": "2.1.88",
+  "query_text": "Analisis laning trade level 1-4 EXP lane Chou vs Paquito berdasarkan base stats per 20 Agustus 2026",
+  "retrieval_method": "dynamic_meta_aware",
+  "evidence": [
+    {
+      "document_id": "hero_kb_h100",
+      "rank": 1,
+      "score": 0.939,
+      "source": "hero_meta.csv",
+      "date": "2026-08-20",
+      "patch": "2.1.88",
+      "source_type": "structured_feature_store",
+      "title": "Hero Knowledge Profile: Brody",
+      "text": "Hero: Brody (ID: h100)\nPrimary Role: Marksman | Secondary: None\nRecommended Lane: Gold\nDamage Type: physical | Resource: mana\nSpecialties: Burst, Finisher\nBase Attributes (Lvl 1): HP=2288 (+164.93/lvl), Phys Atk=105 (+10.0/lvl), Phys Def=20, Magic Def=15, Move Speed=253\nCurrent Meta Tier: Tier B\nPro Tournament Stats: Win Rate=0.6154, Contest Rate=0.3333, Category=MEDIUM_CONTEST\nKey Counters: Valentina (57.1%); Fredrinn (75.0%); Paquito (75.0%)\nKey Synergies: Novaria (75.0%); Mathilda (100.0%); Fredrinn (100.0%); Arlott (66.7%)\n"
+    },
+    {
+      "document_id": "hero_kb_h076",
+      "rank": 2,
+      "score": 0.9345,
+      "source": "hero_meta.csv",
+      "date": "2026-08-20",
+      "patch": "2.1.88",
+      "source_type": "structured_feature_store",
+      "title": "Hero Knowledge Profile: Faramis",
+      "text": "Hero: Faramis (ID: h076)\nPrimary Role: Mage | Secondary: Support\nRecommended Lane: Mid\nDamage Type: magic | Resource: mana\nSpecialties: Guard, Charge\nBase Attributes (Lvl 1): HP=2543 (+168.5/lvl), Phys Atk=143 (+5.21/lvl), Phys Def=20, Magic Def=15, Move Speed=245\nCurrent Meta Tier: Tier D\nPro Tournament Stats: Win Rate=0.5417, Contest Rate=0.8596, Category=HIGH_CONTEST\nKey Counters: Valentina (55.6%); Arlott (57.1%); Terizla (80.0%); Paquito (75.0%)\nKey Synergies: Brody (66.7%); Khaleed (80.0%); Fredrinn (80.0%); Mathilda (75.0%)\n"
+    },
+    {
+      "document_id": "hero_kb_h103",
+      "rank": 3,
+      "score": 0.9109,
+      "source": "hero_meta.csv",
+      "date": "2026-08-20",
+      "patch": "2.1.88",
+      "source_type": "structured_feature_store",
+      "title": "Hero Knowledge Profile: Paquito",
+      "text": "Hero: Paquito (ID: h103)\nPrimary Role: Fighter | Secondary: Assassin\nRecommended Lane: nan\nDamage Type: physical | Resource: none\nSpecialties: Chase, Damage\nBase Attributes (Lvl 1): HP=2798 (+190.0/lvl), Phys Atk=121 (+10.07/lvl), Phys Def=22, Magic Def=15, Move Speed=260\nCurrent Meta Tier: Tier S\nPro Tournament Stats: Win Rate=0.6667, Contest Rate=0.3509, Category=MEDIUM_CONTEST\nKey Counters: Beatrix (100.0%); Gloo (100.0%); Joy (100.0%)\nKey Synergies: Valentina (50.0%); Fredrinn (75.0%); Novaria (100.0%); Arlott (100.0%)\n"
+    }
+  ]
+}

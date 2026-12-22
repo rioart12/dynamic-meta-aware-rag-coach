@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "source": "meta_drift.csv",
+    "patch": "2.1.88",
+    "date": "2026-08-20",
+    "hero": "Brody",
+    "source_type": "derived_drift_analytics",
+    "document_type": "meta_drift",
+    "shift_category": "MODERATE_SHIFT",
+    "tier_step_delta": 0
+  },
+  "document_id": "drift_h100_brody",
+  "title": "Meta Drift Analysis: Brody (B (Unchanged))",
+  "text": "Meta Drift Report: Brody (Role: Marksman, Lane: Gold)\nChronological Transition: Patch 1.8.44 -> Patch 2.1.88\nTier Evolution: B (Unchanged)\nContest Rate Shift: +23.47% (Pick Shift: +19.19%, Ban Shift: +4.27%)\nObserved Win Rate Shift: -31.84%\nDrift Magnitude Score: 18.94/100 | Classification: MODERATE_SHIFT\nCoaching Implication: Brody experienced a Moderate Shift. Priority in draft planning should be adjusted accordingly.\n"
+}

@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "source": "hero_meta.csv",
+    "patch": "2.1.88",
+    "date": "2026-08-20",
+    "hero": "Natan",
+    "source_type": "structured_feature_store",
+    "document_type": "hero_knowledge",
+    "role": "Marksman",
+    "tier": "D"
+  },
+  "document_id": "hero_kb_h107",
+  "title": "Hero Knowledge Profile: Natan",
+  "text": "Hero: Natan (ID: h107)\nPrimary Role: Marksman | Secondary: None\nRecommended Lane: Gold\nDamage Type: magic | Resource: mana\nSpecialties: Burst, Magic Damage\nBase Attributes (Lvl 1): HP=2285 (+159.86/lvl), Phys Atk=110 (+11.0/lvl), Phys Def=17, Magic Def=15, Move Speed=245\nCurrent Meta Tier: Tier D\nPro Tournament Stats: Win Rate=nan, Contest Rate=nan, Category=nan\nKey Counters: No hard counters recorded\nKey Synergies: No established synergies recorded\n"
+}

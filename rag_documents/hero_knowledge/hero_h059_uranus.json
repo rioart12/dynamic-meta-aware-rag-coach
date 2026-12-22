@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "source": "hero_meta.csv",
+    "patch": "2.1.88",
+    "date": "2026-08-20",
+    "hero": "Uranus",
+    "source_type": "structured_feature_store",
+    "document_type": "hero_knowledge",
+    "role": "Tank",
+    "tier": "A"
+  },
+  "document_id": "hero_kb_h059",
+  "title": "Hero Knowledge Profile: Uranus",
+  "text": "Hero: Uranus (ID: h059)\nPrimary Role: Tank | Secondary: None\nRecommended Lane: nan\nDamage Type: magic | Resource: mana\nSpecialties: Regen\nBase Attributes (Lvl 1): HP=2489 (+180.0/lvl), Phys Atk=115 (+7.29/lvl), Phys Def=14, Magic Def=15, Move Speed=260\nCurrent Meta Tier: Tier A\nPro Tournament Stats: Win Rate=0.5, Contest Rate=0.1579, Category=LOW_CONTEST\nKey Counters: Yu Zhong (100.0%); Baxia (100.0%); Faramis (100.0%); Dyrroth (100.0%)\nKey Synergies: Faramis (50.0%); Nolan (100.0%); Beatrix (100.0%); Fredrinn (100.0%)\n"
+}

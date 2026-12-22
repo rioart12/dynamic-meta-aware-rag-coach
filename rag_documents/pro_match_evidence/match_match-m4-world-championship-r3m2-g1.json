@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.7.44",
+    "date": "2023-01-12",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "RED",
+    "tournament": "M4 World Championship",
+    "match_id": "match-m4-world-championship-r3m2-g1",
+    "season": "4",
+    "blue_team": "RRQ Akira",
+    "red_team": "The Valley",
+    "blue_picks": "Joy, Martis, Pharsa, Claude, Mathilda",
+    "red_picks": "Grock, Karina, Yve, Karrie, Khufra"
+  },
+  "document_id": "match_ev_match-m4-world-championship-r3m2-g1",
+  "title": "Match Evidence: match-m4-world-championship-r3m2-g1 (RED Win)",
+  "text": "Competitive Tournament Match Evidence: match-m4-world-championship-r3m2-g1\nTournament: M4 World Championship (Knockout Stage) | Format: BO5 (Game 1)\nDate: 2023-01-12 | Patch: 1.7.44\nDuration: 14:11 (851 seconds)\nBlue Side Team: RRQ Akira\n  - Blue Picks: Joy, Martis, Pharsa, Claude, Mathilda\n  - Blue Bans : Gloo, Lolita, Barats, Fredrinn, Thamuz\nRed Side Team: The Valley\n  - Red Picks : Grock, Karina, Yve, Karrie, Khufra\n  - Red Bans  : Wanwan, Kaja, Benedetta, Chou, Yz\nResult: RED Side Victory (The Valley won)\nKey Observation: The Valley won on RED side executing the draft [Grock, Karina, Yve, Karrie, Khufra].\n"
+}

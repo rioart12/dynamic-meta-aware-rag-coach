@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "source": "meta_drift.csv",
+    "patch": "2.1.88",
+    "date": "2026-08-20",
+    "hero": "Belerick",
+    "source_type": "derived_drift_analytics",
+    "document_type": "meta_drift",
+    "shift_category": "META_SURGE",
+    "tier_step_delta": 3
+  },
+  "document_id": "drift_h070_belerick",
+  "title": "Meta Drift Analysis: Belerick (C -> S (+3))",
+  "text": "Meta Drift Report: Belerick (Role: Tank, Lane: Roam)\nChronological Transition: Patch 1.8.44 -> Patch 2.1.88\nTier Evolution: C -> S (+3)\nContest Rate Shift: +73.00% (Pick Shift: +57.50%, Ban Shift: +15.50%)\nObserved Win Rate Shift: +11.80%\nDrift Magnitude Score: 50.74/100 | Classification: META_SURGE\nCoaching Implication: Belerick experienced a Meta Surge. Priority in draft planning should be adjusted accordingly.\n"
+}

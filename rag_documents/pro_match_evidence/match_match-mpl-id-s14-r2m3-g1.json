@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.9.20",
+    "date": "2024-10-25",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "BLUE",
+    "tournament": "MPL Indonesia Season 14",
+    "match_id": "match-mpl-id-s14-r2m3-g1",
+    "season": "14",
+    "blue_team": "btr",
+    "red_team": "geek fam id",
+    "blue_picks": "Arlott, Suyou, Luo Yi, Natan, Gatotkaca",
+    "red_picks": "Hylos, Joy, Zhuxin, Moskov, Tigreal"
+  },
+  "document_id": "match_ev_match-mpl-id-s14-r2m3-g1",
+  "title": "Match Evidence: match-mpl-id-s14-r2m3-g1 (BLUE Win)",
+  "text": "Competitive Tournament Match Evidence: match-mpl-id-s14-r2m3-g1\nTournament: MPL Indonesia Season 14 (Playoffs) | Format: BO5 (Game 1)\nDate: 2024-10-25 | Patch: 1.9.20\nDuration: 23:54 (1434 seconds)\nBlue Side Team: btr\n  - Blue Picks: Arlott, Suyou, Luo Yi, Natan, Gatotkaca\n  - Blue Bans : Helcurt, Phoveus, Chip, Alpha, Nolan\nRed Side Team: geek fam id\n  - Red Picks : Hylos, Joy, Zhuxin, Moskov, Tigreal\n  - Red Bans  : Mathilda, Wanwan, Yve, Harith, Beatrix\nResult: BLUE Side Victory (btr won)\nKey Observation: btr won on BLUE side executing the draft [Arlott, Suyou, Luo Yi, Natan, Gatotkaca].\n"
+}

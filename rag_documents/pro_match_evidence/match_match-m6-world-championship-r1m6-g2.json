@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.9.32",
+    "date": "2024-12-10",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "BLUE",
+    "tournament": "M6 World Championship",
+    "match_id": "match-m6-world-championship-r1m6-g2",
+    "season": "6",
+    "blue_team": "Team Vamos",
+    "red_team": "Team Spirit",
+    "blue_picks": "Cici, Suyou, Valentina, Harith, Gatotkaca",
+    "red_picks": "Hylos, Joy, Yve, Wanwan, Mathilda"
+  },
+  "document_id": "match_ev_match-m6-world-championship-r1m6-g2",
+  "title": "Match Evidence: match-m6-world-championship-r1m6-g2 (BLUE Win)",
+  "text": "Competitive Tournament Match Evidence: match-m6-world-championship-r1m6-g2\nTournament: M6 World Championship (Knockout Stage) | Format: BO5 (Game 2)\nDate: 2024-12-10 | Patch: 1.9.32\nDuration: 11:45 (705 seconds)\nBlue Side Team: Team Vamos\n  - Blue Picks: Cici, Suyou, Valentina, Harith, Gatotkaca\n  - Blue Bans : Fanny, Bruno, Gloo, Faramis, Luo Yi\nRed Side Team: Team Spirit\n  - Red Picks : Hylos, Joy, Yve, Wanwan, Mathilda\n  - Red Bans  : Zhuxin, Phoveus, Hilda, Chou, Khaleed\nResult: BLUE Side Victory (Team Vamos won)\nKey Observation: Team Vamos won on BLUE side executing the draft [Cici, Suyou, Valentina, Harith, Gatotkaca].\n"
+}

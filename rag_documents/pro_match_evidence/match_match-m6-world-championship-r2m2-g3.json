@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.9.32",
+    "date": "2024-12-08",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "BLUE",
+    "tournament": "M6 World Championship",
+    "match_id": "match-m6-world-championship-r2m2-g3",
+    "season": "6",
+    "blue_team": "RRQ Hoshi",
+    "red_team": "Team Liquid ID",
+    "blue_picks": "Phoveus, Suyou, Yve, Granger, Belerick",
+    "red_picks": "Gloo, Joy, Valentina, Bruno, Carmilla"
+  },
+  "document_id": "match_ev_match-m6-world-championship-r2m2-g3",
+  "title": "Match Evidence: match-m6-world-championship-r2m2-g3 (BLUE Win)",
+  "text": "Competitive Tournament Match Evidence: match-m6-world-championship-r2m2-g3\nTournament: M6 World Championship (Knockout Stage) | Format: BO5 (Game 3)\nDate: 2024-12-08 | Patch: 1.9.32\nDuration: 12:35 (755 seconds)\nBlue Side Team: RRQ Hoshi\n  - Blue Picks: Phoveus, Suyou, Yve, Granger, Belerick\n  - Blue Bans : Fanny, Hilda, Chou, Chip, Khaleed\nRed Side Team: Team Liquid ID\n  - Red Picks : Gloo, Joy, Valentina, Bruno, Carmilla\n  - Red Bans  : Zhuxin, Mathilda, Alpha, Franco, Harith\nResult: BLUE Side Victory (RRQ Hoshi won)\nKey Observation: RRQ Hoshi won on BLUE side executing the draft [Phoveus, Suyou, Yve, Granger, Belerick].\n"
+}

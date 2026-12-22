@@ -1,0 +1,26 @@
+claim_id,query_id,claim_text,gold_evidence_count,static_gold_hits_top3,dynamic_gold_hits_top3,static_grounding_score,dynamic_grounding_score,static_is_grounded,dynamic_is_grounded
+CLM-Q01-01-A,RAG-Q01-01,Baxia roamer efektif meng-counter mobilitas dan burst heal Nolan pada M5,2,1,0,0.5,0.0,True,False
+CLM-Q01-01-B,RAG-Q01-01,Nolan adalah first pick priority jungle pada patch 1.8.44 M5,2,1,0,0.5,0.0,True,False
+CLM-Q01-02-A,RAG-Q01-02,Valentina memiliki win rate dan priority first pick tinggi pada fase knockout M4,2,0,0,0.0,0.0,False,False
+CLM-Q01-03-A,RAG-Q01-03,Harith dan Roger menjadi pilihan utama gold lane dengan hybrid damage scaling di MPL S14,2,0,0,0.0,0.0,False,False
+CLM-Q01-04-A,RAG-Q01-04,Chou dan Franco adalah inisiator roamer dengan spesialisasi single-target lockdown pada tier saat ini,2,0,0,0.0,0.0,False,False
+CLM-Q02-01-A,RAG-Q02-01,Brody dan Bruno mampu menekan Claude sebelum mendapatkan item core attack speed,3,0,0,0.0,0.0,False,False
+CLM-Q02-02-A,RAG-Q02-02,Terizla dan Baxia mampu menahan inisiasi sustain Fredrinn di MPL S12,2,0,0,0.0,0.0,False,False
+CLM-Q02-03-A,RAG-Q02-03,Burst zoning Pharsa membatasi efektivitas Cult Altar Faramis pada teamfight MPL S14,2,0,0,0.0,0.0,False,False
+CLM-Q02-04-A,RAG-Q02-04,Suppression Franco menghentikan mobilitas assassin Suyou secara instan,2,0,1,0.0,0.5,False,True
+CLM-Q03-01-A,RAG-Q03-01,Yu Zhong unggul trading level 1-3 melawan Terizla berkat pasif Cursing Touch,2,0,0,0.0,0.0,False,False
+CLM-Q03-02-A,RAG-Q03-02,Brody unggul burst damage level 1-4 melawan Beatrix pada turnamen M4,2,0,0,0.0,0.0,False,False
+CLM-Q03-03-A,RAG-Q03-03,Novaria mengontrol vision range sementara Pharsa mendominasi area choke point di MPL S13,2,0,0,0.0,0.0,False,False
+CLM-Q03-04-A,RAG-Q03-04,Paquito memiliki shield trading lebih konsisten dibanding Chou pada laning level 1-2,2,1,1,0.5,0.5,True,True
+CLM-Q04-01-A,RAG-Q04-01,Sinergi Estes dan Barats menciptakan sustain frontline defensif di MPL S13,2,0,1,0.0,0.5,False,True
+CLM-Q04-02-A,RAG-Q04-02,Kaja dan Franco memberikan chain crowd control suppression tak terhindarkan di M4,2,0,0,0.0,0.0,False,False
+CLM-Q04-03-A,RAG-Q04-03,Diggie Time Journey secara efektif membatalkan inisiasi dive Guinevere di M5,2,1,0,0.5,0.0,True,False
+CLM-Q04-04-A,RAG-Q04-04,Hylos frontline memberikan waktu bagi Cecilion mencapai stack late-game,2,1,1,0.5,0.5,True,True
+CLM-Q05-01-A,RAG-Q05-01,Patch 1.8.30 menyesuaikan mekanik dash Joy dan sistem bar HP Masha,2,1,2,0.5,1.0,True,True
+CLM-Q05-02-A,RAG-Q05-02,Patch 1.8.44 memberikan penyesuaian burst damage pada Eternal Guard Vexana dan Molina Nana,2,1,2,0.5,1.0,True,True
+CLM-Q05-03-A,RAG-Q05-03,Patch 2.1.95 mengubah efektivitas Wrath Sanction Kaja dan Mystic Projectile Gord,2,2,2,1.0,1.0,True,True
+CLM-Q05-04-A,RAG-Q05-04,Patch 2.1.95 mengurangi efek slow pada skill Astral Recall Novaria,2,1,1,0.5,0.5,True,True
+CLM-Q06-01-A,RAG-Q06-01,Guinevere turun dari Tier S ke Tier C dengan penurunan contest rate pro sebesar 100%,2,1,1,0.5,0.5,True,True
+CLM-Q06-02-A,RAG-Q06-02,Buff Patch 1.8.30 pada skill Guiding Wind menyebabkan lonjakan pick/ban Mathilda di M5,2,0,0,0.0,0.0,False,False
+CLM-Q06-03-A,RAG-Q06-03,"MPL ID S12 didominasi utility tank jungler (Baxia, Fredrinn) untuk kontrol objektif",2,0,0,0.0,0.0,False,False
+CLM-Q06-04-A,RAG-Q06-04,Penyesuaian beruntun mengurangi status must-ban Wanwan pada turnamen M4,2,0,0,0.0,0.0,False,False

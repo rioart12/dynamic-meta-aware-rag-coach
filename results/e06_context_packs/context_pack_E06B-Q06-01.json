@@ -1,0 +1,44 @@
+{
+  "query_id": "E06B-Q06-01",
+  "sub_experiment": "E06-B_Temporal_Conflict",
+  "query_type": "Meta Change Explanation",
+  "query_date": "2026-08-20",
+  "target_patch": "2.1.88",
+  "query_text": "Mengapa Guinevere mengalami penurunan drastis dari Tier S ke Tier C per 20 Agustus 2026",
+  "retrieval_method": "dynamic_meta_aware",
+  "evidence": [
+    {
+      "document_id": "drift_h080_guinevere",
+      "rank": 1,
+      "score": 0.97,
+      "source": "meta_drift.csv",
+      "date": "2026-08-20",
+      "patch": "2.1.88",
+      "source_type": "derived_drift_analytics",
+      "title": "Meta Drift Analysis: Guinevere (S -> C (-3))",
+      "text": "Meta Drift Report: Guinevere (Role: Fighter, Lane: nan)\nChronological Transition: Patch 1.8.44 -> Patch 2.1.88\nTier Evolution: S -> C (-3)\nContest Rate Shift: -80.00% (Pick Shift: -18.07%, Ban Shift: -61.93%)\nObserved Win Rate Shift: +0.00%\nDrift Magnitude Score: 50.0/100 | Classification: META_COLLAPSE\nCoaching Implication: Guinevere experienced a Meta Collapse. Priority in draft planning should be adjusted accordingly.\n"
+    },
+    {
+      "document_id": "hero_kb_h080",
+      "rank": 2,
+      "score": 0.8037,
+      "source": "hero_meta.csv",
+      "date": "2026-08-20",
+      "patch": "2.1.88",
+      "source_type": "structured_feature_store",
+      "title": "Hero Knowledge Profile: Guinevere",
+      "text": "Hero: Guinevere (ID: h080)\nPrimary Role: Fighter | Secondary: None\nRecommended Lane: nan\nDamage Type: magic | Resource: none\nSpecialties: Burst, Magic Damage\nBase Attributes (Lvl 1): HP=2350 (+212.0/lvl), Phys Atk=126 (+9.21/lvl), Phys Def=18, Magic Def=15, Move Speed=260\nCurrent Meta Tier: Tier C\nPro Tournament Stats: Win Rate=0.4375, Contest Rate=1.0, Category=HIGH_CONTEST\nKey Counters: Nolan (100.0%); Terizla (100.0%); Wanwan (66.7%); Beatrix (100.0%)\nKey Synergies: Dyrroth (50.0%); Lylia (50.0%); Yve (100.0%); Arlott (50.0%)\n"
+    },
+    {
+      "document_id": "drift_ba_hirara_hirara",
+      "rank": 3,
+      "score": 0.784,
+      "source": "meta_drift.csv",
+      "date": "2026-08-20",
+      "patch": "2.1.88",
+      "source_type": "derived_drift_analytics",
+      "title": "Meta Drift Analysis: Hirara (C -> S (+3))",
+      "text": "Meta Drift Report: Hirara (Role: Assassin, Lane: Jungle)\nChronological Transition: Patch 1.8.44 -> Patch 2.1.88\nTier Evolution: C -> S (+3)\nContest Rate Shift: +87.80% (Pick Shift: +78.00%, Ban Shift: +9.80%)\nObserved Win Rate Shift: +0.70%\nDrift Magnitude Score: 53.33/100 | Classification: META_SURGE\nCoaching Implication: Hirara experienced a Meta Surge. Priority in draft planning should be adjusted accordingly.\n"
+    }
+  ]
+}

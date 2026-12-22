@@ -1,0 +1,120 @@
+{
+  "query_id": "RAG-Q05-03",
+  "query_type": "Patch Adaptation",
+  "decision_date": "2026-08-20",
+  "decision_patch": "2.1.95",
+  "query_text": "Dampak penyesuaian balance Patch 2.1.95 terhadap efektivitas Kaja dan Gord",
+  "retrieval_method": "dynamic_meta_aware",
+  "evidence": [
+    {
+      "document_id": "patch_2.1.95_146_gord",
+      "rank": 1,
+      "source": "mlbb_api/patches/2.1.95",
+      "date": "2026-08-04",
+      "patch": "2.1.95",
+      "source_type": "official_patch_notes",
+      "document_type": "patch_changes",
+      "title": "Patch 2.1.95 - Gord (NERF)",
+      "text": "Patch 2.1.95 Balance Adjustment for HERO: Gord\nRelease Date: 2026-08-04 | Season: 35\nAdjustment Type: NERF\nDeveloper Rationale / Summary: Slightly reduced his early-to-mid-game damage output.\nStat & Skill Detail Changes: Passive - Mystic Favor {{TextID|nerf\n"
+    },
+    {
+      "document_id": "patch_2.1.95_145_kaja",
+      "rank": 2,
+      "source": "mlbb_api/patches/2.1.95",
+      "date": "2026-08-04",
+      "patch": "2.1.95",
+      "source_type": "official_patch_notes",
+      "document_type": "patch_changes",
+      "title": "Patch 2.1.95 - Kaja (REVAMP)",
+      "text": "Patch 2.1.95 Balance Adjustment for HERO: Kaja\nRelease Date: 2026-08-04 | Season: 35\nAdjustment Type: REVAMP\nDeveloper Rationale / Summary: Hero Feature: A highly mobile control Support who masters Primal Lightning to soar freely across the battlefield.\nStat & Skill Detail Changes: Passive - {{ai|Kaja|Wings of Lightning\n"
+    },
+    {
+      "document_id": "drift_h023_gord",
+      "rank": 3,
+      "source": "meta_drift.csv",
+      "date": "2026-08-20",
+      "patch": "2.1.88",
+      "source_type": "derived_drift_analytics",
+      "document_type": "meta_drift",
+      "title": "Meta Drift Analysis: Gord (SS -> C (-4))",
+      "text": "Meta Drift Report: Gord (Role: Mage, Lane: Mid)\nChronological Transition: Patch 1.8.44 -> Patch 2.1.88\nTier Evolution: SS -> C (-4)\nContest Rate Shift: +7.72% (Pick Shift: +1.23%, Ban Shift: +6.49%)\nObserved Win Rate Shift: +0.00%\nDrift Magnitude Score: 27.09/100 | Classification: META_COLLAPSE\nCoaching Implication: Gord experienced a Meta Collapse. Priority in draft planning should be adjusted accordingly.\n"
+    },
+    {
+      "document_id": "patch_2.1.95_147_novaria",
+      "rank": 4,
+      "source": "mlbb_api/patches/2.1.95",
+      "date": "2026-08-04",
+      "patch": "2.1.95",
+      "source_type": "official_patch_notes",
+      "document_type": "patch_changes",
+      "title": "Patch 2.1.95 - Novaria (BUFF)",
+      "text": "Patch 2.1.95 Balance Adjustment for HERO: Novaria\nRelease Date: 2026-08-04 | Season: 35\nAdjustment Type: BUFF\nDeveloper Rationale / Summary: We've noticed that Novaria's Skill 2 had too large a gap between average and high-level performance. To address this, we've made it easier to use effectively without lowering its high-end potential.\nStat & Skill Detail Changes: Skill 2 - Astral Recall {{TextID|buff\n"
+    },
+    {
+      "document_id": "hero_kb_h023",
+      "rank": 5,
+      "source": "hero_meta.csv",
+      "date": "2026-08-20",
+      "patch": "2.1.88",
+      "source_type": "structured_feature_store",
+      "document_type": "hero_knowledge",
+      "title": "Hero Knowledge Profile: Gord",
+      "text": "Hero: Gord (ID: h023)\nPrimary Role: Mage | Secondary: None\nRecommended Lane: Mid\nDamage Type: magic | Resource: mana\nSpecialties: Poke, Burst\nBase Attributes (Lvl 1): HP=2478 (+175.0/lvl), Phys Atk=110 (+6.14/lvl), Phys Def=13, Magic Def=15, Move Speed=240\nCurrent Meta Tier: Tier C\nPro Tournament Stats: Win Rate=1.0, Contest Rate=0.1228, Category=LOW_CONTEST\nKey Counters: No hard counters recorded\nKey Synergies: Fredrinn (100.0%); Wanwan (100.0%); Terizla (100.0%); Dyrroth (100.0%)\n"
+    },
+    {
+      "document_id": "drift_h062_kaja",
+      "rank": 6,
+      "source": "meta_drift.csv",
+      "date": "2026-08-20",
+      "patch": "2.1.88",
+      "source_type": "derived_drift_analytics",
+      "document_type": "meta_drift",
+      "title": "Meta Drift Analysis: Kaja (C -> B (+1))",
+      "text": "Meta Drift Report: Kaja (Role: Fighter, Lane: Roam)\nChronological Transition: Patch 1.8.44 -> Patch 2.1.88\nTier Evolution: C -> B (+1)\nContest Rate Shift: -29.12% (Pick Shift: -9.30%, Ban Shift: -19.82%)\nObserved Win Rate Shift: +0.00%\nDrift Magnitude Score: 17.65/100 | Classification: META_COLLAPSE\nCoaching Implication: Kaja experienced a Meta Collapse. Priority in draft planning should be adjusted accordingly.\n"
+    },
+    {
+      "document_id": "hero_kb_h062",
+      "rank": 7,
+      "source": "hero_meta.csv",
+      "date": "2026-08-20",
+      "patch": "2.1.88",
+      "source_type": "structured_feature_store",
+      "document_type": "hero_knowledge",
+      "title": "Hero Knowledge Profile: Kaja",
+      "text": "Hero: Kaja (ID: h062)\nPrimary Role: Fighter | Secondary: Support\nRecommended Lane: Roam\nDamage Type: magic | Resource: mana\nSpecialties: Control, Charge\nBase Attributes (Lvl 1): HP=2609 (+210.0/lvl), Phys Atk=120 (+7.0/lvl), Phys Def=25, Magic Def=15, Move Speed=270\nCurrent Meta Tier: Tier B\nPro Tournament Stats: Win Rate=0.3636, Contest Rate=0.4912, Category=MEDIUM_CONTEST\nKey Counters: Valentina (75.0%); Edith (66.7%); Fredrinn (66.7%); Wanwan (100.0%)\nKey Synergies: Terizla (50.0%); Faramis (66.7%); Wanwan (100.0%); Nolan (100.0%)\n"
+    },
+    {
+      "document_id": "hero_kb_h035",
+      "rank": 8,
+      "source": "hero_meta.csv",
+      "date": "2026-08-20",
+      "patch": "2.1.88",
+      "source_type": "structured_feature_store",
+      "document_type": "hero_knowledge",
+      "title": "Hero Knowledge Profile: Hilda",
+      "text": "Hero: Hilda (ID: h035)\nPrimary Role: Tank | Secondary: Fighter\nRecommended Lane: Roam\nDamage Type: physical | Resource: none\nSpecialties: Damage, Regen\nBase Attributes (Lvl 1): HP=2680 (+255.0/lvl), Phys Atk=123 (+6.79/lvl), Phys Def=24, Magic Def=15, Move Speed=260\nCurrent Meta Tier: Tier C\nPro Tournament Stats: Win Rate=0.0, Contest Rate=0.0702, Category=LOW_CONTEST\nKey Counters: Dyrroth (100.0%); Nolan (100.0%); Faramis (100.0%); Kaja (100.0%)\nKey Synergies: No established synergies recorded\n"
+    },
+    {
+      "document_id": "hero_kb_h051",
+      "rank": 9,
+      "source": "hero_meta.csv",
+      "date": "2026-08-20",
+      "patch": "2.1.88",
+      "source_type": "structured_feature_store",
+      "document_type": "hero_knowledge",
+      "title": "Hero Knowledge Profile: Helcurt",
+      "text": "Hero: Helcurt (ID: h051)\nPrimary Role: Assassin | Secondary: None\nRecommended Lane: Jungle\nDamage Type: physical | Resource: none\nSpecialties: Push, Burst\nBase Attributes (Lvl 1): HP=2599 (+161.0/lvl), Phys Atk=121 (+11.0/lvl), Phys Def=17, Magic Def=15, Move Speed=255\nCurrent Meta Tier: Tier B\nPro Tournament Stats: Win Rate=0.5, Contest Rate=0.0526, Category=LOW_CONTEST\nKey Counters: Edith (100.0%); Paquito (100.0%); Valentina (100.0%)\nKey Synergies: Terizla (50.0%); Faramis (100.0%); Wanwan (100.0%); Kaja (100.0%)\n"
+    },
+    {
+      "document_id": "drift_h026_chou",
+      "rank": 10,
+      "source": "meta_drift.csv",
+      "date": "2026-08-20",
+      "patch": "2.1.88",
+      "source_type": "derived_drift_analytics",
+      "document_type": "meta_drift",
+      "title": "Meta Drift Analysis: Chou (C (Unchanged))",
+      "text": "Meta Drift Report: Chou (Role: Fighter, Lane: Roam)\nChronological Transition: Patch 1.8.44 -> Patch 2.1.88\nTier Evolution: C (Unchanged)\nContest Rate Shift: +9.47% (Pick Shift: +1.23%, Ban Shift: +8.25%)\nObserved Win Rate Shift: +0.00%\nDrift Magnitude Score: 3.79/100 | Classification: STABLE\nCoaching Implication: Chou experienced a Stable. Priority in draft planning should be adjusted accordingly.\n"
+    }
+  ]
+}

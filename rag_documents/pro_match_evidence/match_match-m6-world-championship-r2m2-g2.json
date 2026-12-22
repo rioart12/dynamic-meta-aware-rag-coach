@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.9.32",
+    "date": "2024-12-08",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "RED",
+    "tournament": "M6 World Championship",
+    "match_id": "match-m6-world-championship-r2m2-g2",
+    "season": "6",
+    "blue_team": "RRQ Hoshi",
+    "red_team": "Team Liquid ID",
+    "blue_picks": "Benedetta, Fredrinn, Aurora, Bruno, Ruby",
+    "red_picks": "Hilda, Suyou, Novaria, Granger, Chou"
+  },
+  "document_id": "match_ev_match-m6-world-championship-r2m2-g2",
+  "title": "Match Evidence: match-m6-world-championship-r2m2-g2 (RED Win)",
+  "text": "Competitive Tournament Match Evidence: match-m6-world-championship-r2m2-g2\nTournament: M6 World Championship (Knockout Stage) | Format: BO5 (Game 2)\nDate: 2024-12-08 | Patch: 1.9.32\nDuration: 21:59 (1319 seconds)\nBlue Side Team: RRQ Hoshi\n  - Blue Picks: Benedetta, Fredrinn, Aurora, Bruno, Ruby\n  - Blue Bans : Gloo, Fanny, Yve, Luo Yi, Xavier\nRed Side Team: Team Liquid ID\n  - Red Picks : Hilda, Suyou, Novaria, Granger, Chou\n  - Red Bans  : Zhuxin, Mathilda, Phoveus, Cici, Arlott\nResult: RED Side Victory (Team Liquid ID won)\nKey Observation: Team Liquid ID won on RED side executing the draft [Hilda, Suyou, Novaria, Granger, Chou].\n"
+}

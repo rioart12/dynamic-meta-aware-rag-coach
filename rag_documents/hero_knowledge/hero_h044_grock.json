@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "source": "hero_meta.csv",
+    "patch": "2.1.88",
+    "date": "2026-08-20",
+    "hero": "Grock",
+    "source_type": "structured_feature_store",
+    "document_type": "hero_knowledge",
+    "role": "Tank",
+    "tier": "D"
+  },
+  "document_id": "hero_kb_h044",
+  "title": "Hero Knowledge Profile: Grock",
+  "text": "Hero: Grock (ID: h044)\nPrimary Role: Tank | Secondary: Fighter\nRecommended Lane: Roam\nDamage Type: physical | Resource: none\nSpecialties: Crowd Control, Initiator\nBase Attributes (Lvl 1): HP=2819 (+240.0/lvl), Phys Atk=135 (+8.21/lvl), Phys Def=21, Magic Def=15, Move Speed=260\nCurrent Meta Tier: Tier D\nPro Tournament Stats: Win Rate=0.6, Contest Rate=0.1053, Category=LOW_CONTEST\nKey Counters: Terizla (100.0%); Valentina (100.0%); Ixia (100.0%); Mathilda (100.0%)\nKey Synergies: Guinevere (100.0%); Faramis (50.0%); Claude (50.0%); Dyrroth (100.0%)\n"
+}

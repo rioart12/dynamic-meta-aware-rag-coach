@@ -1,0 +1,120 @@
+{
+  "query_id": "RAG-Q05-02",
+  "query_type": "Patch Adaptation",
+  "decision_date": "2023-12-25",
+  "decision_patch": "1.8.44",
+  "query_text": "Analisis penyesuaian skill dan damage burst Vexana dan Nana pada Patch 1.8.44",
+  "retrieval_method": "dynamic_meta_aware",
+  "evidence": [
+    {
+      "document_id": "patch_1.8.44_042_nana",
+      "rank": 1,
+      "source": "mlbb_api/patches/1.8.44",
+      "date": "2023-12-20",
+      "patch": "1.8.44",
+      "source_type": "official_patch_notes",
+      "document_type": "patch_changes",
+      "title": "Patch 1.8.44 - Nana (ADJUSTMENT)",
+      "text": "Patch 1.8.44 Balance Adjustment for HERO: Nana\nRelease Date: 2023-12-20 | Season: 30\nAdjustment Type: ADJUSTMENT\nDeveloper Rationale / Summary: Nana adjusted in patch notes.\nStat & Skill Detail Changes: See official Liquipedia patch notes for full breakdown.\n"
+    },
+    {
+      "document_id": "patch_1.8.44_041_vexana",
+      "rank": 2,
+      "source": "mlbb_api/patches/1.8.44",
+      "date": "2023-12-20",
+      "patch": "1.8.44",
+      "source_type": "official_patch_notes",
+      "document_type": "patch_changes",
+      "title": "Patch 1.8.44 - Vexana (ADJUSTMENT)",
+      "text": "Patch 1.8.44 Balance Adjustment for HERO: Vexana\nRelease Date: 2023-12-20 | Season: 30\nAdjustment Type: ADJUSTMENT\nDeveloper Rationale / Summary: Vexana adjusted in patch notes.\nStat & Skill Detail Changes: See official Liquipedia patch notes for full breakdown.\n"
+    },
+    {
+      "document_id": "patch_1.8.44_139_war_axe",
+      "rank": 3,
+      "source": "mlbb_api/patches/1.8.44",
+      "date": "2023-12-20",
+      "patch": "1.8.44",
+      "source_type": "official_patch_notes",
+      "document_type": "patch_changes",
+      "title": "Patch 1.8.44 - War Axe (REVAMP)",
+      "text": "Patch 1.8.44 Balance Adjustment for EQUIPMENT: War Axe\nRelease Date: 2023-12-20 | Season: 30\nAdjustment Type: REVAMP\nDeveloper Rationale / Summary: Revamped the effects of War Axe. \"Fighters need their own set!\"\nStat & Skill Detail Changes: Attributes Physical Attack: 40 >> 25 Unique Passive - Fighting Spirit Dealing damage grant 12 extra Physical Attack and 2% extra Spell Vamp per second for 4s, up to 6 stacks. Deal extra True Damag\n"
+    },
+    {
+      "document_id": "patch_1.8.44_140_brute_force_breastplate",
+      "rank": 4,
+      "source": "mlbb_api/patches/1.8.44",
+      "date": "2023-12-20",
+      "patch": "1.8.44",
+      "source_type": "official_patch_notes",
+      "document_type": "patch_changes",
+      "title": "Patch 1.8.44 - Brute Force Breastplate (REVAMP)",
+      "text": "Patch 1.8.44 Balance Adjustment for EQUIPMENT: Brute Force Breastplate\nRelease Date: 2023-12-20 | Season: 30\nAdjustment Type: REVAMP\nDeveloper Rationale / Summary: Revamped the effects of Brute Force Breastplate. \"Fighters need their own set!\"\nStat & Skill Detail Changes: Unique Passive - Brute Force Each second after dealing damage, gain 6 extra Physical Attack and Magic Power and 2% extra Movement Speed per second for 4s, up to 6 stacks. Gain 15% extra Control and S\n"
+    },
+    {
+      "document_id": "patch_1.8.44_043_balmond",
+      "rank": 5,
+      "source": "mlbb_api/patches/1.8.44",
+      "date": "2023-12-20",
+      "patch": "1.8.44",
+      "source_type": "official_patch_notes",
+      "document_type": "patch_changes",
+      "title": "Patch 1.8.44 - Balmond (ADJUSTMENT)",
+      "text": "Patch 1.8.44 Balance Adjustment for HERO: Balmond\nRelease Date: 2023-12-20 | Season: 30\nAdjustment Type: ADJUSTMENT\nDeveloper Rationale / Summary: Balmond adjusted in patch notes.\nStat & Skill Detail Changes: See official Liquipedia patch notes for full breakdown.\n"
+    },
+    {
+      "document_id": "patch_1.8.44_044_vale",
+      "rank": 6,
+      "source": "mlbb_api/patches/1.8.44",
+      "date": "2023-12-20",
+      "patch": "1.8.44",
+      "source_type": "official_patch_notes",
+      "document_type": "patch_changes",
+      "title": "Patch 1.8.44 - Vale (ADJUSTMENT)",
+      "text": "Patch 1.8.44 Balance Adjustment for HERO: Vale\nRelease Date: 2023-12-20 | Season: 30\nAdjustment Type: ADJUSTMENT\nDeveloper Rationale / Summary: Vale adjusted in patch notes.\nStat & Skill Detail Changes: See official Liquipedia patch notes for full breakdown.\n"
+    },
+    {
+      "document_id": "patch_1.8.44_045_barats",
+      "rank": 7,
+      "source": "mlbb_api/patches/1.8.44",
+      "date": "2023-12-20",
+      "patch": "1.8.44",
+      "source_type": "official_patch_notes",
+      "document_type": "patch_changes",
+      "title": "Patch 1.8.44 - Barats (ADJUSTMENT)",
+      "text": "Patch 1.8.44 Balance Adjustment for HERO: Barats\nRelease Date: 2023-12-20 | Season: 30\nAdjustment Type: ADJUSTMENT\nDeveloper Rationale / Summary: Barats adjusted in patch notes.\nStat & Skill Detail Changes: See official Liquipedia patch notes for full breakdown.\n"
+    },
+    {
+      "document_id": "patch_1.8.44_046_alice",
+      "rank": 8,
+      "source": "mlbb_api/patches/1.8.44",
+      "date": "2023-12-20",
+      "patch": "1.8.44",
+      "source_type": "official_patch_notes",
+      "document_type": "patch_changes",
+      "title": "Patch 1.8.44 - Alice (ADJUSTMENT)",
+      "text": "Patch 1.8.44 Balance Adjustment for HERO: Alice\nRelease Date: 2023-12-20 | Season: 30\nAdjustment Type: ADJUSTMENT\nDeveloper Rationale / Summary: Alice adjusted in patch notes.\nStat & Skill Detail Changes: See official Liquipedia patch notes for full breakdown.\n"
+    },
+    {
+      "document_id": "patch_1.8.44_047_lunox",
+      "rank": 9,
+      "source": "mlbb_api/patches/1.8.44",
+      "date": "2023-12-20",
+      "patch": "1.8.44",
+      "source_type": "official_patch_notes",
+      "document_type": "patch_changes",
+      "title": "Patch 1.8.44 - Lunox (ADJUSTMENT)",
+      "text": "Patch 1.8.44 Balance Adjustment for HERO: Lunox\nRelease Date: 2023-12-20 | Season: 30\nAdjustment Type: ADJUSTMENT\nDeveloper Rationale / Summary: Lunox adjusted in patch notes.\nStat & Skill Detail Changes: See official Liquipedia patch notes for full breakdown.\n"
+    },
+    {
+      "document_id": "patch_1.8.44_048_selena",
+      "rank": 10,
+      "source": "mlbb_api/patches/1.8.44",
+      "date": "2023-12-20",
+      "patch": "1.8.44",
+      "source_type": "official_patch_notes",
+      "document_type": "patch_changes",
+      "title": "Patch 1.8.44 - Selena (ADJUSTMENT)",
+      "text": "Patch 1.8.44 Balance Adjustment for HERO: Selena\nRelease Date: 2023-12-20 | Season: 30\nAdjustment Type: ADJUSTMENT\nDeveloper Rationale / Summary: Selena adjusted in patch notes.\nStat & Skill Detail Changes: See official Liquipedia patch notes for full breakdown.\n"
+    }
+  ]
+}

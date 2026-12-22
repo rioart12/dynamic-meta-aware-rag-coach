@@ -1,0 +1,14 @@
+{
+  "metadata": {
+    "source": "mlbb_api/patches/1.8.30",
+    "patch": "1.8.30",
+    "date": "2023-11-07",
+    "hero": "Guinevere",
+    "source_type": "official_patch_notes",
+    "document_type": "patch_changes",
+    "change_type": "ADJUSTMENT"
+  },
+  "document_id": "patch_1.8.30_011_guinevere",
+  "title": "Patch 1.8.30 - Guinevere (ADJUSTMENT)",
+  "text": "Patch 1.8.30 Balance Adjustment for HERO: Guinevere\nRelease Date: 2023-11-07 | Season: 30\nAdjustment Type: ADJUSTMENT\nDeveloper Rationale / Summary: We'd like to make Guinevere's Skill 2 more \"reliable\" so that players can clearly see whether or not they've hit the target. We've noticed that in certain cases, the skill doesn't knock enemies airborne. We have also increased the control duration of her Ultimate to match its visual effects.\nStat & Skill Detail Changes: Skill 2 - Spatial Migration New Effect: The first strike now briefly stuns the target hit (to better ensure that the second strike hits and knocks the target airborne). Ultimate -\n"
+}

@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.8.84",
+    "date": "2024-06-09",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "RED",
+    "tournament": "MPL Indonesia Season 13",
+    "match_id": "match-mpl-id-s13-r2m3-g1",
+    "season": "13",
+    "blue_team": "btr",
+    "red_team": "geek fam id",
+    "blue_picks": "Cici, Barats, Valentina, Karrie, Chip",
+    "red_picks": "Masha, Fredrinn, Luo Yi, Moskov, Kaja"
+  },
+  "document_id": "match_ev_match-mpl-id-s13-r2m3-g1",
+  "title": "Match Evidence: match-mpl-id-s13-r2m3-g1 (RED Win)",
+  "text": "Competitive Tournament Match Evidence: match-mpl-id-s13-r2m3-g1\nTournament: MPL Indonesia Season 13 (Playoffs) | Format: BO5 (Game 1)\nDate: 2024-06-09 | Patch: 1.8.84\nDuration: 16:41 (1001 seconds)\nBlue Side Team: btr\n  - Blue Picks: Cici, Barats, Valentina, Karrie, Chip\n  - Blue Bans : Helcurt, Ruby, Novaria, X.Borg, Minotaur\nRed Side Team: geek fam id\n  - Red Picks : Masha, Fredrinn, Luo Yi, Moskov, Kaja\n  - Red Bans  : Harith, Angela, Mathilda, Paquito, Ling\nResult: RED Side Victory (geek fam id won)\nKey Observation: geek fam id won on RED side executing the draft [Masha, Fredrinn, Luo Yi, Moskov, Kaja].\n"
+}

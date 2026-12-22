@@ -1,0 +1,14 @@
+{
+  "metadata": {
+    "source": "mlbb_api/patches/1.8.30",
+    "patch": "1.8.30",
+    "date": "2023-11-07",
+    "hero": "Argus",
+    "source_type": "official_patch_notes",
+    "document_type": "patch_changes",
+    "change_type": "ADJUSTMENT"
+  },
+  "document_id": "patch_1.8.30_002_argus",
+  "title": "Patch 1.8.30 - Argus (ADJUSTMENT)",
+  "text": "Patch 1.8.30 Balance Adjustment for HERO: Argus\nRelease Date: 2023-11-07 | Season: 30\nAdjustment Type: ADJUSTMENT\nDeveloper Rationale / Summary: Experimental Adjustments: Argus's current gameplay is a bit too bland. His Ultimate seems to be both offensive and defensive, but in fact, it's difficult to achieve the desired effect. The Curse Damage of Meteoric Sword constitutes a lot of his strength, but it doesn't match his style of spamming Basic Attack. So we decided to redesign Argus's skill set and combat experience. As well as his early to mid game laning ability.\nStat & Skill Detail Changes: Passive - Warmonger HP Regen: 65 + 40% Total Physical Attack → 200 + 10% Total Physical Attack Extra Physical Damage: 155 + 100% Total Physical Attack → 200 + 100% Total Physical Attac\n"
+}

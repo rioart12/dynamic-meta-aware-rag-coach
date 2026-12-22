@@ -1,0 +1,50 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "MLBBCoachingExample",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "query": {
+      "type": "string"
+    },
+    "category": {
+      "type": "string"
+    },
+    "sub_experiment": {
+      "type": "string"
+    },
+    "target_patch": {
+      "type": "string"
+    },
+    "query_date": {
+      "type": "string"
+    },
+    "instruction": {
+      "type": "string"
+    },
+    "evidence_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "context": {
+      "type": "array"
+    },
+    "messages": {
+      "type": "array"
+    }
+  },
+  "required": [
+    "id",
+    "query",
+    "category",
+    "target_patch",
+    "query_date",
+    "evidence_ids",
+    "context",
+    "messages"
+  ]
+}

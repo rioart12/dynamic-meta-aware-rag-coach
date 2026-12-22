@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "source": "meta_drift.csv",
+    "patch": "2.1.88",
+    "date": "2026-08-20",
+    "hero": "Lapu-Lapu",
+    "source_type": "derived_drift_analytics",
+    "document_type": "meta_drift",
+    "shift_category": "META_COLLAPSE",
+    "tier_step_delta": -2
+  },
+  "document_id": "drift_h037_lapu-lapu",
+  "title": "Meta Drift Analysis: Lapu-Lapu (B -> D (-2))",
+  "text": "Meta Drift Report: Lapu-Lapu (Role: Fighter, Lane: nan)\nChronological Transition: Patch 1.8.44 -> Patch 2.1.88\nTier Evolution: B -> D (-2)\nContest Rate Shift: -18.60% (Pick Shift: -9.30%, Ban Shift: -9.30%)\nObserved Win Rate Shift: +0.00%\nDrift Magnitude Score: 19.44/100 | Classification: META_COLLAPSE\nCoaching Implication: Lapu-Lapu experienced a Meta Collapse. Priority in draft planning should be adjusted accordingly.\n"
+}

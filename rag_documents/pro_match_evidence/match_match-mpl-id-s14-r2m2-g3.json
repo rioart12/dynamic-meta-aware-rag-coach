@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.9.20",
+    "date": "2024-10-24",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "BLUE",
+    "tournament": "MPL Indonesia Season 14",
+    "match_id": "match-mpl-id-s14-r2m2-g3",
+    "season": "14",
+    "blue_team": "rrq hoshi",
+    "red_team": "geek fam id",
+    "blue_picks": "Barats, Alpha, Faramis, Irithel, Mathilda",
+    "red_picks": "Khaleed, Nolan, Valentina, Beatrix, Chou"
+  },
+  "document_id": "match_ev_match-mpl-id-s14-r2m2-g3",
+  "title": "Match Evidence: match-mpl-id-s14-r2m2-g3 (BLUE Win)",
+  "text": "Competitive Tournament Match Evidence: match-mpl-id-s14-r2m2-g3\nTournament: MPL Indonesia Season 14 (Playoffs) | Format: BO5 (Game 3)\nDate: 2024-10-24 | Patch: 1.9.20\nDuration: 21:31 (1291 seconds)\nBlue Side Team: rrq hoshi\n  - Blue Picks: Barats, Alpha, Faramis, Irithel, Mathilda\n  - Blue Bans : Helcurt, Hylos, Phoveus, Natan, Harith\nRed Side Team: geek fam id\n  - Red Picks : Khaleed, Nolan, Valentina, Beatrix, Chou\n  - Red Bans  : Zhuxin, Suyou, Chip, Bruno, Arlott\nResult: BLUE Side Victory (rrq hoshi won)\nKey Observation: rrq hoshi won on BLUE side executing the draft [Barats, Alpha, Faramis, Irithel, Mathilda].\n"
+}

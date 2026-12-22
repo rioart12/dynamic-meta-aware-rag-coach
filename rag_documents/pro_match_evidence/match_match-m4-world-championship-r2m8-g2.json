@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.7.44",
+    "date": "2023-01-10",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "BLUE",
+    "tournament": "M4 World Championship",
+    "match_id": "match-m4-world-championship-r2m8-g2",
+    "season": "4",
+    "blue_team": "RRQ Akira",
+    "red_team": "Occupy Thrones",
+    "blue_picks": "Lapu-Lapu, Joy, Yve, Brody, Chou",
+    "red_picks": "Fredrinn, Hayabusa, Valentina, Lunox, Hilda"
+  },
+  "document_id": "match_ev_match-m4-world-championship-r2m8-g2",
+  "title": "Match Evidence: match-m4-world-championship-r2m8-g2 (BLUE Win)",
+  "text": "Competitive Tournament Match Evidence: match-m4-world-championship-r2m8-g2\nTournament: M4 World Championship (Knockout Stage) | Format: BO3 (Game 2)\nDate: 2023-01-10 | Patch: 1.7.44\nDuration: 22:26 (1346 seconds)\nBlue Side Team: RRQ Akira\n  - Blue Picks: Lapu-Lapu, Joy, Yve, Brody, Chou\n  - Blue Bans : Fanny, Franco, Kaja, Mathilda, Beatrix\nRed Side Team: Occupy Thrones\n  - Red Picks : Fredrinn, Hayabusa, Valentina, Lunox, Hilda\n  - Red Bans  : Karrie, Gloo, Wanwan, Benedetta, Claude\nResult: BLUE Side Victory (RRQ Akira won)\nKey Observation: RRQ Akira won on BLUE side executing the draft [Lapu-Lapu, Joy, Yve, Brody, Chou].\n"
+}

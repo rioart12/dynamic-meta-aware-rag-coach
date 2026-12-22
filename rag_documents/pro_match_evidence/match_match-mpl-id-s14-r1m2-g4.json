@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.9.20",
+    "date": "2024-10-23",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "BLUE",
+    "tournament": "MPL Indonesia Season 14",
+    "match_id": "match-mpl-id-s14-r1m2-g4",
+    "season": "14",
+    "blue_team": "fnatic onic",
+    "red_team": "geek fam id",
+    "blue_picks": "Chou, Suyou, Aurora, Beatrix, Tigreal",
+    "red_picks": "Gatotkaca, Alpha, Yve, Moskov, Hylos"
+  },
+  "document_id": "match_ev_match-mpl-id-s14-r1m2-g4",
+  "title": "Match Evidence: match-mpl-id-s14-r1m2-g4 (BLUE Win)",
+  "text": "Competitive Tournament Match Evidence: match-mpl-id-s14-r1m2-g4\nTournament: MPL Indonesia Season 14 (Playoffs) | Format: BO5 (Game 4)\nDate: 2024-10-23 | Patch: 1.9.20\nDuration: 10:37 (637 seconds)\nBlue Side Team: fnatic onic\n  - Blue Picks: Chou, Suyou, Aurora, Beatrix, Tigreal\n  - Blue Bans : Helcurt, Zhuxin, Chip, Mathilda, Phoveus\nRed Side Team: geek fam id\n  - Red Picks : Gatotkaca, Alpha, Yve, Moskov, Hylos\n  - Red Bans  : Fanny, Wanwan, Luo Yi, Edith, Vexana\nResult: BLUE Side Victory (fnatic onic won)\nKey Observation: fnatic onic won on BLUE side executing the draft [Chou, Suyou, Aurora, Beatrix, Tigreal].\n"
+}

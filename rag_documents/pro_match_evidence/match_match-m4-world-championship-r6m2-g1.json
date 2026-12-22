@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.7.44",
+    "date": "2023-01-14",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "RED",
+    "tournament": "M4 World Championship",
+    "match_id": "match-m4-world-championship-r6m2-g1",
+    "season": "4",
+    "blue_team": "RRQ Hoshi",
+    "red_team": "ECHO",
+    "blue_picks": "Lapu-Lapu, Martis, Yve, Beatrix, Grock",
+    "red_picks": "Yz, Barats, Kadita, Harith, Kaja"
+  },
+  "document_id": "match_ev_match-m4-world-championship-r6m2-g1",
+  "title": "Match Evidence: match-m4-world-championship-r6m2-g1 (RED Win)",
+  "text": "Competitive Tournament Match Evidence: match-m4-world-championship-r6m2-g1\nTournament: M4 World Championship (Knockout Stage) | Format: BO5 (Game 1)\nDate: 2023-01-14 | Patch: 1.7.44\nDuration: 15:58 (958 seconds)\nBlue Side Team: RRQ Hoshi\n  - Blue Picks: Lapu-Lapu, Martis, Yve, Beatrix, Grock\n  - Blue Bans : Chou, Fredrinn, Karrie, Valentina, Pharsa\nRed Side Team: ECHO\n  - Red Picks : Yz, Barats, Kadita, Harith, Kaja\n  - Red Bans  : Wanwan, Joy, Gloo, Lolita, Franco\nResult: RED Side Victory (ECHO won)\nKey Observation: ECHO won on RED side executing the draft [Yz, Barats, Kadita, Harith, Kaja].\n"
+}

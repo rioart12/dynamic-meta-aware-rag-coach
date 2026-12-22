@@ -1,0 +1,14 @@
+{
+  "metadata": {
+    "source": "mlbb_api/patches/1.8.30",
+    "patch": "1.8.30",
+    "date": "2023-11-07",
+    "hero": "Khaleed",
+    "source_type": "official_patch_notes",
+    "document_type": "patch_changes",
+    "change_type": "ADJUSTMENT"
+  },
+  "document_id": "patch_1.8.30_005_khaleed",
+  "title": "Patch 1.8.30 - Khaleed (ADJUSTMENT)",
+  "text": "Patch 1.8.30 Balance Adjustment for HERO: Khaleed\nRelease Date: 2023-11-07 | Season: 30\nAdjustment Type: ADJUSTMENT\nDeveloper Rationale / Summary: We're making Khaleed's skills easier to use.\nStat & Skill Detail Changes: Skill 1 - Desert Tornado The skill will now cast 3 times with or without hitting a target. Slightly increased the dash speed. Base Damage: 180-480 + 125% Physical Attack → 200-525 +\n"
+}

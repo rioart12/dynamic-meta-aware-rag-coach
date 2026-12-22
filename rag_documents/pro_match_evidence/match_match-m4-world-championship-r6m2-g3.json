@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.7.44",
+    "date": "2023-01-14",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "BLUE",
+    "tournament": "M4 World Championship",
+    "match_id": "match-m4-world-championship-r6m2-g3",
+    "season": "4",
+    "blue_team": "ECHO",
+    "red_team": "RRQ Hoshi",
+    "blue_picks": "Lapu-Lapu, Akai, Pharsa, Karrie, Atlas",
+    "red_picks": "Yz, Hayabusa, Yve, Beatrix, Grock"
+  },
+  "document_id": "match_ev_match-m4-world-championship-r6m2-g3",
+  "title": "Match Evidence: match-m4-world-championship-r6m2-g3 (BLUE Win)",
+  "text": "Competitive Tournament Match Evidence: match-m4-world-championship-r6m2-g3\nTournament: M4 World Championship (Knockout Stage) | Format: BO5 (Game 3)\nDate: 2023-01-14 | Patch: 1.7.44\nDuration: 16:09 (969 seconds)\nBlue Side Team: ECHO\n  - Blue Picks: Lapu-Lapu, Akai, Pharsa, Karrie, Atlas\n  - Blue Bans : Joy, Gloo, Kaja, Karina, Diggie\nRed Side Team: RRQ Hoshi\n  - Red Picks : Yz, Hayabusa, Yve, Beatrix, Grock\n  - Red Bans  : Wanwan, Fredrinn, Kadita, Chou, Barats\nResult: BLUE Side Victory (ECHO won)\nKey Observation: ECHO won on BLUE side executing the draft [Lapu-Lapu, Akai, Pharsa, Karrie, Atlas].\n"
+}

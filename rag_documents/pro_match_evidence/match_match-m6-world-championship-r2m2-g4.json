@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.9.32",
+    "date": "2024-12-08",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "RED",
+    "tournament": "M6 World Championship",
+    "match_id": "match-m6-world-championship-r2m2-g4",
+    "season": "6",
+    "blue_team": "Team Liquid ID",
+    "red_team": "RRQ Hoshi",
+    "blue_picks": "Gloo, Alpha, Zhuxin, Harith, Belerick",
+    "red_picks": "Phoveus, Suyou, Aurora, Beatrix, Jawhead"
+  },
+  "document_id": "match_ev_match-m6-world-championship-r2m2-g4",
+  "title": "Match Evidence: match-m6-world-championship-r2m2-g4 (RED Win)",
+  "text": "Competitive Tournament Match Evidence: match-m6-world-championship-r2m2-g4\nTournament: M6 World Championship (Knockout Stage) | Format: BO5 (Game 4)\nDate: 2024-12-08 | Patch: 1.9.32\nDuration: 11:13 (673 seconds)\nBlue Side Team: Team Liquid ID\n  - Blue Picks: Gloo, Alpha, Zhuxin, Harith, Belerick\n  - Blue Bans : Bruno, Wanwan, Yve, Granger, Irithel\nRed Side Team: RRQ Hoshi\n  - Red Picks : Phoveus, Suyou, Aurora, Beatrix, Jawhead\n  - Red Bans  : Fanny, Hilda, Mathilda, Chou, Chip\nResult: RED Side Victory (RRQ Hoshi won)\nKey Observation: RRQ Hoshi won on RED side executing the draft [Phoveus, Suyou, Aurora, Beatrix, Jawhead].\n"
+}

@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.8.20",
+    "date": "2023-10-15",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "BLUE",
+    "tournament": "MPL Indonesia Season 12",
+    "match_id": "match-mpl-id-s12-r2m1-g3",
+    "season": "12",
+    "blue_team": "Geek Fam ID",
+    "red_team": "rrq",
+    "blue_picks": "Terizla, Lancelot, Lylia, Claude, Angela",
+    "red_picks": "Yu Zhong, Akai, Novaria, Irithel, Minotaur"
+  },
+  "document_id": "match_ev_match-mpl-id-s12-r2m1-g3",
+  "title": "Match Evidence: match-mpl-id-s12-r2m1-g3 (BLUE Win)",
+  "text": "Competitive Tournament Match Evidence: match-mpl-id-s12-r2m1-g3\nTournament: MPL Indonesia Season 12 (Playoffs) | Format: BO3 (Game 3)\nDate: 2023-10-15 | Patch: 1.8.20\nDuration: 13:12 (792 seconds)\nBlue Side Team: Geek Fam ID\n  - Blue Picks: Terizla, Lancelot, Lylia, Claude, Angela\n  - Blue Bans : Baxia, Fredrinn, Edith, Kaja, Khufra\nRed Side Team: rrq\n  - Red Picks : Yu Zhong, Akai, Novaria, Irithel, Minotaur\n  - Red Bans  : Valentina, Mathilda, Faramis, Ruby, Joy\nResult: BLUE Side Victory (Geek Fam ID won)\nKey Observation: Geek Fam ID won on BLUE side executing the draft [Terizla, Lancelot, Lylia, Claude, Angela].\n"
+}

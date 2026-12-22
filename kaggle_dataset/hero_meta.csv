@@ -1,0 +1,134 @@
+hero_id,hero_name,role_primary,role_secondary,lane_primary,specialties,damage_type,resource_type,base_hp,hp_growth,base_mana,mana_growth,base_physical_attack,physical_attack_growth,base_magic_power,base_physical_defense,base_magic_defense,base_attack_speed,base_movement_speed,skills_count,meta_tier_current,pro_contest_rate,pro_pick_rate,pro_ban_rate,pro_win_rate,pro_category,pro_sample_size,advisor_win_rate,advisor_pick_rate,advisor_ban_rate,top_counters,top_synergies
+h109,Aamon,Assassin,,Jungle,"Chase, Magic Damage",magic,mana,2614,152.0,500,100,115,10.0,0,19,15,1.1,250,4,C,0.0175,0.0175,0.0,0.0,LOW_CONTEST,1,,,,Nolan (100.0%),
+h009,Akai,Tank,,Roam,"Guard, Crowd Control",physical,mana,2669,228.0,500,100,115,5.64,0,24,15,1.06,260,4,C,0.4561,0.3158,0.1404,0.3889,MEDIUM_CONTEST,18,,,,Faramis (57.1%); Fredrinn (66.7%); Mathilda (80.0%); Wanwan (75.0%),Faramis (66.7%); Terizla (66.7%); Khaleed (66.7%); Paquito (50.0%)
+h064,Aldous,Fighter,,,"Burst, Support",physical,mana,2668,190.0,500,100,129,10.71,0,21,15,1.04,260,4,D,,,,,,0,,,,,
+h004,Alice,Tank,Mage,Jungle,"Charge, Regen",magic,none,2452,182.0,0,0,114,5.5,0,25,15,1.0,240,4,B,,,,,,0,,,,,
+h028,Alpha,Fighter,,Jungle,"Charge, Damage",physical,mana,2468,234.0,500,100,121,8.36,0,25,15,1.14,260,4,C,,,,,,0,,,,,
+h007,Alucard,Fighter,Assassin,Jungle,"Chase, Damage",physical,none,2443,225.0,0,0,123,8.64,0,21,15,1.13,260,4,D,,,,,,0,,,,,
+h055,Angela,Support,,Roam,"Guard, Support",magic,mana,2300,136.14,500,100,115,7.21,0,15,15,0.99,240,4,B,0.4737,0.2105,0.2632,0.1667,MEDIUM_CONTEST,12,,,,Valentina (75.0%); Fredrinn (80.0%); Claude (75.0%); Yu Zhong (66.7%),Wanwan (50.0%); Thamuz (100.0%); Edith (100.0%)
+h045,Argus,Fighter,,,"Charge, Burst",physical,none,2600,198.0,0,0,120,8.0,0,21,15,1.09,240,4,D,,,,,,0,,,,,
+h120,Arlott,Fighter,Assassin,,"Charge, Burst",physical,none,2628,200.0,0,0,120,10.0,0,21,15,1.09,260,4,C,0.5789,0.3684,0.2105,0.3333,MEDIUM_CONTEST,21,,,,Nolan (100.0%),Nolan (100.0%)
+h093,Atlas,Tank,,Roam,"Crowd Control, Initiator",magic,mana,2819,228.0,500,100,135,8.86,0,21,15,0.98,240,4,S,,,,,,0,0.5429999999999999,0.08800000000000001,0.151,,
+h108,Aulus,Fighter,,Jungle,"Damage, Charge",physical,none,2500,210.0,0,0,90,12.0,0,20,15,0.88,250,4,D,,,,,,0,,,,,
+h036,Aurora,Mage,,Mid,"Crowd Control, Poke",magic,mana,2380,151.14,500,100,110,8.21,0,17,15,1.0,250,4,C,,,,,,0,,,,,
+h077,Badang,Fighter,,Roam,"Charge, Burst",physical,none,2708,220.0,0,0,111,9.5,0,23,15,1.13,255,4,B,,,,,,0,,,,,
+h002,Balmond,Fighter,,Jungle,"Damage, Regen",physical,none,2558,261.0,0,0,119,8.43,0,25,15,1.06,260,4,C,,,,,,0,,,,,
+h011,Bane,Fighter,Mage,Jungle,"Push, Burst",magic,mana,2381,245.0,500,100,117,10.86,0,23,15,1.06,260,4,D,,,,,,0,,,,,
+h099,Barats,Tank,Fighter,Jungle,"Damage, Crowd Control",physical,mana,2350,243.93,500,100,135,5.14,0,18,15,1.01,268,4,A,,,,,,0,0.523,0.045,0.015,,
+h087,Baxia,Tank,,Jungle,"Support, Damage",magic,mana,2769,193.0,500,100,125,5.64,0,23,15,1.0,240,4,D,0.5789,0.3509,0.2281,0.4,MEDIUM_CONTEST,20,,,,Valentina (63.6%); Fredrinn (75.0%); Beatrix (66.7%); Edith (66.7%),Novaria (75.0%); Paquito (50.0%); Mathilda (50.0%); Valentina (100.0%)
+h105,Beatrix,Marksman,,Gold,"Finisher, Damage",physical,none,2550,153.5,0,0,110,10.0,0,20,15,1.07,257,4,D,0.1579,0.1053,0.0526,0.5,LOW_CONTEST,6,,,,Valentina (100.0%),Fredrinn (50.0%); Valentina (50.0%); Nolan (100.0%)
+h070,Belerick,Tank,,Roam,"Crowd Control, Regen",magic,mana,2569,225.0,500,100,110,7.0,0,15,15,1.01,250,4,S,,,,,,0,0.618,0.625,0.205,,
+h097,Benedetta,Fighter,Assassin,,"Chase, Burst",physical,mana,2569,163.0,500,100,113,10.21,0,18,15,1.11,255,4,D,0.0702,0.0351,0.0351,0.5,LOW_CONTEST,2,,,,Khaleed (100.0%),Nolan (100.0%)
+h100,Brody,Marksman,,Gold,"Burst, Finisher",physical,mana,2288,164.93,500,100,105,10.0,0,20,15,1.21,253,4,B,0.3333,0.2281,0.1053,0.6154,MEDIUM_CONTEST,13,0.297,0.42,0.14800000000000002,Valentina (57.1%); Fredrinn (75.0%); Paquito (75.0%),Novaria (75.0%); Mathilda (100.0%); Fredrinn (100.0%); Arlott (66.7%)
+h012,Bruno,Marksman,,Gold,"Finisher, Burst",physical,mana,2270,160.0,500,100,145,14.5,0,17,15,1.01,240,4,D,0.7544,0.614,0.1404,0.4857,HIGH_CONTEST,35,,,,Claude (58.3%); Brody (57.1%); Mathilda (71.4%); Arlott (66.7%),Valentina (55.6%); Terizla (57.1%); Baxia (50.0%); Paquito (60.0%)
+h092,Carmilla,Tank,Support,Roam,"Crowd Control, Damage",magic,mana,2528,227.0,500,100,126,9.21,0,25,15,1.14,255,4,B,,,,,,0,,,,,
+h091,Cecilion,Mage,,Mid,"Poke, Burst",magic,mana,2456,142.5,700,140,105,4.71,0,18,15,1.0,255,4,D,,,,,,0,,,,,
+h061,Chang'e,Mage,,Mid,"Poke, Burst",magic,mana,2301,133.0,500,100,115,7.64,0,16,15,1.01,240,4,D,,,,,,0,,,,,
+h124,Chip,Tank,Support,Roam,"Support, Crowd Control",magic,mana,2690,192.0,500,100,112,6.79,0,20,15,1.03,260,4,C,,,,,,0,,,,,
+h026,Chou,Fighter,,Roam,"Chase, Control",physical,none,2530,217.0,0,0,121,10.07,0,23,15,1.1,260,4,C,0.1053,0.0877,0.0175,0.6,LOW_CONTEST,5,,,,Lapu-Lapu (100.0%); Fredrinn (100.0%),Valentina (75.0%); Claude (100.0%); Martis (50.0%); Wanwan (50.0%)
+h123,Cici,Fighter,,,"Damage, Regen",physical,none,2431,195.0,0,0,129,6.93,0,23,15,1.07,250,4,D,,,,,,0,,,,,
+h065,Claude,Marksman,,Gold,"Burst, Chase",physical,mana,2370,127.5,0,0,97,7.0,0,14,15,1.03,240,4,A,0.7018,0.5088,0.193,0.4138,MEDIUM_CONTEST,29,0.595,0.47700000000000004,0.125,Wanwan (72.7%); Faramis (71.4%); Novaria (71.4%); Khaleed (66.7%),Valentina (53.8%); Guinevere (60.0%); Dyrroth (50.0%); Fredrinn (50.0%)
+h013,Clint,Marksman,,Gold,"Finisher, Burst",physical,mana,2285,145.0,500,100,120,12.0,0,20,15,1.05,240,4,C,0.0175,0.0175,0.0,0.0,LOW_CONTEST,1,,,,Terizla (100.0%); Nolan (100.0%); Lylia (100.0%),
+h033,Cyclops,Mage,,Mid,"Poke, Control",magic,mana,2400,171.21,500,100,112,5.79,0,18,15,1.0,240,4,D,,,,,,0,,,,,
+h048,Diggie,Support,,Roam,"Guard, Poke",magic,mana,2468,122.5,500,100,115,7.21,0,20,15,1.0,250,4,D,0.3333,0.0702,0.2632,1.0,MEDIUM_CONTEST,4,,,,,Terizla (100.0%); Baxia (100.0%); Novaria (100.0%); Uranus (100.0%)
+h085,Dyrroth,Fighter,,Jungle,"Charge, Burst",physical,none,2758,215.0,0,0,117,10.64,0,22,15,1.14,265,4,B,0.3158,0.193,0.1228,0.5455,MEDIUM_CONTEST,11,,,,Novaria (66.7%); Arlott (66.7%); Brody (66.7%); Paquito (100.0%),Valentina (50.0%); Novaria (50.0%); Fredrinn (100.0%); Brody (50.0%)
+h111,Edith,Tank,Marksman,Roam,"Control, Burst",physical,none,2549,210.0,0,0,110,5.71,0,17,15,0.94,255,4,D,0.2456,0.1228,0.1228,0.5714,LOW_CONTEST,7,,,,Novaria (100.0%); Arlott (100.0%),Fredrinn (66.7%)
+h081,Esmeralda,Tank,Mage,,"Regen, Mixed Damage",magic,mana,2573,191.5,500,100,114,5.5,0,21,15,1.0,240,4,B,,,,,,0,,,,,
+h034,Estes,Support,,Roam,"Regen, Guard",magic,mana,2221,123.5,500,100,120,7.21,0,13,15,1.0,240,4,B,0.0877,0.0526,0.0351,0.6667,LOW_CONTEST,3,0.537,0.064,0.5529999999999999,Gloo (100.0%); Martis (100.0%); Mathilda (100.0%),Paquito (50.0%); Fredrinn (50.0%); Valentina (50.0%); Terizla (100.0%)
+h015,Eudora,Mage,,Mid,"Control, Burst",magic,mana,2403,169.14,500,100,112,5.79,0,19,15,1.0,250,4,A,,,,,,0,0.606,0.375,0.25,,
+h017,Fanny,Assassin,,Jungle,"Chase, Finisher",physical,energy,2426,141.0,0,0,126,10.21,0,16,15,1.12,265,4,A,0.3158,0.0175,0.2982,1.0,MEDIUM_CONTEST,1,,,,,Terizla (100.0%); Lylia (100.0%); Beatrix (100.0%)
+h076,Faramis,Mage,Support,Mid,"Guard, Charge",magic,mana,2543,168.5,500,100,143,5.21,0,20,15,0.98,245,4,D,0.8596,0.4211,0.4386,0.5417,HIGH_CONTEST,24,,,,Valentina (55.6%); Arlott (57.1%); Terizla (80.0%); Paquito (75.0%),Brody (66.7%); Khaleed (80.0%); Fredrinn (80.0%); Mathilda (75.0%)
+h112,Floryn,Support,,Roam,"Poke, Guard",magic,mana,2401,132.5,500,100,119,7.36,0,12,15,0.97,240,4,C,0.0351,0.0351,0.0,0.0,LOW_CONTEST,2,,,,,
+h010,Franco,Tank,,Roam,"Initiator, Control",physical,mana,2600,281.0,500,100,116,7.21,0,25,15,1.03,260,4,C,0.0175,0.0175,0.0,0.0,LOW_CONTEST,1,,,,Yu Zhong (100.0%); Lancelot (100.0%); Valentina (100.0%); Claude (100.0%),
+h117,Fredrinn,Tank,Fighter,Jungle,"Damage, Chase",physical,none,2709,240.0,0,0,126,8.14,0,20,15,1.06,260,4,C,0.4912,0.3684,0.1228,0.619,MEDIUM_CONTEST,21,,,,Ixia (66.7%),Arlott (50.0%); Novaria (66.7%)
+h022,Freya,Fighter,,Jungle,"Chase, Damage",physical,none,2550,215.0,0,0,120,8.71,0,22,15,1.0,260,4,A,,,,,,0,0.474,0.062,0.027999999999999997,,
+h041,Gatotkaca,Tank,Fighter,Roam,"Crowd Control, Burst",magic,none,2629,210.0,0,0,128,7.14,0,10,15,1.02,260,4,B,,,,,,0,,,,,
+h104,Gloo,Tank,,Roam,"Regen, Control",magic,mana,2819,240.0,500,100,120,6.43,0,18,15,0.98,245,4,A,0.0877,0.0702,0.0175,0.75,LOW_CONTEST,4,,,,,Ixia (100.0%)
+h023,Gord,Mage,,Mid,"Poke, Burst",magic,mana,2478,175.0,500,100,110,6.14,0,13,15,0.96,240,4,C,0.1228,0.0877,0.0351,1.0,LOW_CONTEST,5,,,,,Fredrinn (100.0%); Wanwan (100.0%); Terizla (100.0%); Dyrroth (100.0%)
+h079,Granger,Marksman,,Gold,"Burst, Finisher",physical,energy,2260,140.0,0,0,116,15.0,0,15,15,1.02,240,4,C,,,,,,0,,,,,
+h044,Grock,Tank,Fighter,Roam,"Crowd Control, Initiator",physical,none,2819,240.0,0,0,135,8.21,0,21,15,1.01,260,4,D,0.1053,0.0877,0.0175,0.6,LOW_CONTEST,5,,,,Terizla (100.0%); Valentina (100.0%); Ixia (100.0%); Mathilda (100.0%),Guinevere (100.0%); Faramis (50.0%); Claude (50.0%); Dyrroth (100.0%)
+h080,Guinevere,Fighter,,,"Burst, Magic Damage",magic,none,2350,212.0,0,0,126,9.21,0,18,15,1.14,260,4,C,1.0,0.2807,0.7193,0.4375,HIGH_CONTEST,16,,,,Nolan (100.0%); Terizla (100.0%); Wanwan (66.7%); Beatrix (100.0%),Dyrroth (50.0%); Lylia (50.0%); Yve (100.0%); Arlott (50.0%)
+h056,Gusion,Assassin,,Mid,"Burst, Magic Damage",magic,mana,2578,165.0,500,100,119,8.21,0,18,15,1.11,260,4,C,0.0175,0.0175,0.0,1.0,LOW_CONTEST,1,,,,,Terizla (100.0%); Nolan (100.0%); Harith (100.0%); Guinevere (100.0%)
+h060,Hanabi,Marksman,,Gold,"Finisher, Damage",physical,mana,2260,128.0,500,100,111,10.0,0,17,15,1.06,245,4,B,,,,,,0,0.539,0.39399999999999996,0.151,,
+h069,Hanzo,Assassin,,Jungle,"Burst, Poke",physical,energy,2594,145.0,0,0,108,11.43,0,17,15,1.09,260,4,C,,,,,,0,,,,,
+h073,Harith,Mage,,Gold,"Chase, Damage",magic,mana,2401,163.5,500,100,114,5.21,0,19,15,1.05,240,4,D,0.0175,0.0175,0.0,1.0,LOW_CONTEST,1,,,,,Terizla (100.0%); Nolan (100.0%); Guinevere (100.0%)
+h042,Harley,Assassin,Mage,Mid,"Burst, Poke",magic,mana,2501,132.5,500,100,114,6.21,0,19,15,1.06,240,4,B,,,,,,0,,,,,
+h021,Hayabusa,Assassin,,Jungle,"Chase, Burst",physical,energy,2429,156.5,0,0,117,9.57,0,17,15,1.07,260,4,C,0.0351,0.0351,0.0,0.0,LOW_CONTEST,2,,,,Terizla (100.0%); Baxia (100.0%); Valentina (100.0%); Ixia (100.0%),
+h051,Helcurt,Assassin,,Jungle,"Push, Burst",physical,none,2599,161.0,0,0,121,11.0,0,17,15,1.17,255,4,B,0.0526,0.0351,0.0175,0.5,LOW_CONTEST,2,,,,Edith (100.0%); Paquito (100.0%); Valentina (100.0%),Terizla (50.0%); Faramis (100.0%); Wanwan (100.0%); Kaja (100.0%)
+h035,Hilda,Tank,Fighter,Roam,"Damage, Regen",physical,none,2680,255.0,0,0,123,6.79,0,24,15,1.05,260,4,C,0.0702,0.0351,0.0351,0.0,LOW_CONTEST,2,,,,Dyrroth (100.0%); Nolan (100.0%); Faramis (100.0%); Kaja (100.0%),
+ba_hirara,Hirara,Assassin,,Jungle,"Chase, Finisher",physical,energy,2440,165.0,0,0,125,10.07,0,18,15,1.0,260,3,S,,,,,,0,0.507,0.83,0.14800000000000002,,
+h049,Hylos,Tank,,Roam,"Guard, Initiator",magic,mana,2709,302.21,500,100,105,6.64,0,17,15,1.03,260,4,C,,,,,,0,,,,,
+h043,Irithel,Marksman,,Gold,"Finisher, Burst",physical,none,2300,160.0,0,0,125,8.5,0,17,15,1.03,260,4,D,0.0702,0.0702,0.0,0.0,LOW_CONTEST,4,,,,Nolan (100.0%); Faramis (100.0%); Uranus (100.0%); Diggie (100.0%),
+h121,Ixia,Marksman,,Gold,"Finisher, Damage",physical,mana,2620,148.5,500,100,100,7.5,0,17,15,1.05,240,4,C,0.3158,0.0877,0.2281,0.6,MEDIUM_CONTEST,5,,,,,
+h054,Jawhead,Fighter,,Roam,"Charge, Burst",physical,mana,2658,223.0,500,100,119,8.21,0,24,15,1.13,255,4,D,,,,,,0,,,,,
+h032,Johnson,Tank,Support,Roam,"Support, Crowd Control",magic,none,2809,235.0,0,0,120,6.36,0,27,15,1.03,255,4,C,,,,,,0,,,,,
+h118,Joy,Assassin,,Jungle,"Chase, Damage",magic,none,2678,195.0,0,0,119,9.71,0,20,15,1.13,260,4,D,0.9825,0.0702,0.9123,0.5,HIGH_CONTEST,4,,,,Nolan (100.0%),
+h116,Julian,Fighter,Assassin,Jungle,"Chase, Magic Damage",magic,mana,2878,199.0,500,100,128,9.21,0,24,15,0.99,262,3,C,,,,,,0,,,,,
+h075,Kadita,Assassin,Mage,Mid,"Burst, Charge",magic,mana,2370,165.79,500,100,105,5.21,0,18,15,1.0,255,4,C,0.1754,0.0877,0.0877,0.6,LOW_CONTEST,5,,,,Baxia (100.0%); Ixia (100.0%); Khaleed (100.0%); Fredrinn (100.0%),Terizla (50.0%); Wanwan (100.0%); Dyrroth (50.0%); Fredrinn (100.0%)
+h025,Kagura,Mage,,Mid,"Poke, Finisher",magic,mana,2375,142.93,500,100,118,8.0,0,17,15,1.02,240,4,D,,,,,,0,,,,,
+h062,Kaja,Fighter,Support,Roam,"Control, Charge",magic,mana,2609,210.0,500,100,120,7.0,0,25,15,1.05,270,4,B,0.4912,0.193,0.2982,0.3636,MEDIUM_CONTEST,11,,,,Valentina (75.0%); Edith (66.7%); Fredrinn (66.7%); Wanwan (100.0%),Terizla (50.0%); Faramis (66.7%); Wanwan (100.0%); Nolan (100.0%)
+h128,Kalea,Fighter,Support,Roam,"Control, Regen",physical,none,2500,225.0,0,0,126,9.21,0,18,15,1.14,260,4,D,,,,,,0,,,,,
+h008,Karina,Assassin,,Jungle,"Finisher, Magic Damage",magic,mana,2633,187.79,500,100,121,8.21,0,20,15,1.13,260,4,D,,,,,,0,,,,,
+h040,Karrie,Marksman,,Gold,"Finisher, Damage",physical,mana,2278,165.0,500,100,120,12.5,0,17,15,1.04,240,4,C,0.1228,0.1053,0.0175,0.5,LOW_CONTEST,6,,,,Benedetta (100.0%); Nolan (100.0%); Joy (100.0%); Valentina (100.0%),Faramis (50.0%); Fredrinn (50.0%); Valentina (50.0%); Nolan (100.0%)
+h098,Khaleed,Fighter,,Roam,"Damage, Regen",physical,none,2778,210.0,0,0,109,11.21,0,23,15,1.05,250,4,D,0.5263,0.2281,0.2982,0.6154,MEDIUM_CONTEST,13,,,,Nolan (100.0%); Phoveus (100.0%),Valentina (75.0%); Fredrinn (100.0%); Brody (100.0%); Beatrix (100.0%)
+h078,Khufra,Tank,,Roam,"Initiator, Crowd Control",physical,mana,2779,240.0,500,100,117,6.21,0,19,15,0.98,255,4,D,0.0702,0.0526,0.0175,0.3333,LOW_CONTEST,3,,,,Guinevere (100.0%); Khaleed (100.0%); Terizla (100.0%); Nolan (100.0%),
+h071,Kimmy,Mage,Marksman,Gold,"Damage, Magic Damage",magic,none,2450,117.5,0,0,90,9.0,0,22,15,1.0,245,4,C,,,,,,0,,,,,
+h047,Lancelot,Assassin,,Jungle,"Chase, Burst",physical,mana,2549,147.0,500,100,124,11.79,0,16,15,1.08,260,4,D,0.193,0.1228,0.0702,0.4286,LOW_CONTEST,7,,,,Arlott (66.7%); Novaria (100.0%); Nolan (100.0%); Uranus (100.0%),Terizla (50.0%); Kadita (100.0%); Wanwan (50.0%); Yu Zhong (100.0%)
+h037,Lapu-Lapu,Fighter,,,"Chase, Burst",physical,none,2628,213.29,0,0,119,8.21,0,21,15,1.12,260,4,D,0.386,0.193,0.193,0.3636,MEDIUM_CONTEST,11,,,,Terizla (80.0%); Valentina (80.0%); Claude (100.0%); Baxia (100.0%),Valentina (66.7%); Martis (50.0%); Claude (50.0%); Fredrinn (50.0%)
+h018,Layla,Marksman,,Gold,"Damage, Burst",physical,mana,2250,152.0,500,100,133,8.5,0,15,15,1.06,240,4,C,,,,,,0,,,,,
+h067,Leomord,Fighter,,Jungle,"Chase, Burst",physical,none,2908,202.86,0,0,148,8.64,0,21,15,1.05,240,4,D,0.0526,0.0351,0.0175,0.5,LOW_CONTEST,2,,,,Khaleed (100.0%),Lylia (50.0%); Gloo (100.0%); Ixia (100.0%)
+h053,Lesley,Assassin,Marksman,Gold,"Finisher, Burst",physical,energy,2280,140.0,0,0,145,7.0,0,14,15,1.04,240,4,B,,,,,,0,,,,,
+h084,Ling,Assassin,,Jungle,"Chase, Burst",physical,energy,2369,150.0,0,0,125,6.0,0,18,15,1.01,260,4,C,,,,,,0,,,,,
+h020,Lolita,Tank,Support,Roam,"Guard, Crowd Control",physical,mana,2451,168.0,500,100,115,6.86,0,20,15,0.98,260,4,D,,,,,,0,,,,,
+h127,Lukas,Fighter,,Jungle,"Regen, Damage",physical,none,2550,202.0,0,0,119,9.21,0,21,15,1.0,260,4,D,,,,,,0,,,,,
+h068,Lunox,Mage,,Mid,"Burst, Damage",magic,mana,2880,198.21,500,100,115,6.21,0,18,15,1.01,240,4,C,0.0175,0.0175,0.0,0.0,LOW_CONTEST,1,,,,Edith (100.0%); Fredrinn (100.0%); Valentina (100.0%); Mathilda (100.0%),
+h096,Luo Yi,Mage,,Mid,"Support, Crowd Control",magic,mana,2601,182.5,500,100,107,6.14,0,20,15,0.99,250,4,D,,,,,,0,,,,,
+h086,Lylia,Mage,,Mid,"Push, Damage",magic,mana,2501,134.5,500,100,113,6.71,0,17,15,1.01,245,4,B,0.6667,0.3684,0.2982,0.2857,MEDIUM_CONTEST,21,,,,Valentina (63.6%); Khaleed (85.7%); Wanwan (80.0%); Mathilda (60.0%),Gloo (100.0%); Khaleed (50.0%); Ixia (50.0%); Nolan (100.0%)
+h132,Marcel,Support,,Roam,"Crowd Control, Support",physical,mana,2950,160.0,500,100,115,7.21,0,30,20,1.0,260,4,A,,,,,,0,,,,,
+h058,Martis,Fighter,,Jungle,"Finisher, Charge",physical,none,2738,204.0,0,0,128,8.71,0,25,15,1.08,260,4,D,0.2982,0.2281,0.0702,0.4615,LOW_CONTEST,13,,,,Terizla (60.0%); Baxia (60.0%); Claude (60.0%); Novaria (100.0%),Valentina (50.0%); Wanwan (75.0%); Mathilda (50.0%); Terizla (50.0%)
+h088,Masha,Tank,Fighter,,"Push, Damage",physical,energy,2043,165.0,0,0,91,9.71,0,15,15,0.96,250,4,D,,,,,,0,,,,,
+h102,Mathilda,Assassin,Support,Roam,"Initiator, Guard",magic,mana,2530,201.0,500,100,120,6.71,0,22,15,1.0,252,4,A,0.7544,0.2632,0.4912,0.5333,HIGH_CONTEST,15,,,,Arlott (75.0%); Nolan (100.0%),Fredrinn (80.0%); Novaria (100.0%); Phoveus (50.0%); Ixia (100.0%)
+h114,Melissa,Marksman,,Gold,"Finisher, Damage",physical,mana,2288,160.0,500,100,123,7.0,0,18,15,0.94,248,4,S,,,,,,0,0.525,0.10800000000000001,0.057,,
+h019,Minotaur,Tank,Support,Roam,Crowd Control,physical,none,2859,249.0,0,0,123,5.14,0,18,10,0.91,260,4,B,0.7368,0.2105,0.5263,0.4167,MEDIUM_CONTEST,12,,,,Valentina (60.0%); Terizla (100.0%); Paquito (66.7%); Faramis (66.7%),Arlott (50.0%); Claude (50.0%); Wanwan (100.0%); Paquito (50.0%)
+h074,Minsitthar,Fighter,,Roam,"Initiator, Crowd Control",physical,mana,2698,198.0,500,100,121,9.21,0,23,15,1.07,260,4,C,,,,,,0,,,,,
+h001,Miya,Marksman,,Gold,"Finisher, Damage",physical,mana,2225,153.0,500,100,115,8.0,0,17,15,1.06,240,4,B,,,,,,0,0.535,0.359,0.177,,
+h031,Moskov,Marksman,,Gold,"Finisher, Chase",physical,mana,2255,143.0,500,100,125,10.0,0,16,15,1.01,240,4,B,,,,,,0,,,,,
+h005,Nana,Mage,,Mid,"Poke, Burst",magic,mana,2501,130.0,500,100,115,7.29,0,17,15,1.08,250,4,C,,,,,,0,,,,,
+h024,Natalia,Assassin,,Jungle,"Chase, Finisher",physical,none,2639,164.0,0,0,121,8.71,0,18,15,1.11,260,4,D,,,,,,0,,,,,
+h107,Natan,Marksman,,Gold,"Burst, Magic Damage",magic,mana,2285,159.86,500,100,110,11.0,0,17,15,0.87,245,4,D,,,,,,0,,,,,
+h122,Nolan,Assassin,,Jungle,"Chase, Burst",physical,energy,2549,147.0,0,0,124,11.79,0,16,15,1.09,260,4,B,1.0,0.1228,0.8772,1.0,HIGH_CONTEST,7,,,,,
+h119,Novaria,Mage,,Mid,"Burst, Poke",magic,mana,2260,135.0,500,100,115,6.21,0,15,15,1.01,240,4,A,0.3509,0.2456,0.1053,0.5714,MEDIUM_CONTEST,14,,,,Nolan (100.0%),Nolan (100.0%)
+h130,Obsidia,Marksman,,Gold,"Finisher, Damage",physical,mana,2320,150.0,500,100,120,6.0,0,17,15,1.0,240,4,D,,,,,,0,,,,,
+h046,Odette,Mage,,Mid,"Burst, Poke",magic,mana,2440,175.0,500,100,105,5.21,0,18,15,1.0,250,4,D,0.0351,0.0351,0.0,0.5,LOW_CONTEST,2,,,,Nolan (100.0%); Novaria (100.0%),Benedetta (100.0%); Nolan (100.0%)
+h103,Paquito,Fighter,Assassin,,"Chase, Damage",physical,none,2798,190.0,0,0,121,10.07,0,22,15,1.22,260,4,S,0.3509,0.2105,0.1404,0.6667,MEDIUM_CONTEST,12,0.5579999999999999,0.489,0.455,Beatrix (100.0%); Gloo (100.0%); Joy (100.0%),Valentina (50.0%); Fredrinn (75.0%); Novaria (100.0%); Arlott (100.0%)
+h052,Pharsa,Mage,,Mid,"Burst, Poke",magic,mana,2421,131.0,500,100,109,6.43,0,17,15,0.99,240,4,C,,,,,,0,,,,,
+h106,Phoveus,Fighter,,,"Regen, Damage",physical,none,2828,205.0,0,0,132,7.71,0,25,15,1.02,252,4,C,0.2632,0.0526,0.2105,0.6667,LOW_CONTEST,3,,,,Nolan (100.0%),Fredrinn (100.0%)
+h094,Popol and Kupa,Marksman,,Gold,"Push, Burst",physical,mana,2425,140.0,500,100,95,7.0,0,17,15,1.0,250,4,D,,,,,,0,,,,,
+h014,Rafaela,Support,,Roam,"Regen, Guard",magic,mana,2320,139.14,500,100,117,7.21,0,15,15,0.99,245,4,A,0.1053,0.0877,0.0175,1.0,LOW_CONTEST,5,,,,,Khaleed (100.0%); Valentina (100.0%); Faramis (100.0%); Guinevere (100.0%)
+h039,Roger,Fighter,Marksman,Jungle,"Finisher, Burst",physical,mana,2530,168.5,500,100,128,13.5,0,22,15,1.05,240,4,D,,,,,,0,,,,,
+h029,Ruby,Fighter,,,"Crowd Control, Regen",physical,mana,2331,185.0,500,100,129,6.93,0,18,10,1.07,260,4,B,0.2105,0.1404,0.0702,0.75,LOW_CONTEST,8,,,,Phoveus (100.0%); Yu Zhong (100.0%),Claude (100.0%); Lylia (66.7%); Terizla (66.7%); Guinevere (100.0%)
+h003,Saber,Assassin,,Jungle,"Charge, Finisher",physical,mana,2440,180.0,500,100,118,9.71,0,20,15,1.08,260,4,B,,,,,,0,0.502,0.113,0.43799999999999994,,
+h063,Selena,Assassin,Mage,Mid,"Initiator, Finisher",magic,mana,2401,184.5,500,100,110,6.71,0,15,15,1.0,240,4,A,,,,,,0,0.414,0.33,0.466,,
+h090,Silvanna,Fighter,,,"Initiator, Magic Damage",magic,mana,2650,212.0,500,100,126,9.21,0,22,15,1.14,255,4,C,,,,,,0,,,,,
+h131,Sora,Fighter,Assassin,,"Charge, Burst",physical,none,2650,220.0,0,0,132,7.71,0,25,15,1.02,252,4,C,,,,,,0,,,,,
+h027,Sun,Fighter,,Jungle,"Push, Damage",physical,mana,2500,180.0,500,100,114,5.5,0,23,15,1.14,260,4,B,,,,,,0,0.547,0.171,0.515,,
+h126,Suyou,Fighter,Assassin,Jungle,"Chase, Burst",physical,none,2549,147.0,0,0,124,11.79,0,16,15,1.08,225,3,C,,,,,,0,,,,,
+h082,Terizla,Tank,Fighter,,"Burst, Crowd Control",physical,none,2619,230.0,0,0,129,12.71,0,19,15,1.0,255,4,D,0.614,0.4912,0.1228,0.5,MEDIUM_CONTEST,28,,,,Valentina (70.0%); Fredrinn (88.9%); Khaleed (60.0%); Edith (75.0%),Lylia (50.0%); Wanwan (100.0%); Joy (66.7%); Nolan (100.0%)
+h072,Thamuz,Fighter,,,"Chase, Damage",physical,none,2758,213.0,0,0,107,8.21,0,17,15,1.05,250,4,C,0.0877,0.0702,0.0175,0.5,LOW_CONTEST,4,,,,Faramis (100.0%); Nolan (100.0%); Beatrix (100.0%); Phoveus (100.0%),Novaria (50.0%); Wanwan (50.0%); Fredrinn (100.0%); Brody (100.0%)
+h006,Tigreal,Tank,,Roam,Crowd Control,physical,mana,2581,307.0,500,100,112,6.79,0,20,15,1.03,260,4,B,0.5088,0.2632,0.2456,0.4667,MEDIUM_CONTEST,15,,,,Bruno (66.7%); Uranus (66.7%); Ruby (66.7%); Novaria (100.0%),Bruno (62.5%); Terizla (50.0%); Lylia (75.0%); Beatrix (50.0%)
+h059,Uranus,Tank,,,Regen,magic,mana,2489,180.0,500,100,115,7.29,0,14,15,1.04,260,4,A,0.1579,0.0702,0.0877,0.5,LOW_CONTEST,4,0.508,0.038,0.009000000000000001,Yu Zhong (100.0%); Baxia (100.0%); Faramis (100.0%); Dyrroth (100.0%),Faramis (50.0%); Nolan (100.0%); Beatrix (100.0%); Fredrinn (100.0%)
+h066,Vale,Mage,,Mid,"Burst, Crowd Control",magic,mana,2280,141.64,500,100,115,7.14,0,15,15,1.0,250,4,D,,,,,,0,,,,,
+h110,Valentina,Mage,,Mid,"Burst, Finisher",magic,mana,2701,187.5,500,100,115,6.43,0,21,15,0.98,240,4,B,0.8421,0.614,0.2281,0.5143,HIGH_CONTEST,35,,,,Novaria (60.0%); Nolan (100.0%); Joy (100.0%),Fredrinn (62.5%); Arlott (50.0%); Ixia (66.7%); Edith (66.7%)
+h057,Valir,Mage,,Mid,"Damage, Guard",magic,mana,2390,151.5,500,100,105,4.71,0,20,15,1.0,245,4,C,,,,,,0,,,,,
+h038,Vexana,Mage,,Mid,"Poke, Control",magic,mana,2481,137.5,500,100,112,5.79,0,17,15,1.0,245,4,B,,,,,,0,,,,,
+h089,Wanwan,Marksman,,Gold,"Finisher, Burst",physical,mana,2540,133.5,500,100,95,10.5,0,15,15,0.98,245,4,D,0.9298,0.2456,0.6842,0.7143,HIGH_CONTEST,14,,,,Phoveus (100.0%),Valentina (66.7%); Fredrinn (66.7%); Novaria (66.7%); Paquito (100.0%)
+h083,X.Borg,Fighter,,,"Regen, Burst",physical,energy,998,109.0,0,0,117,8.21,0,25,15,1.08,260,4,C,0.0351,0.0175,0.0175,0.0,LOW_CONTEST,1,,,,Dyrroth (100.0%); Baxia (100.0%); Novaria (100.0%); Brody (100.0%),
+h115,Xavier,Mage,,Mid,"Damage, Guard",magic,mana,2616,142.5,500,100,111,6.21,0,15,15,1.0,250,4,D,,,,,,0,,,,,
+h030,Yi Sun-shin,Assassin,Marksman,Jungle,"Finisher, Chase",physical,mana,2320,150.0,500,100,110,8.0,0,22,15,1.03,250,4,B,,,,,,0,,,,,
+h113,Yin,Fighter,Assassin,Jungle,"Burst, Control",physical,none,2578,190.0,0,0,109,7.21,0,21,15,1.07,252,4,D,,,,,,0,,,,,
+h095,Yu Zhong,Fighter,,,"Regen, Damage",physical,none,2520,210.0,0,0,129,11.71,0,21,15,1.0,245,4,D,0.1228,0.1228,0.0,0.5714,LOW_CONTEST,7,,,,Fredrinn (66.7%); Brody (100.0%); Khaleed (100.0%); Mathilda (100.0%),Valentina (66.7%)
+h101,Yve,Mage,,Mid,"Burst, Poke",magic,mana,2530,181.14,500,100,115,6.43,0,19,15,0.98,245,4,D,0.0526,0.0526,0.0,0.6667,LOW_CONTEST,3,,,,Fredrinn (100.0%); Edith (100.0%),Arlott (100.0%)
+h129,Zetian,Mage,,Mid,"Damage, Crowd Control",magic,mana,2550,135.0,500,100,0,0.0,0,18,15,0.9,240,4,B,,,,,,0,,,,,
+h050,Zhask,Mage,,Mid,"Chase, Damage",magic,mana,2280,141.14,500,100,107,7.21,0,15,15,1.0,240,4,D,,,,,,0,,,,,
+h125,Zhuxin,Mage,,Mid,"Damage, Crowd Control",magic,mana,2280,141.14,1200,0,115,6.43,0,20,15,0.98,245,4,C,,,,,,0,,,,,
+h016,Zilong,Fighter,Assassin,,"Chase, Damage",physical,mana,2511,217.0,500,100,123,9.0,0,25,15,1.05,265,4,D,,,,,,0,,,,,

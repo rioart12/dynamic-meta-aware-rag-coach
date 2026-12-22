@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.8.44",
+    "date": "2023-12-15",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "RED",
+    "tournament": "M5 World Championship",
+    "match_id": "match-m5-ko-11-g1",
+    "season": "5",
+    "blue_team": "Devu",
+    "red_team": "See You Soon",
+    "blue_picks": "Dyrroth, Akai, Valentina, Brody, Kaja",
+    "red_picks": "Lapu-Lapu, Lancelot, Kadita, Bruno, Khufra"
+  },
+  "document_id": "match_ev_match-m5-ko-11-g1",
+  "title": "Match Evidence: match-m5-ko-11-g1 (RED Win)",
+  "text": "Competitive Tournament Match Evidence: match-m5-ko-11-g1\nTournament: M5 World Championship (Knockout Stage) | Format: BO5 (Game 1)\nDate: 2023-12-15 | Patch: 1.8.44\nDuration: 14:30 (870 seconds)\nBlue Side Team: Devu\n  - Blue Picks: Dyrroth, Akai, Valentina, Brody, Kaja\n  - Blue Bans : Joy, Angela, Wanwan, Tigreal, Minotaur\nRed Side Team: See You Soon\n  - Red Picks : Lapu-Lapu, Lancelot, Kadita, Bruno, Khufra\n  - Red Bans  : Nolan, Guinevere, Faramis, Diggie, Uranus\nResult: RED Side Victory (See You Soon won)\nKey Observation: See You Soon won on RED side executing the draft [Lapu-Lapu, Lancelot, Kadita, Bruno, Khufra].\n"
+}

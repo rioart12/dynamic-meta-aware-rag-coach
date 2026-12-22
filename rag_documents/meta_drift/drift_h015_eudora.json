@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "source": "meta_drift.csv",
+    "patch": "2.1.88",
+    "date": "2026-08-20",
+    "hero": "Eudora",
+    "source_type": "derived_drift_analytics",
+    "document_type": "meta_drift",
+    "shift_category": "META_SURGE",
+    "tier_step_delta": 2
+  },
+  "document_id": "drift_h015_eudora",
+  "title": "Meta Drift Analysis: Eudora (C -> A (+2))",
+  "text": "Meta Drift Report: Eudora (Role: Mage, Lane: Mid)\nChronological Transition: Patch 1.8.44 -> Patch 2.1.88\nTier Evolution: C -> A (+2)\nContest Rate Shift: +52.50% (Pick Shift: +32.50%, Ban Shift: +20.00%)\nObserved Win Rate Shift: +10.60%\nDrift Magnitude Score: 36.18/100 | Classification: META_SURGE\nCoaching Implication: Eudora experienced a Meta Surge. Priority in draft planning should be adjusted accordingly.\n"
+}

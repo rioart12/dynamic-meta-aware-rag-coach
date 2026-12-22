@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.9.32",
+    "date": "2024-12-11",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "RED",
+    "tournament": "M6 World Championship",
+    "match_id": "match-m6-world-championship-r4m1-g1",
+    "season": "6",
+    "blue_team": "Team Liquid ID",
+    "red_team": "Fnatic ONIC PH",
+    "blue_picks": "Hilda, Suyou, Novaria, Moskov, Mathilda",
+    "red_picks": "Cici, Alpha, Yve, Beatrix, Chou"
+  },
+  "document_id": "match_ev_match-m6-world-championship-r4m1-g1",
+  "title": "Match Evidence: match-m6-world-championship-r4m1-g1 (RED Win)",
+  "text": "Competitive Tournament Match Evidence: match-m6-world-championship-r4m1-g1\nTournament: M6 World Championship (Knockout Stage) | Format: BO5 (Game 1)\nDate: 2024-12-11 | Patch: 1.9.32\nDuration: 10:53 (653 seconds)\nBlue Side Team: Team Liquid ID\n  - Blue Picks: Hilda, Suyou, Novaria, Moskov, Mathilda\n  - Blue Bans : Luo Yi, Bruno, Joy, Khaleed, Edith\nRed Side Team: Fnatic ONIC PH\n  - Red Picks : Cici, Alpha, Yve, Beatrix, Chou\n  - Red Bans  : Fanny, Granger, Zhuxin, Harith, Pharsa\nResult: RED Side Victory (Fnatic ONIC PH won)\nKey Observation: Fnatic ONIC PH won on RED side executing the draft [Cici, Alpha, Yve, Beatrix, Chou].\n"
+}

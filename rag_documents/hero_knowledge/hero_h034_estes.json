@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "source": "hero_meta.csv",
+    "patch": "2.1.88",
+    "date": "2026-08-20",
+    "hero": "Estes",
+    "source_type": "structured_feature_store",
+    "document_type": "hero_knowledge",
+    "role": "Support",
+    "tier": "B"
+  },
+  "document_id": "hero_kb_h034",
+  "title": "Hero Knowledge Profile: Estes",
+  "text": "Hero: Estes (ID: h034)\nPrimary Role: Support | Secondary: None\nRecommended Lane: Roam\nDamage Type: magic | Resource: mana\nSpecialties: Regen, Guard\nBase Attributes (Lvl 1): HP=2221 (+123.5/lvl), Phys Atk=120 (+7.21/lvl), Phys Def=13, Magic Def=15, Move Speed=240\nCurrent Meta Tier: Tier B\nPro Tournament Stats: Win Rate=0.6667, Contest Rate=0.0877, Category=LOW_CONTEST\nKey Counters: Gloo (100.0%); Martis (100.0%); Mathilda (100.0%)\nKey Synergies: Paquito (50.0%); Fredrinn (50.0%); Valentina (50.0%); Terizla (100.0%)\n"
+}

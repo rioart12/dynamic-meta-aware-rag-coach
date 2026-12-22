@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.8.44",
+    "date": "2023-12-09",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "RED",
+    "tournament": "M5 World Championship",
+    "match_id": "match-m5-ko-02-g2",
+    "season": "5",
+    "blue_team": "Blck",
+    "red_team": "Onic",
+    "blue_picks": "Edith, Fredrinn, Lylia, Bruno, Mathilda",
+    "red_picks": "Khaleed, Dyrroth, Valentina, Claude, Kaja"
+  },
+  "document_id": "match_ev_match-m5-ko-02-g2",
+  "title": "Match Evidence: match-m5-ko-02-g2 (RED Win)",
+  "text": "Competitive Tournament Match Evidence: match-m5-ko-02-g2\nTournament: M5 World Championship (Knockout Stage) | Format: BO5 (Game 2)\nDate: 2023-12-09 | Patch: 1.8.44\nDuration: 22:54 (1374 seconds)\nBlue Side Team: Blck\n  - Blue Picks: Edith, Fredrinn, Lylia, Bruno, Mathilda\n  - Blue Bans : Fanny, Nolan, Joy, Tigreal, Minotaur\nRed Side Team: Onic\n  - Red Picks : Khaleed, Dyrroth, Valentina, Claude, Kaja\n  - Red Bans  : Wanwan, Guinevere, Faramis, Diggie, Estes\nResult: RED Side Victory (Onic won)\nKey Observation: Onic won on RED side executing the draft [Khaleed, Dyrroth, Valentina, Claude, Kaja].\n"
+}

@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.7.44",
+    "date": "2023-01-15",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "RED",
+    "tournament": "M4 World Championship",
+    "match_id": "match-m4-world-championship-r7m1-g1",
+    "season": "4",
+    "blue_team": "Blacklist International",
+    "red_team": "ECHO",
+    "blue_picks": "Benedetta, Barats, Pharsa, Harith, Mathilda",
+    "red_picks": "Lapu-Lapu, Akai, Yve, Lunox, Lolita"
+  },
+  "document_id": "match_ev_match-m4-world-championship-r7m1-g1",
+  "title": "Match Evidence: match-m4-world-championship-r7m1-g1 (RED Win)",
+  "text": "Competitive Tournament Match Evidence: match-m4-world-championship-r7m1-g1\nTournament: M4 World Championship (Knockout Stage) | Format: BO7 (Game 1)\nDate: 2023-01-15 | Patch: 1.7.44\nDuration: 14:41 (881 seconds)\nBlue Side Team: Blacklist International\n  - Blue Picks: Benedetta, Barats, Pharsa, Harith, Mathilda\n  - Blue Bans : Chou, Fredrinn, Kaja, Beatrix, Brody\nRed Side Team: ECHO\n  - Red Picks : Lapu-Lapu, Akai, Yve, Lunox, Lolita\n  - Red Bans  : Wanwan, Karrie, Gloo, Estes, Diggie\nResult: RED Side Victory (ECHO won)\nKey Observation: ECHO won on RED side executing the draft [Lapu-Lapu, Akai, Yve, Lunox, Lolita].\n"
+}

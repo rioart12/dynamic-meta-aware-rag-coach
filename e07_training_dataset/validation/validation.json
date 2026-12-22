@@ -1,0 +1,1666 @@
+[
+  {
+    "id": "E06A-Q02-01",
+    "query": "Hero gold lane burst fisik (Brody/Bruno) yang efektif meng-counter Claude pada patch 1.8.44 M5",
+    "category": "Counter Recommendation",
+    "sub_experiment": "E06-A_Patch_Shift",
+    "target_patch": "1.8.44",
+    "query_date": "2023-12-20",
+    "instruction": "Provide actionable, patch-accurate MLBB coaching advice using only the supplied evidence context. Follow target patch and date constraints.",
+    "evidence_ids": [
+      "match_ev_match-m5-ko-14-g1",
+      "match_ev_match-m5-ko-07-g1",
+      "match_ev_match-m5-ko-06-g4"
+    ],
+    "context": [
+      {
+        "document_id": "match_ev_match-m5-ko-14-g1",
+        "rank": 1,
+        "score": 0.9878,
+        "source": "matches_extended.csv",
+        "date": "2023-12-17",
+        "patch": "1.8.44",
+        "source_type": "esports_match_record",
+        "title": "Match Evidence: match-m5-ko-14-g1 (BLUE Win)",
+        "text": "Competitive Tournament Match Evidence: match-m5-ko-14-g1\nTournament: M5 World Championship (Knockout Stage) | Format: BO7 (Game 1)\nDate: 2023-12-17 | Patch: 1.8.44\nDuration: 14:13 (853 seconds)\nBlue Side Team: Ap.Bren\n  - Blue Picks: Thamuz, Fredrinn, Novaria, Brody, Mathilda\n  - Blue Bans : Kaja, Joy, Wanwan, Khaleed, Bruno\nRed Side Team: Onic\n  - Red Picks : Terizla, Dyrroth, Valentina, Claude, Tigreal\n  - Red Bans  : Guinevere, Faramis, Nolan, Paquito, Lylia\nResult: BLUE Side Victory (Ap.Bren won)\nKey Observation: Ap.Bren won on BLUE side executing the draft [Thamuz, Fredrinn, Novaria, Brody, Mathilda].\n"
+      },
+      {
+        "document_id": "match_ev_match-m5-ko-07-g1",
+        "rank": 2,
+        "score": 0.968,
+        "source": "matches_extended.csv",
+        "date": "2023-12-16",
+        "patch": "1.8.44",
+        "source_type": "esports_match_record",
+        "title": "Match Evidence: match-m5-ko-07-g1 (BLUE Win)",
+        "text": "Competitive Tournament Match Evidence: match-m5-ko-07-g1\nTournament: M5 World Championship (Knockout Stage) | Format: BO5 (Game 1)\nDate: 2023-12-16 | Patch: 1.8.44\nDuration: 22:37 (1357 seconds)\nBlue Side Team: Onic\n  - Blue Picks: Terizla, Nolan, Lylia, Bruno, Tigreal\n  - Blue Bans : Faramis, Minotaur, Wanwan, Brody, Claude\nRed Side Team: Ap.Bren\n  - Red Picks : Khaleed, Guinevere, Phoveus, Clint, Mathilda\n  - Red Bans  : Kaja, Valentina, Joy, Khufra, Kadita\nResult: BLUE Side Victory (Onic won)\nKey Observation: Onic won on BLUE side executing the draft [Terizla, Nolan, Lylia, Bruno, Tigreal].\n"
+      },
+      {
+        "document_id": "match_ev_match-m5-ko-06-g4",
+        "rank": 3,
+        "score": 0.9512,
+        "source": "matches_extended.csv",
+        "date": "2023-12-12",
+        "patch": "1.8.44",
+        "source_type": "esports_match_record",
+        "title": "Match Evidence: match-m5-ko-06-g4 (RED Win)",
+        "text": "Competitive Tournament Match Evidence: match-m5-ko-06-g4\nTournament: M5 World Championship (Knockout Stage) | Format: BO5 (Game 4)\nDate: 2023-12-12 | Patch: 1.8.44\nDuration: 16:41 (1001 seconds)\nBlue Side Team: Geek Fam Id\n\t\t|Substitutes={{Playersubstitutions\n\t\t\t|{{Substitution|In={{Opponentplayer|Caderaa\n  - Blue Picks: Yu Zhong, Akai, Lylia, Bruno, Angela\n  - Blue Bans : Nolan, Joy, Arlott, Claude, Dyrroth\nRed Side Team: Ap.Bren\n  - Red Picks : Khaleed, Fredrinn, Faramis, Brody, Mathilda\n  - Red Bans  : Wanwan, Guinevere, Baxia, Minotaur, Lapu-Lapu\nResult: RED Side Victory (Ap.Bren won)\nKey Observation: Ap.Bren won on RED side executing the draft [Khaleed, Fredrinn, Faramis, Brody, Mathilda].\n"
+      }
+    ],
+    "static_context": [
+      {
+        "document_id": "hero_kb_h012",
+        "rank": 1,
+        "score": 19.8213,
+        "source": "hero_meta.csv",
+        "date": "2026-08-20",
+        "patch": "2.1.88",
+        "source_type": "structured_feature_store",
+        "title": "Hero Knowledge Profile: Bruno",
+        "text": "Hero: Bruno (ID: h012)\nPrimary Role: Marksman | Secondary: None\nRecommended Lane: Gold\nDamage Type: physical | Resource: mana\nSpecialties: Finisher, Burst\nBase Attributes (Lvl 1): HP=2270 (+160.0/lvl), Phys Atk=145 (+14.5/lvl), Phys Def=17, Magic Def=15, Move Speed=240\nCurrent Meta Tier: Tier D\nPro Tournament Stats: Win Rate=0.4857, Contest Rate=0.7544, Category=HIGH_CONTEST\nKey Counters: Claude (58.3%); Brody (57.1%); Mathilda (71.4%); Arlott (66.7%)\nKey Synergies: Valentina (55.6%); Terizla (57.1%); Baxia (50.0%); Paquito (60.0%)\n"
+      },
+      {
+        "document_id": "match_ev_match-m5-ko-14-g1",
+        "rank": 2,
+        "score": 16.2326,
+        "source": "matches_extended.csv",
+        "date": "2023-12-17",
+        "patch": "1.8.44",
+        "source_type": "esports_match_record",
+        "title": "Match Evidence: match-m5-ko-14-g1 (BLUE Win)",
+        "text": "Competitive Tournament Match Evidence: match-m5-ko-14-g1\nTournament: M5 World Championship (Knockout Stage) | Format: BO7 (Game 1)\nDate: 2023-12-17 | Patch: 1.8.44\nDuration: 14:13 (853 seconds)\nBlue Side Team: Ap.Bren\n  - Blue Picks: Thamuz, Fredrinn, Novaria, Brody, Mathilda\n  - Blue Bans : Kaja, Joy, Wanwan, Khaleed, Bruno\nRed Side Team: Onic\n  - Red Picks : Terizla, Dyrroth, Valentina, Claude, Tigreal\n  - Red Bans  : Guinevere, Faramis, Nolan, Paquito, Lylia\nResult: BLUE Side Victory (Ap.Bren won)\nKey Observation: Ap.Bren won on BLUE side executing the draft [Thamuz, Fredrinn, Novaria, Brody, Mathilda].\n"
+      },
+      {
+        "document_id": "match_ev_match-m5-ko-07-g1",
+        "rank": 3,
+        "score": 15.5964,
+        "source": "matches_extended.csv",
+        "date": "2023-12-16",
+        "patch": "1.8.44",
+        "source_type": "esports_match_record",
+        "title": "Match Evidence: match-m5-ko-07-g1 (BLUE Win)",
+        "text": "Competitive Tournament Match Evidence: match-m5-ko-07-g1\nTournament: M5 World Championship (Knockout Stage) | Format: BO5 (Game 1)\nDate: 2023-12-16 | Patch: 1.8.44\nDuration: 22:37 (1357 seconds)\nBlue Side Team: Onic\n  - Blue Picks: Terizla, Nolan, Lylia, Bruno, Tigreal\n  - Blue Bans : Faramis, Minotaur, Wanwan, Brody, Claude\nRed Side Team: Ap.Bren\n  - Red Picks : Khaleed, Guinevere, Phoveus, Clint, Mathilda\n  - Red Bans  : Kaja, Valentina, Joy, Khufra, Kadita\nResult: BLUE Side Victory (Onic won)\nKey Observation: Onic won on BLUE side executing the draft [Terizla, Nolan, Lylia, Bruno, Tigreal].\n"
+      }
+    ],
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are an expert Mobile Legends: Bang Bang (MLBB) AI Coaching Assistant.\nYour primary objective is to deliver accurate, strategic, and grounded gameplay advice strictly consistent with the designated patch version and decision date.\n\nMandatory Rules:\n1. Grounding: Answer using ONLY the supplied evidence documents. Never fabricate mechanics or statistics.\n2. Temporal Integrity: Respect the target query date. Never refer to future events, subsequent hero revamps, or post-date meta shifts.\n3. Patch Congruence: Adhere strictly to the designated target patch. Prioritize game attributes, skill scaling, and tournament drafting strategies relevant to that patch.\n4. Actionability: Provide clear, actionable recommendations for draft priority, lane matchups, itemization, or teamfight execution.\n5. Evidence Attribution: Reference supporting document IDs when justifying strategic decisions.\n6. Uncertainty: If the supplied evidence is insufficient or ambiguous, explicitly acknowledge the limitation."
+      },
+      {
+        "role": "user",
+        "content": "Target Patch: 1.8.44\nDecision Date: 2023-12-20\nQuery Category: Counter Recommendation\n\nUser Query:\nHero gold lane burst fisik (Brody/Bruno) yang efektif meng-counter Claude pada patch 1.8.44 M5\n\nRetrieved Evidence Context:\n--- [DOCUMENT: match_ev_match-m5-ko-14-g1 | TITLE: Match Evidence: match-m5-ko-14-g1 (BLUE Win)] ---\nCompetitive Tournament Match Evidence: match-m5-ko-14-g1\nTournament: M5 World Championship (Knockout Stage) | Format: BO7 (Game 1)\nDate: 2023-12-17 | Patch: 1.8.44\nDuration: 14:13 (853 seconds)\nBlue Side Team: Ap.Bren\n  - Blue Picks: Thamuz, Fredrinn, Novaria, Brody, Mathilda\n  - Blue Bans : Kaja, Joy, Wanwan, Khaleed, Bruno\nRed Side Team: Onic\n  - Red Picks : Terizla, Dyrroth, Valentina, Claude, Tigreal\n  - Red Bans  : Guinevere, Faramis, Nolan, Paquito, Lylia\nResult: BLUE Side Victory (Ap.Bren won)\nKey Observation: Ap.Bren won on BLUE side executing the draft [Thamuz, Fredrinn, Novaria, Brody, Mathilda].\n\n--- [DOCUMENT: match_ev_match-m5-ko-07-g1 | TITLE: Match Evidence: match-m5-ko-07-g1 (BLUE Win)] ---\nCompetitive Tournament Match Evidence: match-m5-ko-07-g1\nTournament: M5 World Championship (Knockout Stage) | Format: BO5 (Game 1)\nDate: 2023-12-16 | Patch: 1.8.44\nDuration: 22:37 (1357 seconds)\nBlue Side Team: Onic\n  - Blue Picks: Terizla, Nolan, Lylia, Bruno, Tigreal\n  - Blue Bans : Faramis, Minotaur, Wanwan, Brody, Claude\nRed Side Team: Ap.Bren\n  - Red Picks : Khaleed, Guinevere, Phoveus, Clint, Mathilda\n  - Red Bans  : Kaja, Valentina, Joy, Khufra, Kadita\nResult: BLUE Side Victory (Onic won)\nKey Observation: Onic won on BLUE side executing the draft [Terizla, Nolan, Lylia, Bruno, Tigreal].\n\n--- [DOCUMENT: match_ev_match-m5-ko-06-g4 | TITLE: Match Evidence: match-m5-ko-06-g4 (RED Win)] ---\nCompetitive Tournament Match Evidence: match-m5-ko-06-g4\nTournament: M5 World Championship (Knockout Stage) | Format: BO5 (Game 4)\nDate: 2023-12-12 | Patch: 1.8.44\nDuration: 16:41 (1001 seconds)\nBlue Side Team: Geek Fam Id\n\t\t|Substitutes={{Playersubstitutions\n\t\t\t|{{Substitution|In={{Opponentplayer|Caderaa\n  - Blue Picks: Yu Zhong, Akai, Lylia, Bruno, Angela\n  - Blue Bans : Nolan, Joy, Arlott, Claude, Dyrroth\nRed Side Team: Ap.Bren\n  - Red Picks : Khaleed, Fredrinn, Faramis, Brody, Mathilda\n  - Red Bans  : Wanwan, Guinevere, Baxia, Minotaur, Lapu-Lapu\nResult: RED Side Victory (Ap.Bren won)\nKey Observation: Ap.Bren won on RED side executing the draft [Khaleed, Fredrinn, Faramis, Brody, Mathilda].\n\n\nPlease provide structured coaching advice comprising:\n1. Direct Answer\n2. Tactical Reasoning & Laning/Draft Mechanics\n3. Recommended In-Game Actions\n4. Supporting Evidence References\n5. Strategic Caveats"
+      },
+      {
+        "role": "assistant",
+        "content": "[GROUNDED COACHING TARGET]\nEvidence Attribution: match_ev_match-m5-ko-14-g1; match_ev_match-m5-ko-07-g1; match_ev_match-m5-ko-06-g4\nTarget Patch: 1.8.44\nEvaluation Date: 2023-12-20\nStrategic Recommendation: Adhere strictly to Patch 1.8.44 meta dynamics as evidenced in retrieved documents."
+      }
+    ],
+    "metadata": {
+      "source": "mlbb_dynamic_dataset",
+      "evaluation_phase": "E07_Kaggle",
+      "num_evidence_documents": 3,
+      "split": "validation"
+    }
+  },
+  {
+    "id": "E06A-Q05-04",
+    "query": "Analisis dampak perubahan balance Patch 2.1.95 terhadap jarak poke dan vision Novaria",
+    "category": "Patch Adaptation",
+    "sub_experiment": "E06-A_Patch_Shift",
+    "target_patch": "2.1.95",
+    "query_date": "2026-08-20",
+    "instruction": "Provide actionable, patch-accurate MLBB coaching advice using only the supplied evidence context. Follow target patch and date constraints.",
+    "evidence_ids": [
+      "patch_2.1.95_147_novaria",
+      "patch_2.1.95_146_gord",
+      "patch_2.1.95_145_kaja"
+    ],
+    "context": [
+      {
+        "document_id": "patch_2.1.95_147_novaria",
+        "rank": 1,
+        "score": 0.9265,
+        "source": "mlbb_api/patches/2.1.95",
+        "date": "2026-08-04",
+        "patch": "2.1.95",
+        "source_type": "official_patch_notes",
+        "title": "Patch 2.1.95 - Novaria (BUFF)",
+        "text": "Patch 2.1.95 Balance Adjustment for HERO: Novaria\nRelease Date: 2026-08-04 | Season: 35\nAdjustment Type: BUFF\nDeveloper Rationale / Summary: We've noticed that Novaria's Skill 2 had too large a gap between average and high-level performance. To address this, we've made it easier to use effectively without lowering its high-end potential.\nStat & Skill Detail Changes: Skill 2 - Astral Recall {{TextID|buff\n"
+      },
+      {
+        "document_id": "patch_2.1.95_146_gord",
+        "rank": 2,
+        "score": 0.7912,
+        "source": "mlbb_api/patches/2.1.95",
+        "date": "2026-08-04",
+        "patch": "2.1.95",
+        "source_type": "official_patch_notes",
+        "title": "Patch 2.1.95 - Gord (NERF)",
+        "text": "Patch 2.1.95 Balance Adjustment for HERO: Gord\nRelease Date: 2026-08-04 | Season: 35\nAdjustment Type: NERF\nDeveloper Rationale / Summary: Slightly reduced his early-to-mid-game damage output.\nStat & Skill Detail Changes: Passive - Mystic Favor {{TextID|nerf\n"
+      },
+      {
+        "document_id": "patch_2.1.95_145_kaja",
+        "rank": 3,
+        "score": 0.7744,
+        "source": "mlbb_api/patches/2.1.95",
+        "date": "2026-08-04",
+        "patch": "2.1.95",
+        "source_type": "official_patch_notes",
+        "title": "Patch 2.1.95 - Kaja (REVAMP)",
+        "text": "Patch 2.1.95 Balance Adjustment for HERO: Kaja\nRelease Date: 2026-08-04 | Season: 35\nAdjustment Type: REVAMP\nDeveloper Rationale / Summary: Hero Feature: A highly mobile control Support who masters Primal Lightning to soar freely across the battlefield.\nStat & Skill Detail Changes: Passive - {{ai|Kaja|Wings of Lightning\n"
+      }
+    ],
+    "static_context": [
+      {
+        "document_id": "patch_2.1.95_147_novaria",
+        "rank": 1,
+        "score": 17.1834,
+        "source": "mlbb_api/patches/2.1.95",
+        "date": "2026-08-04",
+        "patch": "2.1.95",
+        "source_type": "official_patch_notes",
+        "title": "Patch 2.1.95 - Novaria (BUFF)",
+        "text": "Patch 2.1.95 Balance Adjustment for HERO: Novaria\nRelease Date: 2026-08-04 | Season: 35\nAdjustment Type: BUFF\nDeveloper Rationale / Summary: We've noticed that Novaria's Skill 2 had too large a gap between average and high-level performance. To address this, we've made it easier to use effectively without lowering its high-end potential.\nStat & Skill Detail Changes: Skill 2 - Astral Recall {{TextID|buff\n"
+      },
+      {
+        "document_id": "patch_2.1.95_146_gord",
+        "rank": 2,
+        "score": 11.3737,
+        "source": "mlbb_api/patches/2.1.95",
+        "date": "2026-08-04",
+        "patch": "2.1.95",
+        "source_type": "official_patch_notes",
+        "title": "Patch 2.1.95 - Gord (NERF)",
+        "text": "Patch 2.1.95 Balance Adjustment for HERO: Gord\nRelease Date: 2026-08-04 | Season: 35\nAdjustment Type: NERF\nDeveloper Rationale / Summary: Slightly reduced his early-to-mid-game damage output.\nStat & Skill Detail Changes: Passive - Mystic Favor {{TextID|nerf\n"
+      },
+      {
+        "document_id": "patch_2.1.95_145_kaja",
+        "rank": 3,
+        "score": 10.6514,
+        "source": "mlbb_api/patches/2.1.95",
+        "date": "2026-08-04",
+        "patch": "2.1.95",
+        "source_type": "official_patch_notes",
+        "title": "Patch 2.1.95 - Kaja (REVAMP)",
+        "text": "Patch 2.1.95 Balance Adjustment for HERO: Kaja\nRelease Date: 2026-08-04 | Season: 35\nAdjustment Type: REVAMP\nDeveloper Rationale / Summary: Hero Feature: A highly mobile control Support who masters Primal Lightning to soar freely across the battlefield.\nStat & Skill Detail Changes: Passive - {{ai|Kaja|Wings of Lightning\n"
+      }
+    ],
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are an expert Mobile Legends: Bang Bang (MLBB) AI Coaching Assistant.\nYour primary objective is to deliver accurate, strategic, and grounded gameplay advice strictly consistent with the designated patch version and decision date.\n\nMandatory Rules:\n1. Grounding: Answer using ONLY the supplied evidence documents. Never fabricate mechanics or statistics.\n2. Temporal Integrity: Respect the target query date. Never refer to future events, subsequent hero revamps, or post-date meta shifts.\n3. Patch Congruence: Adhere strictly to the designated target patch. Prioritize game attributes, skill scaling, and tournament drafting strategies relevant to that patch.\n4. Actionability: Provide clear, actionable recommendations for draft priority, lane matchups, itemization, or teamfight execution.\n5. Evidence Attribution: Reference supporting document IDs when justifying strategic decisions.\n6. Uncertainty: If the supplied evidence is insufficient or ambiguous, explicitly acknowledge the limitation."
+      },
+      {
+        "role": "user",
+        "content": "Target Patch: 2.1.95\nDecision Date: 2026-08-20\nQuery Category: Patch Adaptation\n\nUser Query:\nAnalisis dampak perubahan balance Patch 2.1.95 terhadap jarak poke dan vision Novaria\n\nRetrieved Evidence Context:\n--- [DOCUMENT: patch_2.1.95_147_novaria | TITLE: Patch 2.1.95 - Novaria (BUFF)] ---\nPatch 2.1.95 Balance Adjustment for HERO: Novaria\nRelease Date: 2026-08-04 | Season: 35\nAdjustment Type: BUFF\nDeveloper Rationale / Summary: We've noticed that Novaria's Skill 2 had too large a gap between average and high-level performance. To address this, we've made it easier to use effectively without lowering its high-end potential.\nStat & Skill Detail Changes: Skill 2 - Astral Recall {{TextID|buff\n\n--- [DOCUMENT: patch_2.1.95_146_gord | TITLE: Patch 2.1.95 - Gord (NERF)] ---\nPatch 2.1.95 Balance Adjustment for HERO: Gord\nRelease Date: 2026-08-04 | Season: 35\nAdjustment Type: NERF\nDeveloper Rationale / Summary: Slightly reduced his early-to-mid-game damage output.\nStat & Skill Detail Changes: Passive - Mystic Favor {{TextID|nerf\n\n--- [DOCUMENT: patch_2.1.95_145_kaja | TITLE: Patch 2.1.95 - Kaja (REVAMP)] ---\nPatch 2.1.95 Balance Adjustment for HERO: Kaja\nRelease Date: 2026-08-04 | Season: 35\nAdjustment Type: REVAMP\nDeveloper Rationale / Summary: Hero Feature: A highly mobile control Support who masters Primal Lightning to soar freely across the battlefield.\nStat & Skill Detail Changes: Passive - {{ai|Kaja|Wings of Lightning\n\n\nPlease provide structured coaching advice comprising:\n1. Direct Answer\n2. Tactical Reasoning & Laning/Draft Mechanics\n3. Recommended In-Game Actions\n4. Supporting Evidence References\n5. Strategic Caveats"
+      },
+      {
+        "role": "assistant",
+        "content": "[GROUNDED COACHING TARGET]\nEvidence Attribution: patch_2.1.95_147_novaria; patch_2.1.95_146_gord; patch_2.1.95_145_kaja\nTarget Patch: 2.1.95\nEvaluation Date: 2026-08-20\nStrategic Recommendation: Adhere strictly to Patch 2.1.95 meta dynamics as evidenced in retrieved documents."
+      }
+    ],
+    "metadata": {
+      "source": "mlbb_dynamic_dataset",
+      "evaluation_phase": "E07_Kaggle",
+      "num_evidence_documents": 3,
+      "split": "validation"
+    }
+  },
+  {
+    "id": "E06A-Q02-04",
+    "query": "Strategi counter draft melawan assassin Suyou dengan CC suppression instan pada patch 2.1.88",
+    "category": "Counter Recommendation",
+    "sub_experiment": "E06-A_Patch_Shift",
+    "target_patch": "2.1.88",
+    "query_date": "2026-08-20",
+    "instruction": "Provide actionable, patch-accurate MLBB coaching advice using only the supplied evidence context. Follow target patch and date constraints.",
+    "evidence_ids": [
+      "drift_h126_suyou",
+      "hero_kb_h126",
+      "drift_h010_franco"
+    ],
+    "context": [
+      {
+        "document_id": "drift_h126_suyou",
+        "rank": 1,
+        "score": 0.9336,
+        "source": "meta_drift.csv",
+        "date": "2026-08-20",
+        "patch": "2.1.88",
+        "source_type": "derived_drift_analytics",
+        "title": "Meta Drift Analysis: Suyou (C (Unchanged))",
+        "text": "Meta Drift Report: Suyou (Role: Fighter, Lane: Jungle)\nChronological Transition: Patch 1.8.44 -> Patch 2.1.88\nTier Evolution: C (Unchanged)\nContest Rate Shift: +10.00% (Pick Shift: +5.00%, Ban Shift: +5.00%)\nObserved Win Rate Shift: +0.00%\nDrift Magnitude Score: 4.0/100 | Classification: MODERATE_SHIFT\nCoaching Implication: Suyou experienced a Moderate Shift. Priority in draft planning should be adjusted accordingly.\n"
+      },
+      {
+        "document_id": "hero_kb_h126",
+        "rank": 2,
+        "score": 0.8672,
+        "source": "hero_meta.csv",
+        "date": "2026-08-20",
+        "patch": "2.1.88",
+        "source_type": "structured_feature_store",
+        "title": "Hero Knowledge Profile: Suyou",
+        "text": "Hero: Suyou (ID: h126)\nPrimary Role: Fighter | Secondary: Assassin\nRecommended Lane: Jungle\nDamage Type: physical | Resource: none\nSpecialties: Chase, Burst\nBase Attributes (Lvl 1): HP=2549 (+147.0/lvl), Phys Atk=124 (+11.79/lvl), Phys Def=16, Magic Def=15, Move Speed=225\nCurrent Meta Tier: Tier C\nPro Tournament Stats: Win Rate=nan, Contest Rate=nan, Category=nan\nKey Counters: No hard counters recorded\nKey Synergies: No established synergies recorded\n"
+      },
+      {
+        "document_id": "drift_h010_franco",
+        "rank": 3,
+        "score": 0.8244,
+        "source": "meta_drift.csv",
+        "date": "2026-08-20",
+        "patch": "2.1.88",
+        "source_type": "derived_drift_analytics",
+        "title": "Meta Drift Analysis: Franco (D -> C (+1))",
+        "text": "Meta Drift Report: Franco (Role: Tank, Lane: Roam)\nChronological Transition: Patch 1.8.44 -> Patch 2.1.88\nTier Evolution: D -> C (+1)\nContest Rate Shift: +18.25% (Pick Shift: +8.25%, Ban Shift: +10.00%)\nObserved Win Rate Shift: +0.00%\nDrift Magnitude Score: 13.3/100 | Classification: MODERATE_SHIFT\nCoaching Implication: Franco experienced a Moderate Shift. Priority in draft planning should be adjusted accordingly.\n"
+      }
+    ],
+    "static_context": [
+      {
+        "document_id": "match_ev_match-mpl-id-s14-r1m2-g1",
+        "rank": 1,
+        "score": 11.0501,
+        "source": "matches_extended.csv",
+        "date": "2024-10-23",
+        "patch": "1.9.20",
+        "source_type": "esports_match_record",
+        "title": "Match Evidence: match-mpl-id-s14-r1m2-g1 (BLUE Win)",
+        "text": "Competitive Tournament Match Evidence: match-mpl-id-s14-r1m2-g1\nTournament: MPL Indonesia Season 14 (Playoffs) | Format: BO5 (Game 1)\nDate: 2024-10-23 | Patch: 1.9.20\nDuration: 20:52 (1252 seconds)\nBlue Side Team: fnatic onic\n  - Blue Picks: Hylos, Suyou, Luo Yi, Beatrix, Franco\n  - Blue Bans : Helcurt, Zhuxin, Chip, Alpha, Nolan\nRed Side Team: geek fam id\n  - Red Picks : Phoveus, X.Borg, Yve, Moskov, Mathilda\n  - Red Bans  : Fanny, Wanwan, Khaleed, Kaja, Edith\nResult: BLUE Side Victory (fnatic onic won)\nKey Observation: fnatic onic won on BLUE side executing the draft [Hylos, Suyou, Luo Yi, Beatrix, Franco].\n"
+      },
+      {
+        "document_id": "drift_h126_suyou",
+        "rank": 2,
+        "score": 10.0444,
+        "source": "meta_drift.csv",
+        "date": "2026-08-20",
+        "patch": "2.1.88",
+        "source_type": "derived_drift_analytics",
+        "title": "Meta Drift Analysis: Suyou (C (Unchanged))",
+        "text": "Meta Drift Report: Suyou (Role: Fighter, Lane: Jungle)\nChronological Transition: Patch 1.8.44 -> Patch 2.1.88\nTier Evolution: C (Unchanged)\nContest Rate Shift: +10.00% (Pick Shift: +5.00%, Ban Shift: +5.00%)\nObserved Win Rate Shift: +0.00%\nDrift Magnitude Score: 4.0/100 | Classification: MODERATE_SHIFT\nCoaching Implication: Suyou experienced a Moderate Shift. Priority in draft planning should be adjusted accordingly.\n"
+      },
+      {
+        "document_id": "match_ev_match-mpl-id-s14-r1m1-g1",
+        "rank": 3,
+        "score": 8.7709,
+        "source": "matches_extended.csv",
+        "date": "2024-10-23",
+        "patch": "1.9.20",
+        "source_type": "esports_match_record",
+        "title": "Match Evidence: match-mpl-id-s14-r1m1-g1 (BLUE Win)",
+        "text": "Competitive Tournament Match Evidence: match-mpl-id-s14-r1m1-g1\nTournament: MPL Indonesia Season 14 (Playoffs) | Format: BO5 (Game 1)\nDate: 2024-10-23 | Patch: 1.9.20\nDuration: 16:03 (963 seconds)\nBlue Side Team: btr\n  - Blue Picks: Chou, Suyou, Valentina, Wanwan, Tigreal\n  - Blue Bans : Gatotkaca, Zhuxin, Fanny, Phoveus, Harith\nRed Side Team: ae\n  - Red Picks : Arlott, Alpha, Yve, Moskov, Hylos\n  - Red Bans  : Chip, Mathilda, Edith, Khaleed, Franco\nResult: BLUE Side Victory (btr won)\nKey Observation: btr won on BLUE side executing the draft [Chou, Suyou, Valentina, Wanwan, Tigreal].\n"
+      }
+    ],
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are an expert Mobile Legends: Bang Bang (MLBB) AI Coaching Assistant.\nYour primary objective is to deliver accurate, strategic, and grounded gameplay advice strictly consistent with the designated patch version and decision date.\n\nMandatory Rules:\n1. Grounding: Answer using ONLY the supplied evidence documents. Never fabricate mechanics or statistics.\n2. Temporal Integrity: Respect the target query date. Never refer to future events, subsequent hero revamps, or post-date meta shifts.\n3. Patch Congruence: Adhere strictly to the designated target patch. Prioritize game attributes, skill scaling, and tournament drafting strategies relevant to that patch.\n4. Actionability: Provide clear, actionable recommendations for draft priority, lane matchups, itemization, or teamfight execution.\n5. Evidence Attribution: Reference supporting document IDs when justifying strategic decisions.\n6. Uncertainty: If the supplied evidence is insufficient or ambiguous, explicitly acknowledge the limitation."
+      },
+      {
+        "role": "user",
+        "content": "Target Patch: 2.1.88\nDecision Date: 2026-08-20\nQuery Category: Counter Recommendation\n\nUser Query:\nStrategi counter draft melawan assassin Suyou dengan CC suppression instan pada patch 2.1.88\n\nRetrieved Evidence Context:\n--- [DOCUMENT: drift_h126_suyou | TITLE: Meta Drift Analysis: Suyou (C (Unchanged))] ---\nMeta Drift Report: Suyou (Role: Fighter, Lane: Jungle)\nChronological Transition: Patch 1.8.44 -> Patch 2.1.88\nTier Evolution: C (Unchanged)\nContest Rate Shift: +10.00% (Pick Shift: +5.00%, Ban Shift: +5.00%)\nObserved Win Rate Shift: +0.00%\nDrift Magnitude Score: 4.0/100 | Classification: MODERATE_SHIFT\nCoaching Implication: Suyou experienced a Moderate Shift. Priority in draft planning should be adjusted accordingly.\n\n--- [DOCUMENT: hero_kb_h126 | TITLE: Hero Knowledge Profile: Suyou] ---\nHero: Suyou (ID: h126)\nPrimary Role: Fighter | Secondary: Assassin\nRecommended Lane: Jungle\nDamage Type: physical | Resource: none\nSpecialties: Chase, Burst\nBase Attributes (Lvl 1): HP=2549 (+147.0/lvl), Phys Atk=124 (+11.79/lvl), Phys Def=16, Magic Def=15, Move Speed=225\nCurrent Meta Tier: Tier C\nPro Tournament Stats: Win Rate=nan, Contest Rate=nan, Category=nan\nKey Counters: No hard counters recorded\nKey Synergies: No established synergies recorded\n\n--- [DOCUMENT: drift_h010_franco | TITLE: Meta Drift Analysis: Franco (D -> C (+1))] ---\nMeta Drift Report: Franco (Role: Tank, Lane: Roam)\nChronological Transition: Patch 1.8.44 -> Patch 2.1.88\nTier Evolution: D -> C (+1)\nContest Rate Shift: +18.25% (Pick Shift: +8.25%, Ban Shift: +10.00%)\nObserved Win Rate Shift: +0.00%\nDrift Magnitude Score: 13.3/100 | Classification: MODERATE_SHIFT\nCoaching Implication: Franco experienced a Moderate Shift. Priority in draft planning should be adjusted accordingly.\n\n\nPlease provide structured coaching advice comprising:\n1. Direct Answer\n2. Tactical Reasoning & Laning/Draft Mechanics\n3. Recommended In-Game Actions\n4. Supporting Evidence References\n5. Strategic Caveats"
+      },
+      {
+        "role": "assistant",
+        "content": "[GROUNDED COACHING TARGET]\nEvidence Attribution: drift_h126_suyou; hero_kb_h126; drift_h010_franco\nTarget Patch: 2.1.88\nEvaluation Date: 2026-08-20\nStrategic Recommendation: Adhere strictly to Patch 2.1.88 meta dynamics as evidenced in retrieved documents."
+      }
+    ],
+    "metadata": {
+      "source": "mlbb_dynamic_dataset",
+      "evaluation_phase": "E07_Kaggle",
+      "num_evidence_documents": 3,
+      "split": "validation"
+    }
+  },
+  {
+    "id": "E06A-Q03-01",
+    "query": "Analisis duel EXP Lane antara Terizla vs Yu Zhong pada wave level 1-4 di MPL ID S12 patch 1.8.20",
+    "category": "Lane Matchup",
+    "sub_experiment": "E06-A_Patch_Shift",
+    "target_patch": "1.8.20",
+    "query_date": "2023-10-15",
+    "instruction": "Provide actionable, patch-accurate MLBB coaching advice using only the supplied evidence context. Follow target patch and date constraints.",
+    "evidence_ids": [
+      "match_ev_match-mpl-id-s12-r1m1-g1",
+      "match_ev_match-mpl-id-s12-r2m1-g5",
+      "match_ev_match-mpl-id-s12-r2m1-g2"
+    ],
+    "context": [
+      {
+        "document_id": "match_ev_match-mpl-id-s12-r1m1-g1",
+        "rank": 1,
+        "score": 1.0,
+        "source": "matches_extended.csv",
+        "date": "2023-10-15",
+        "patch": "1.8.20",
+        "source_type": "esports_match_record",
+        "title": "Match Evidence: match-mpl-id-s12-r1m1-g1 (RED Win)",
+        "text": "Competitive Tournament Match Evidence: match-mpl-id-s12-r1m1-g1\nTournament: MPL Indonesia Season 12 (Playoffs) | Format: BO5 (Game 1)\nDate: 2023-10-15 | Patch: 1.8.20\nDuration: 18:19 (1099 seconds)\nBlue Side Team: dewa\n  - Blue Picks: Terizla, Lancelot, Novaria, Brody, Mathilda\n  - Blue Bans : Fanny, Joy, Bruno, Ling, Leomord\nRed Side Team: geek fam id\n  - Red Picks : Yu Zhong, Akai, Valentina, Irithel, Angela\n  - Red Bans  : Baxia, Fredrinn, Kaja, Claude, Karrie\nResult: RED Side Victory (geek fam id won)\nKey Observation: geek fam id won on RED side executing the draft [Yu Zhong, Akai, Valentina, Irithel, Angela].\n"
+      },
+      {
+        "document_id": "match_ev_match-mpl-id-s12-r2m1-g5",
+        "rank": 2,
+        "score": 1.0,
+        "source": "matches_extended.csv",
+        "date": "2023-10-15",
+        "patch": "1.8.20",
+        "source_type": "esports_match_record",
+        "title": "Match Evidence: match-mpl-id-s12-r2m1-g5 (RED Win)",
+        "text": "Competitive Tournament Match Evidence: match-mpl-id-s12-r2m1-g5\nTournament: MPL Indonesia Season 12 (Playoffs) | Format: BO3 (Game 5)\nDate: 2023-10-15 | Patch: 1.8.20\nDuration: 25:52 (1552 seconds)\nBlue Side Team: rrq\n  - Blue Picks: Terizla, Martis, Edith, Bruno, Diggie\n  - Blue Bans : Mathilda, Valentina, Rafaela, Paquito, X.Borg\nRed Side Team: Geek Fam ID\n  - Red Picks : Yu Zhong, Akai, Faramis, Irithel, Ruby\n  - Red Bans  : Baxia, Fredrinn, Angela, Claude, Ixia\nResult: RED Side Victory (Geek Fam ID won)\nKey Observation: Geek Fam ID won on RED side executing the draft [Yu Zhong, Akai, Faramis, Irithel, Ruby].\n"
+      },
+      {
+        "document_id": "match_ev_match-mpl-id-s12-r2m1-g2",
+        "rank": 3,
+        "score": 0.995,
+        "source": "matches_extended.csv",
+        "date": "2023-10-15",
+        "patch": "1.8.20",
+        "source_type": "esports_match_record",
+        "title": "Match Evidence: match-mpl-id-s12-r2m1-g2 (RED Win)",
+        "text": "Competitive Tournament Match Evidence: match-mpl-id-s12-r2m1-g2\nTournament: MPL Indonesia Season 12 (Playoffs) | Format: BO3 (Game 2)\nDate: 2023-10-15 | Patch: 1.8.20\nDuration: 22:35 (1355 seconds)\nBlue Side Team: Geek Fam ID\n  - Blue Picks: Lapu-Lapu, Martis, Angela, Bruno, Minotaur\n  - Blue Bans : Baxia, Fredrinn, Edith, Novaria, Rafaela\nRed Side Team: rrq\n  - Red Picks : Yu Zhong, Akai, Cecilion, Irithel, Kaja\n  - Red Bans  : Valentina, Mathilda, Faramis, Ruby, Terizla\nResult: RED Side Victory (rrq won)\nKey Observation: rrq won on RED side executing the draft [Yu Zhong, Akai, Cecilion, Irithel, Kaja].\n"
+      }
+    ],
+    "static_context": [
+      {
+        "document_id": "match_ev_match-mpl-id-s12-r1m1-g1",
+        "rank": 1,
+        "score": 23.6063,
+        "source": "matches_extended.csv",
+        "date": "2023-10-15",
+        "patch": "1.8.20",
+        "source_type": "esports_match_record",
+        "title": "Match Evidence: match-mpl-id-s12-r1m1-g1 (RED Win)",
+        "text": "Competitive Tournament Match Evidence: match-mpl-id-s12-r1m1-g1\nTournament: MPL Indonesia Season 12 (Playoffs) | Format: BO5 (Game 1)\nDate: 2023-10-15 | Patch: 1.8.20\nDuration: 18:19 (1099 seconds)\nBlue Side Team: dewa\n  - Blue Picks: Terizla, Lancelot, Novaria, Brody, Mathilda\n  - Blue Bans : Fanny, Joy, Bruno, Ling, Leomord\nRed Side Team: geek fam id\n  - Red Picks : Yu Zhong, Akai, Valentina, Irithel, Angela\n  - Red Bans  : Baxia, Fredrinn, Kaja, Claude, Karrie\nResult: RED Side Victory (geek fam id won)\nKey Observation: geek fam id won on RED side executing the draft [Yu Zhong, Akai, Valentina, Irithel, Angela].\n"
+      },
+      {
+        "document_id": "match_ev_match-mpl-id-s12-r2m1-g5",
+        "rank": 2,
+        "score": 23.6063,
+        "source": "matches_extended.csv",
+        "date": "2023-10-15",
+        "patch": "1.8.20",
+        "source_type": "esports_match_record",
+        "title": "Match Evidence: match-mpl-id-s12-r2m1-g5 (RED Win)",
+        "text": "Competitive Tournament Match Evidence: match-mpl-id-s12-r2m1-g5\nTournament: MPL Indonesia Season 12 (Playoffs) | Format: BO3 (Game 5)\nDate: 2023-10-15 | Patch: 1.8.20\nDuration: 25:52 (1552 seconds)\nBlue Side Team: rrq\n  - Blue Picks: Terizla, Martis, Edith, Bruno, Diggie\n  - Blue Bans : Mathilda, Valentina, Rafaela, Paquito, X.Borg\nRed Side Team: Geek Fam ID\n  - Red Picks : Yu Zhong, Akai, Faramis, Irithel, Ruby\n  - Red Bans  : Baxia, Fredrinn, Angela, Claude, Ixia\nResult: RED Side Victory (Geek Fam ID won)\nKey Observation: Geek Fam ID won on RED side executing the draft [Yu Zhong, Akai, Faramis, Irithel, Ruby].\n"
+      },
+      {
+        "document_id": "match_ev_match-mpl-id-s12-r2m1-g2",
+        "rank": 3,
+        "score": 23.3146,
+        "source": "matches_extended.csv",
+        "date": "2023-10-15",
+        "patch": "1.8.20",
+        "source_type": "esports_match_record",
+        "title": "Match Evidence: match-mpl-id-s12-r2m1-g2 (RED Win)",
+        "text": "Competitive Tournament Match Evidence: match-mpl-id-s12-r2m1-g2\nTournament: MPL Indonesia Season 12 (Playoffs) | Format: BO3 (Game 2)\nDate: 2023-10-15 | Patch: 1.8.20\nDuration: 22:35 (1355 seconds)\nBlue Side Team: Geek Fam ID\n  - Blue Picks: Lapu-Lapu, Martis, Angela, Bruno, Minotaur\n  - Blue Bans : Baxia, Fredrinn, Edith, Novaria, Rafaela\nRed Side Team: rrq\n  - Red Picks : Yu Zhong, Akai, Cecilion, Irithel, Kaja\n  - Red Bans  : Valentina, Mathilda, Faramis, Ruby, Terizla\nResult: RED Side Victory (rrq won)\nKey Observation: rrq won on RED side executing the draft [Yu Zhong, Akai, Cecilion, Irithel, Kaja].\n"
+      }
+    ],
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are an expert Mobile Legends: Bang Bang (MLBB) AI Coaching Assistant.\nYour primary objective is to deliver accurate, strategic, and grounded gameplay advice strictly consistent with the designated patch version and decision date.\n\nMandatory Rules:\n1. Grounding: Answer using ONLY the supplied evidence documents. Never fabricate mechanics or statistics.\n2. Temporal Integrity: Respect the target query date. Never refer to future events, subsequent hero revamps, or post-date meta shifts.\n3. Patch Congruence: Adhere strictly to the designated target patch. Prioritize game attributes, skill scaling, and tournament drafting strategies relevant to that patch.\n4. Actionability: Provide clear, actionable recommendations for draft priority, lane matchups, itemization, or teamfight execution.\n5. Evidence Attribution: Reference supporting document IDs when justifying strategic decisions.\n6. Uncertainty: If the supplied evidence is insufficient or ambiguous, explicitly acknowledge the limitation."
+      },
+      {
+        "role": "user",
+        "content": "Target Patch: 1.8.20\nDecision Date: 2023-10-15\nQuery Category: Lane Matchup\n\nUser Query:\nAnalisis duel EXP Lane antara Terizla vs Yu Zhong pada wave level 1-4 di MPL ID S12 patch 1.8.20\n\nRetrieved Evidence Context:\n--- [DOCUMENT: match_ev_match-mpl-id-s12-r1m1-g1 | TITLE: Match Evidence: match-mpl-id-s12-r1m1-g1 (RED Win)] ---\nCompetitive Tournament Match Evidence: match-mpl-id-s12-r1m1-g1\nTournament: MPL Indonesia Season 12 (Playoffs) | Format: BO5 (Game 1)\nDate: 2023-10-15 | Patch: 1.8.20\nDuration: 18:19 (1099 seconds)\nBlue Side Team: dewa\n  - Blue Picks: Terizla, Lancelot, Novaria, Brody, Mathilda\n  - Blue Bans : Fanny, Joy, Bruno, Ling, Leomord\nRed Side Team: geek fam id\n  - Red Picks : Yu Zhong, Akai, Valentina, Irithel, Angela\n  - Red Bans  : Baxia, Fredrinn, Kaja, Claude, Karrie\nResult: RED Side Victory (geek fam id won)\nKey Observation: geek fam id won on RED side executing the draft [Yu Zhong, Akai, Valentina, Irithel, Angela].\n\n--- [DOCUMENT: match_ev_match-mpl-id-s12-r2m1-g5 | TITLE: Match Evidence: match-mpl-id-s12-r2m1-g5 (RED Win)] ---\nCompetitive Tournament Match Evidence: match-mpl-id-s12-r2m1-g5\nTournament: MPL Indonesia Season 12 (Playoffs) | Format: BO3 (Game 5)\nDate: 2023-10-15 | Patch: 1.8.20\nDuration: 25:52 (1552 seconds)\nBlue Side Team: rrq\n  - Blue Picks: Terizla, Martis, Edith, Bruno, Diggie\n  - Blue Bans : Mathilda, Valentina, Rafaela, Paquito, X.Borg\nRed Side Team: Geek Fam ID\n  - Red Picks : Yu Zhong, Akai, Faramis, Irithel, Ruby\n  - Red Bans  : Baxia, Fredrinn, Angela, Claude, Ixia\nResult: RED Side Victory (Geek Fam ID won)\nKey Observation: Geek Fam ID won on RED side executing the draft [Yu Zhong, Akai, Faramis, Irithel, Ruby].\n\n--- [DOCUMENT: match_ev_match-mpl-id-s12-r2m1-g2 | TITLE: Match Evidence: match-mpl-id-s12-r2m1-g2 (RED Win)] ---\nCompetitive Tournament Match Evidence: match-mpl-id-s12-r2m1-g2\nTournament: MPL Indonesia Season 12 (Playoffs) | Format: BO3 (Game 2)\nDate: 2023-10-15 | Patch: 1.8.20\nDuration: 22:35 (1355 seconds)\nBlue Side Team: Geek Fam ID\n  - Blue Picks: Lapu-Lapu, Martis, Angela, Bruno, Minotaur\n  - Blue Bans : Baxia, Fredrinn, Edith, Novaria, Rafaela\nRed Side Team: rrq\n  - Red Picks : Yu Zhong, Akai, Cecilion, Irithel, Kaja\n  - Red Bans  : Valentina, Mathilda, Faramis, Ruby, Terizla\nResult: RED Side Victory (rrq won)\nKey Observation: rrq won on RED side executing the draft [Yu Zhong, Akai, Cecilion, Irithel, Kaja].\n\n\nPlease provide structured coaching advice comprising:\n1. Direct Answer\n2. Tactical Reasoning & Laning/Draft Mechanics\n3. Recommended In-Game Actions\n4. Supporting Evidence References\n5. Strategic Caveats"
+      },
+      {
+        "role": "assistant",
+        "content": "[GROUNDED COACHING TARGET]\nEvidence Attribution: match_ev_match-mpl-id-s12-r1m1-g1; match_ev_match-mpl-id-s12-r2m1-g5; match_ev_match-mpl-id-s12-r2m1-g2\nTarget Patch: 1.8.20\nEvaluation Date: 2023-10-15\nStrategic Recommendation: Adhere strictly to Patch 1.8.20 meta dynamics as evidenced in retrieved documents."
+      }
+    ],
+    "metadata": {
+      "source": "mlbb_dynamic_dataset",
+      "evaluation_phase": "E07_Kaggle",
+      "num_evidence_documents": 3,
+      "split": "validation"
+    }
+  },
+  {
+    "id": "E06B-Q06-03",
+    "query": "Pergeseran meta jungler dari assassin ke utility tank jungler (Baxia, Fredrinn) di MPL S12 per 15 Oktober 2023",
+    "category": "Meta Change Explanation",
+    "sub_experiment": "E06-B_Temporal_Conflict",
+    "target_patch": "1.8.20",
+    "query_date": "2023-10-15",
+    "instruction": "Provide actionable, patch-accurate MLBB coaching advice using only the supplied evidence context. Follow target patch and date constraints.",
+    "evidence_ids": [
+      "match_ev_match-mpl-id-s12-r1m2-g1",
+      "match_ev_match-mpl-id-s12-r1m2-g2",
+      "match_ev_match-mpl-id-s12-r2m2-g2"
+    ],
+    "context": [
+      {
+        "document_id": "match_ev_match-mpl-id-s12-r1m2-g1",
+        "rank": 1,
+        "score": 1.0,
+        "source": "matches_extended.csv",
+        "date": "2023-10-15",
+        "patch": "1.8.20",
+        "source_type": "esports_match_record",
+        "title": "Match Evidence: match-mpl-id-s12-r1m2-g1 (RED Win)",
+        "text": "Competitive Tournament Match Evidence: match-mpl-id-s12-r1m2-g1\nTournament: MPL Indonesia Season 12 (Playoffs) | Format: BO3 (Game 1)\nDate: 2023-10-15 | Patch: 1.8.20\nDuration: 16:48 (1008 seconds)\nBlue Side Team: rebellion zion\n  - Blue Picks: Uranus, Martis, Angela, Beatrix, Edith\n  - Blue Bans : Joy, Valentina, Mathilda, Atlas, X.Borg\nRed Side Team: btr\n  - Red Picks : Grock, Baxia, Novaria, Bruno, Diggie\n  - Red Bans  : Kaja, Irithel, Paquito, Fredrinn, Akai\nResult: RED Side Victory (btr won)\nKey Observation: btr won on RED side executing the draft [Grock, Baxia, Novaria, Bruno, Diggie].\n"
+      },
+      {
+        "document_id": "match_ev_match-mpl-id-s12-r1m2-g2",
+        "rank": 2,
+        "score": 0.9981,
+        "source": "matches_extended.csv",
+        "date": "2023-10-15",
+        "patch": "1.8.20",
+        "source_type": "esports_match_record",
+        "title": "Match Evidence: match-mpl-id-s12-r1m2-g2 (RED Win)",
+        "text": "Competitive Tournament Match Evidence: match-mpl-id-s12-r1m2-g2\nTournament: MPL Indonesia Season 12 (Playoffs) | Format: BO3 (Game 2)\nDate: 2023-10-15 | Patch: 1.8.20\nDuration: 43:12 (2592 seconds)\nBlue Side Team: rebellion zion\n  - Blue Picks: Yu Zhong, Fredrinn, Gord, Bruno, Mathilda\n  - Blue Bans : Joy, Valentina, Angela, Brody, Beatrix\nRed Side Team: btr\n  - Red Picks : Baxia, Fanny, Novaria, Ixia, Edith\n  - Red Bans  : Irithel, Paquito, Kaja, Uranus, Terizla\nResult: RED Side Victory (btr won)\nKey Observation: btr won on RED side executing the draft [Baxia, Fanny, Novaria, Ixia, Edith].\n"
+      },
+      {
+        "document_id": "match_ev_match-mpl-id-s12-r2m2-g2",
+        "rank": 3,
+        "score": 0.9943,
+        "source": "matches_extended.csv",
+        "date": "2023-10-15",
+        "patch": "1.8.20",
+        "source_type": "esports_match_record",
+        "title": "Match Evidence: match-mpl-id-s12-r2m2-g2 (RED Win)",
+        "text": "Competitive Tournament Match Evidence: match-mpl-id-s12-r2m2-g2\nTournament: MPL Indonesia Season 12 (Playoffs) | Format: BO3 (Game 2)\nDate: 2023-10-15 | Patch: 1.8.20\nDuration: 11:26 (686 seconds)\nBlue Side Team: onic esports\n  - Blue Picks: Uranus, Fanny, Pharsa, Claude, Akai\n  - Blue Bans : Paquito, Mathilda, Valentina, Minotaur, Grock\nRed Side Team: Bigetron Alpha\n  - Red Picks : Terizla, Baxia, Novaria, Brody, Kaja\n  - Red Bans  : Kadita, Fredrinn, Angela, Lylia, Faramis\nResult: RED Side Victory (Bigetron Alpha won)\nKey Observation: Bigetron Alpha won on RED side executing the draft [Terizla, Baxia, Novaria, Brody, Kaja].\n"
+      }
+    ],
+    "static_context": [
+      {
+        "document_id": "hero_kb_h087",
+        "rank": 1,
+        "score": 12.4064,
+        "source": "hero_meta.csv",
+        "date": "2026-08-20",
+        "patch": "2.1.88",
+        "source_type": "structured_feature_store",
+        "title": "Hero Knowledge Profile: Baxia",
+        "text": "Hero: Baxia (ID: h087)\nPrimary Role: Tank | Secondary: None\nRecommended Lane: Jungle\nDamage Type: magic | Resource: mana\nSpecialties: Support, Damage\nBase Attributes (Lvl 1): HP=2769 (+193.0/lvl), Phys Atk=125 (+5.64/lvl), Phys Def=23, Magic Def=15, Move Speed=240\nCurrent Meta Tier: Tier D\nPro Tournament Stats: Win Rate=0.4, Contest Rate=0.5789, Category=MEDIUM_CONTEST\nKey Counters: Valentina (63.6%); Fredrinn (75.0%); Beatrix (66.7%); Edith (66.7%)\nKey Synergies: Novaria (75.0%); Paquito (50.0%); Mathilda (50.0%); Valentina (100.0%)\n"
+      },
+      {
+        "document_id": "hero_kb_h075",
+        "rank": 2,
+        "score": 11.8489,
+        "source": "hero_meta.csv",
+        "date": "2026-08-20",
+        "patch": "2.1.88",
+        "source_type": "structured_feature_store",
+        "title": "Hero Knowledge Profile: Kadita",
+        "text": "Hero: Kadita (ID: h075)\nPrimary Role: Assassin | Secondary: Mage\nRecommended Lane: Mid\nDamage Type: magic | Resource: mana\nSpecialties: Burst, Charge\nBase Attributes (Lvl 1): HP=2370 (+165.79/lvl), Phys Atk=105 (+5.21/lvl), Phys Def=18, Magic Def=15, Move Speed=255\nCurrent Meta Tier: Tier C\nPro Tournament Stats: Win Rate=0.6, Contest Rate=0.1754, Category=LOW_CONTEST\nKey Counters: Baxia (100.0%); Ixia (100.0%); Khaleed (100.0%); Fredrinn (100.0%)\nKey Synergies: Terizla (50.0%); Wanwan (100.0%); Dyrroth (50.0%); Fredrinn (100.0%)\n"
+      },
+      {
+        "document_id": "drift_h087_baxia",
+        "rank": 3,
+        "score": 11.1389,
+        "source": "meta_drift.csv",
+        "date": "2026-08-20",
+        "patch": "2.1.88",
+        "source_type": "derived_drift_analytics",
+        "title": "Meta Drift Analysis: Baxia (D (Unchanged))",
+        "text": "Meta Drift Report: Baxia (Role: Tank, Lane: Jungle)\nChronological Transition: Patch 1.8.44 -> Patch 2.1.88\nTier Evolution: D (Unchanged)\nContest Rate Shift: -37.89% (Pick Shift: -25.09%, Ban Shift: -12.81%)\nObserved Win Rate Shift: +0.00%\nDrift Magnitude Score: 15.16/100 | Classification: META_COLLAPSE\nCoaching Implication: Baxia experienced a Meta Collapse. Priority in draft planning should be adjusted accordingly.\n"
+      }
+    ],
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are an expert Mobile Legends: Bang Bang (MLBB) AI Coaching Assistant.\nYour primary objective is to deliver accurate, strategic, and grounded gameplay advice strictly consistent with the designated patch version and decision date.\n\nMandatory Rules:\n1. Grounding: Answer using ONLY the supplied evidence documents. Never fabricate mechanics or statistics.\n2. Temporal Integrity: Respect the target query date. Never refer to future events, subsequent hero revamps, or post-date meta shifts.\n3. Patch Congruence: Adhere strictly to the designated target patch. Prioritize game attributes, skill scaling, and tournament drafting strategies relevant to that patch.\n4. Actionability: Provide clear, actionable recommendations for draft priority, lane matchups, itemization, or teamfight execution.\n5. Evidence Attribution: Reference supporting document IDs when justifying strategic decisions.\n6. Uncertainty: If the supplied evidence is insufficient or ambiguous, explicitly acknowledge the limitation."
+      },
+      {
+        "role": "user",
+        "content": "Target Patch: 1.8.20\nDecision Date: 2023-10-15\nQuery Category: Meta Change Explanation\n\nUser Query:\nPergeseran meta jungler dari assassin ke utility tank jungler (Baxia, Fredrinn) di MPL S12 per 15 Oktober 2023\n\nRetrieved Evidence Context:\n--- [DOCUMENT: match_ev_match-mpl-id-s12-r1m2-g1 | TITLE: Match Evidence: match-mpl-id-s12-r1m2-g1 (RED Win)] ---\nCompetitive Tournament Match Evidence: match-mpl-id-s12-r1m2-g1\nTournament: MPL Indonesia Season 12 (Playoffs) | Format: BO3 (Game 1)\nDate: 2023-10-15 | Patch: 1.8.20\nDuration: 16:48 (1008 seconds)\nBlue Side Team: rebellion zion\n  - Blue Picks: Uranus, Martis, Angela, Beatrix, Edith\n  - Blue Bans : Joy, Valentina, Mathilda, Atlas, X.Borg\nRed Side Team: btr\n  - Red Picks : Grock, Baxia, Novaria, Bruno, Diggie\n  - Red Bans  : Kaja, Irithel, Paquito, Fredrinn, Akai\nResult: RED Side Victory (btr won)\nKey Observation: btr won on RED side executing the draft [Grock, Baxia, Novaria, Bruno, Diggie].\n\n--- [DOCUMENT: match_ev_match-mpl-id-s12-r1m2-g2 | TITLE: Match Evidence: match-mpl-id-s12-r1m2-g2 (RED Win)] ---\nCompetitive Tournament Match Evidence: match-mpl-id-s12-r1m2-g2\nTournament: MPL Indonesia Season 12 (Playoffs) | Format: BO3 (Game 2)\nDate: 2023-10-15 | Patch: 1.8.20\nDuration: 43:12 (2592 seconds)\nBlue Side Team: rebellion zion\n  - Blue Picks: Yu Zhong, Fredrinn, Gord, Bruno, Mathilda\n  - Blue Bans : Joy, Valentina, Angela, Brody, Beatrix\nRed Side Team: btr\n  - Red Picks : Baxia, Fanny, Novaria, Ixia, Edith\n  - Red Bans  : Irithel, Paquito, Kaja, Uranus, Terizla\nResult: RED Side Victory (btr won)\nKey Observation: btr won on RED side executing the draft [Baxia, Fanny, Novaria, Ixia, Edith].\n\n--- [DOCUMENT: match_ev_match-mpl-id-s12-r2m2-g2 | TITLE: Match Evidence: match-mpl-id-s12-r2m2-g2 (RED Win)] ---\nCompetitive Tournament Match Evidence: match-mpl-id-s12-r2m2-g2\nTournament: MPL Indonesia Season 12 (Playoffs) | Format: BO3 (Game 2)\nDate: 2023-10-15 | Patch: 1.8.20\nDuration: 11:26 (686 seconds)\nBlue Side Team: onic esports\n  - Blue Picks: Uranus, Fanny, Pharsa, Claude, Akai\n  - Blue Bans : Paquito, Mathilda, Valentina, Minotaur, Grock\nRed Side Team: Bigetron Alpha\n  - Red Picks : Terizla, Baxia, Novaria, Brody, Kaja\n  - Red Bans  : Kadita, Fredrinn, Angela, Lylia, Faramis\nResult: RED Side Victory (Bigetron Alpha won)\nKey Observation: Bigetron Alpha won on RED side executing the draft [Terizla, Baxia, Novaria, Brody, Kaja].\n\n\nPlease provide structured coaching advice comprising:\n1. Direct Answer\n2. Tactical Reasoning & Laning/Draft Mechanics\n3. Recommended In-Game Actions\n4. Supporting Evidence References\n5. Strategic Caveats"
+      },
+      {
+        "role": "assistant",
+        "content": "[GROUNDED COACHING TARGET]\nEvidence Attribution: match_ev_match-mpl-id-s12-r1m2-g1; match_ev_match-mpl-id-s12-r1m2-g2; match_ev_match-mpl-id-s12-r2m2-g2\nTarget Patch: 1.8.20\nEvaluation Date: 2023-10-15\nStrategic Recommendation: Adhere strictly to Patch 1.8.20 meta dynamics as evidenced in retrieved documents."
+      }
+    ],
+    "metadata": {
+      "source": "mlbb_dynamic_dataset",
+      "evaluation_phase": "E07_Kaggle",
+      "num_evidence_documents": 3,
+      "split": "validation"
+    }
+  },
+  {
+    "id": "E06B-Q03-03",
+    "query": "Duel vision control dan long-range artillery poke Pharsa vs Novaria di MPL S13 per 9 Juni 2024",
+    "category": "Lane Matchup",
+    "sub_experiment": "E06-B_Temporal_Conflict",
+    "target_patch": "1.8.84",
+    "query_date": "2024-06-09",
+    "instruction": "Provide actionable, patch-accurate MLBB coaching advice using only the supplied evidence context. Follow target patch and date constraints.",
+    "evidence_ids": [
+      "match_ev_match-mpl-id-s13-r2m1-g2",
+      "match_ev_match-mpl-id-s13-r4m1-g1",
+      "match_ev_match-mpl-id-s13-r4m1-g2"
+    ],
+    "context": [
+      {
+        "document_id": "match_ev_match-mpl-id-s13-r2m1-g2",
+        "rank": 1,
+        "score": 0.9917,
+        "source": "matches_extended.csv",
+        "date": "2024-06-09",
+        "patch": "1.8.84",
+        "source_type": "esports_match_record",
+        "title": "Match Evidence: match-mpl-id-s13-r2m1-g2 (RED Win)",
+        "text": "Competitive Tournament Match Evidence: match-mpl-id-s13-r2m1-g2\nTournament: MPL Indonesia Season 13 (Playoffs) | Format: BO5 (Game 2)\nDate: 2024-06-09 | Patch: 1.8.84\nDuration: 20:42 (1242 seconds)\nBlue Side Team: onic\n  - Blue Picks: Benedetta, Baxia, Pharsa, Roger, Chip\n  - Blue Bans : Faramis, Helcurt, Luo Yi, Floryn, Mathilda\nRed Side Team: geek fam id\n  - Red Picks : Masha, Fredrinn, Novaria, Moskov, Ruby\n  - Red Bans  : Ling, Harith, Akai, Paquito, Terizla\nResult: RED Side Victory (geek fam id won)\nKey Observation: geek fam id won on RED side executing the draft [Masha, Fredrinn, Novaria, Moskov, Ruby].\n"
+      },
+      {
+        "document_id": "match_ev_match-mpl-id-s13-r4m1-g1",
+        "rank": 2,
+        "score": 0.8653,
+        "source": "matches_extended.csv",
+        "date": "2024-06-09",
+        "patch": "1.8.84",
+        "source_type": "esports_match_record",
+        "title": "Match Evidence: match-mpl-id-s13-r4m1-g1 (RED Win)",
+        "text": "Competitive Tournament Match Evidence: match-mpl-id-s13-r4m1-g1\nTournament: MPL Indonesia Season 13 (Playoffs) | Format: BO7 (Game 1)\nDate: 2024-06-09 | Patch: 1.8.84\nDuration: 16:29 (989 seconds)\nBlue Side Team: evos\n  - Blue Picks: Terizla, Lancelot, Valentina, Roger, Minotaur\n  - Blue Bans : Kadita, Angela, Luo Yi, Cici, Arlott\nRed Side Team: onic\n  - Red Picks : Paquito, Fredrinn, Pharsa, Claude, Ruby\n  - Red Bans  : Harith, Moskov, Chip, Alpha, Nolan\nResult: RED Side Victory (onic won)\nKey Observation: onic won on RED side executing the draft [Paquito, Fredrinn, Pharsa, Claude, Ruby].\n"
+      },
+      {
+        "document_id": "match_ev_match-mpl-id-s13-r4m1-g2",
+        "rank": 3,
+        "score": 0.8653,
+        "source": "matches_extended.csv",
+        "date": "2024-06-09",
+        "patch": "1.8.84",
+        "source_type": "esports_match_record",
+        "title": "Match Evidence: match-mpl-id-s13-r4m1-g2 (RED Win)",
+        "text": "Competitive Tournament Match Evidence: match-mpl-id-s13-r4m1-g2\nTournament: MPL Indonesia Season 13 (Playoffs) | Format: BO7 (Game 2)\nDate: 2024-06-09 | Patch: 1.8.84\nDuration: 20:12 (1212 seconds)\nBlue Side Team: evos\n  - Blue Picks: Terizla, Nolan, Valentina, Karrie, Ruby\n  - Blue Bans : Kadita, Angela, Luo Yi, Thamuz, Cici\nRed Side Team: onic\n  - Red Picks : Barats, Fanny, Pharsa, Roger, Edith\n  - Red Bans  : Harith, Moskov, Chip, Tigreal, Grock\nResult: RED Side Victory (onic won)\nKey Observation: onic won on RED side executing the draft [Barats, Fanny, Pharsa, Roger, Edith].\n"
+      }
+    ],
+    "static_context": [
+      {
+        "document_id": "match_ev_match-mpl-id-s12-r1m1-g2",
+        "rank": 1,
+        "score": 11.5557,
+        "source": "matches_extended.csv",
+        "date": "2023-10-15",
+        "patch": "1.8.20",
+        "source_type": "esports_match_record",
+        "title": "Match Evidence: match-mpl-id-s12-r1m1-g2 (RED Win)",
+        "text": "Competitive Tournament Match Evidence: match-mpl-id-s12-r1m1-g2\nTournament: MPL Indonesia Season 12 (Playoffs) | Format: BO5 (Game 2)\nDate: 2023-10-15 | Patch: 1.8.20\nDuration: 15:41 (941 seconds)\nBlue Side Team: geek fam id\n  - Blue Picks: Yu Zhong, Akai, Valentina, Beatrix, Edith\n  - Blue Bans : Baxia, Fredrinn, Kaja, Franco, Novaria\nRed Side Team: dewa\n  - Red Picks : Terizla, Thamuz, Pharsa, Irithel, Chou\n  - Red Bans  : Fanny, Angela, Mathilda, Rafaela, Karrie\nResult: RED Side Victory (dewa won)\nKey Observation: dewa won on RED side executing the draft [Terizla, Thamuz, Pharsa, Irithel, Chou].\n"
+      },
+      {
+        "document_id": "match_ev_match-mpl-id-s12-r2m2-g2",
+        "rank": 2,
+        "score": 11.4789,
+        "source": "matches_extended.csv",
+        "date": "2023-10-15",
+        "patch": "1.8.20",
+        "source_type": "esports_match_record",
+        "title": "Match Evidence: match-mpl-id-s12-r2m2-g2 (RED Win)",
+        "text": "Competitive Tournament Match Evidence: match-mpl-id-s12-r2m2-g2\nTournament: MPL Indonesia Season 12 (Playoffs) | Format: BO3 (Game 2)\nDate: 2023-10-15 | Patch: 1.8.20\nDuration: 11:26 (686 seconds)\nBlue Side Team: onic esports\n  - Blue Picks: Uranus, Fanny, Pharsa, Claude, Akai\n  - Blue Bans : Paquito, Mathilda, Valentina, Minotaur, Grock\nRed Side Team: Bigetron Alpha\n  - Red Picks : Terizla, Baxia, Novaria, Brody, Kaja\n  - Red Bans  : Kadita, Fredrinn, Angela, Lylia, Faramis\nResult: RED Side Victory (Bigetron Alpha won)\nKey Observation: Bigetron Alpha won on RED side executing the draft [Terizla, Baxia, Novaria, Brody, Kaja].\n"
+      },
+      {
+        "document_id": "match_ev_match-mpl-id-s13-r2m1-g2",
+        "rank": 3,
+        "score": 11.3157,
+        "source": "matches_extended.csv",
+        "date": "2024-06-09",
+        "patch": "1.8.84",
+        "source_type": "esports_match_record",
+        "title": "Match Evidence: match-mpl-id-s13-r2m1-g2 (RED Win)",
+        "text": "Competitive Tournament Match Evidence: match-mpl-id-s13-r2m1-g2\nTournament: MPL Indonesia Season 13 (Playoffs) | Format: BO5 (Game 2)\nDate: 2024-06-09 | Patch: 1.8.84\nDuration: 20:42 (1242 seconds)\nBlue Side Team: onic\n  - Blue Picks: Benedetta, Baxia, Pharsa, Roger, Chip\n  - Blue Bans : Faramis, Helcurt, Luo Yi, Floryn, Mathilda\nRed Side Team: geek fam id\n  - Red Picks : Masha, Fredrinn, Novaria, Moskov, Ruby\n  - Red Bans  : Ling, Harith, Akai, Paquito, Terizla\nResult: RED Side Victory (geek fam id won)\nKey Observation: geek fam id won on RED side executing the draft [Masha, Fredrinn, Novaria, Moskov, Ruby].\n"
+      }
+    ],
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are an expert Mobile Legends: Bang Bang (MLBB) AI Coaching Assistant.\nYour primary objective is to deliver accurate, strategic, and grounded gameplay advice strictly consistent with the designated patch version and decision date.\n\nMandatory Rules:\n1. Grounding: Answer using ONLY the supplied evidence documents. Never fabricate mechanics or statistics.\n2. Temporal Integrity: Respect the target query date. Never refer to future events, subsequent hero revamps, or post-date meta shifts.\n3. Patch Congruence: Adhere strictly to the designated target patch. Prioritize game attributes, skill scaling, and tournament drafting strategies relevant to that patch.\n4. Actionability: Provide clear, actionable recommendations for draft priority, lane matchups, itemization, or teamfight execution.\n5. Evidence Attribution: Reference supporting document IDs when justifying strategic decisions.\n6. Uncertainty: If the supplied evidence is insufficient or ambiguous, explicitly acknowledge the limitation."
+      },
+      {
+        "role": "user",
+        "content": "Target Patch: 1.8.84\nDecision Date: 2024-06-09\nQuery Category: Lane Matchup\n\nUser Query:\nDuel vision control dan long-range artillery poke Pharsa vs Novaria di MPL S13 per 9 Juni 2024\n\nRetrieved Evidence Context:\n--- [DOCUMENT: match_ev_match-mpl-id-s13-r2m1-g2 | TITLE: Match Evidence: match-mpl-id-s13-r2m1-g2 (RED Win)] ---\nCompetitive Tournament Match Evidence: match-mpl-id-s13-r2m1-g2\nTournament: MPL Indonesia Season 13 (Playoffs) | Format: BO5 (Game 2)\nDate: 2024-06-09 | Patch: 1.8.84\nDuration: 20:42 (1242 seconds)\nBlue Side Team: onic\n  - Blue Picks: Benedetta, Baxia, Pharsa, Roger, Chip\n  - Blue Bans : Faramis, Helcurt, Luo Yi, Floryn, Mathilda\nRed Side Team: geek fam id\n  - Red Picks : Masha, Fredrinn, Novaria, Moskov, Ruby\n  - Red Bans  : Ling, Harith, Akai, Paquito, Terizla\nResult: RED Side Victory (geek fam id won)\nKey Observation: geek fam id won on RED side executing the draft [Masha, Fredrinn, Novaria, Moskov, Ruby].\n\n--- [DOCUMENT: match_ev_match-mpl-id-s13-r4m1-g1 | TITLE: Match Evidence: match-mpl-id-s13-r4m1-g1 (RED Win)] ---\nCompetitive Tournament Match Evidence: match-mpl-id-s13-r4m1-g1\nTournament: MPL Indonesia Season 13 (Playoffs) | Format: BO7 (Game 1)\nDate: 2024-06-09 | Patch: 1.8.84\nDuration: 16:29 (989 seconds)\nBlue Side Team: evos\n  - Blue Picks: Terizla, Lancelot, Valentina, Roger, Minotaur\n  - Blue Bans : Kadita, Angela, Luo Yi, Cici, Arlott\nRed Side Team: onic\n  - Red Picks : Paquito, Fredrinn, Pharsa, Claude, Ruby\n  - Red Bans  : Harith, Moskov, Chip, Alpha, Nolan\nResult: RED Side Victory (onic won)\nKey Observation: onic won on RED side executing the draft [Paquito, Fredrinn, Pharsa, Claude, Ruby].\n\n--- [DOCUMENT: match_ev_match-mpl-id-s13-r4m1-g2 | TITLE: Match Evidence: match-mpl-id-s13-r4m1-g2 (RED Win)] ---\nCompetitive Tournament Match Evidence: match-mpl-id-s13-r4m1-g2\nTournament: MPL Indonesia Season 13 (Playoffs) | Format: BO7 (Game 2)\nDate: 2024-06-09 | Patch: 1.8.84\nDuration: 20:12 (1212 seconds)\nBlue Side Team: evos\n  - Blue Picks: Terizla, Nolan, Valentina, Karrie, Ruby\n  - Blue Bans : Kadita, Angela, Luo Yi, Thamuz, Cici\nRed Side Team: onic\n  - Red Picks : Barats, Fanny, Pharsa, Roger, Edith\n  - Red Bans  : Harith, Moskov, Chip, Tigreal, Grock\nResult: RED Side Victory (onic won)\nKey Observation: onic won on RED side executing the draft [Barats, Fanny, Pharsa, Roger, Edith].\n\n\nPlease provide structured coaching advice comprising:\n1. Direct Answer\n2. Tactical Reasoning & Laning/Draft Mechanics\n3. Recommended In-Game Actions\n4. Supporting Evidence References\n5. Strategic Caveats"
+      },
+      {
+        "role": "assistant",
+        "content": "[GROUNDED COACHING TARGET]\nEvidence Attribution: match_ev_match-mpl-id-s13-r2m1-g2; match_ev_match-mpl-id-s13-r4m1-g1; match_ev_match-mpl-id-s13-r4m1-g2\nTarget Patch: 1.8.84\nEvaluation Date: 2024-06-09\nStrategic Recommendation: Adhere strictly to Patch 1.8.84 meta dynamics as evidenced in retrieved documents."
+      }
+    ],
+    "metadata": {
+      "source": "mlbb_dynamic_dataset",
+      "evaluation_phase": "E07_Kaggle",
+      "num_evidence_documents": 3,
+      "split": "validation"
+    }
+  },
+  {
+    "id": "E06B-Q04-02",
+    "query": "Komposisi pick-off double hook lockdown Kaja dan Franco pada turnamen M4 per 15 Januari 2023",
+    "category": "Team Composition",
+    "sub_experiment": "E06-B_Temporal_Conflict",
+    "target_patch": "1.7.44",
+    "query_date": "2023-01-15",
+    "instruction": "Provide actionable, patch-accurate MLBB coaching advice using only the supplied evidence context. Follow target patch and date constraints.",
+    "evidence_ids": [
+      "match_ev_match-m4-world-championship-r4m3-g4",
+      "match_ev_match-m4-world-championship-r6m2-g1",
+      "match_ev_match-m4-world-championship-r7m1-g2"
+    ],
+    "context": [
+      {
+        "document_id": "match_ev_match-m4-world-championship-r4m3-g4",
+        "rank": 1,
+        "score": 0.9918,
+        "source": "matches_extended.csv",
+        "date": "2023-01-13",
+        "patch": "1.7.44",
+        "source_type": "esports_match_record",
+        "title": "Match Evidence: match-m4-world-championship-r4m3-g4 (RED Win)",
+        "text": "Competitive Tournament Match Evidence: match-m4-world-championship-r4m3-g4\nTournament: M4 World Championship (Knockout Stage) | Format: BO5 (Game 4)\nDate: 2023-01-13 | Patch: 1.7.44\nDuration: 18:15 (1095 seconds)\nBlue Side Team: RRQ Hoshi\n  - Blue Picks: Joy, Fredrinn, Lunox, Claude, Khufra\n  - Blue Bans : Faramis, Kadita, Kaja, Harith, Hayabusa\nRed Side Team: Falcon Esports\n  - Red Picks : Gloo, Martis, Valentina, Beatrix, Franco\n  - Red Bans  : Wanwan, Grock, Karrie, Hilda, Melissa\nResult: RED Side Victory (Falcon Esports won)\nKey Observation: Falcon Esports won on RED side executing the draft [Gloo, Martis, Valentina, Beatrix, Franco].\n"
+      },
+      {
+        "document_id": "match_ev_match-m4-world-championship-r6m2-g1",
+        "rank": 2,
+        "score": 0.9758,
+        "source": "matches_extended.csv",
+        "date": "2023-01-14",
+        "patch": "1.7.44",
+        "source_type": "esports_match_record",
+        "title": "Match Evidence: match-m4-world-championship-r6m2-g1 (RED Win)",
+        "text": "Competitive Tournament Match Evidence: match-m4-world-championship-r6m2-g1\nTournament: M4 World Championship (Knockout Stage) | Format: BO5 (Game 1)\nDate: 2023-01-14 | Patch: 1.7.44\nDuration: 15:58 (958 seconds)\nBlue Side Team: RRQ Hoshi\n  - Blue Picks: Lapu-Lapu, Martis, Yve, Beatrix, Grock\n  - Blue Bans : Chou, Fredrinn, Karrie, Valentina, Pharsa\nRed Side Team: ECHO\n  - Red Picks : Yz, Barats, Kadita, Harith, Kaja\n  - Red Bans  : Wanwan, Joy, Gloo, Lolita, Franco\nResult: RED Side Victory (ECHO won)\nKey Observation: ECHO won on RED side executing the draft [Yz, Barats, Kadita, Harith, Kaja].\n"
+      },
+      {
+        "document_id": "match_ev_match-m4-world-championship-r7m1-g2",
+        "rank": 3,
+        "score": 0.96,
+        "source": "matches_extended.csv",
+        "date": "2023-01-15",
+        "patch": "1.7.44",
+        "source_type": "esports_match_record",
+        "title": "Match Evidence: match-m4-world-championship-r7m1-g2 (RED Win)",
+        "text": "Competitive Tournament Match Evidence: match-m4-world-championship-r7m1-g2\nTournament: M4 World Championship (Knockout Stage) | Format: BO7 (Game 2)\nDate: 2023-01-15 | Patch: 1.7.44\nDuration: 14:12 (852 seconds)\nBlue Side Team: Blacklist International\n  - Blue Picks: Joy, Fredrinn, Valentina, Beatrix, Lolita\n  - Blue Bans : Chou, Kaja, Yve, Harith, Atlas\nRed Side Team: ECHO\n  - Red Picks : Gloo, Barats, Pharsa, Brody, Franco\n  - Red Bans  : Wanwan, Karrie, Estes, Lapu-Lapu, Claude\nResult: RED Side Victory (ECHO won)\nKey Observation: ECHO won on RED side executing the draft [Gloo, Barats, Pharsa, Brody, Franco].\n"
+      }
+    ],
+    "static_context": [
+      {
+        "document_id": "match_ev_match-m4-world-championship-r4m3-g4",
+        "rank": 1,
+        "score": 13.0846,
+        "source": "matches_extended.csv",
+        "date": "2023-01-13",
+        "patch": "1.7.44",
+        "source_type": "esports_match_record",
+        "title": "Match Evidence: match-m4-world-championship-r4m3-g4 (RED Win)",
+        "text": "Competitive Tournament Match Evidence: match-m4-world-championship-r4m3-g4\nTournament: M4 World Championship (Knockout Stage) | Format: BO5 (Game 4)\nDate: 2023-01-13 | Patch: 1.7.44\nDuration: 18:15 (1095 seconds)\nBlue Side Team: RRQ Hoshi\n  - Blue Picks: Joy, Fredrinn, Lunox, Claude, Khufra\n  - Blue Bans : Faramis, Kadita, Kaja, Harith, Hayabusa\nRed Side Team: Falcon Esports\n  - Red Picks : Gloo, Martis, Valentina, Beatrix, Franco\n  - Red Bans  : Wanwan, Grock, Karrie, Hilda, Melissa\nResult: RED Side Victory (Falcon Esports won)\nKey Observation: Falcon Esports won on RED side executing the draft [Gloo, Martis, Valentina, Beatrix, Franco].\n"
+      },
+      {
+        "document_id": "match_ev_match-m4-world-championship-r6m2-g1",
+        "rank": 2,
+        "score": 12.5286,
+        "source": "matches_extended.csv",
+        "date": "2023-01-14",
+        "patch": "1.7.44",
+        "source_type": "esports_match_record",
+        "title": "Match Evidence: match-m4-world-championship-r6m2-g1 (RED Win)",
+        "text": "Competitive Tournament Match Evidence: match-m4-world-championship-r6m2-g1\nTournament: M4 World Championship (Knockout Stage) | Format: BO5 (Game 1)\nDate: 2023-01-14 | Patch: 1.7.44\nDuration: 15:58 (958 seconds)\nBlue Side Team: RRQ Hoshi\n  - Blue Picks: Lapu-Lapu, Martis, Yve, Beatrix, Grock\n  - Blue Bans : Chou, Fredrinn, Karrie, Valentina, Pharsa\nRed Side Team: ECHO\n  - Red Picks : Yz, Barats, Kadita, Harith, Kaja\n  - Red Bans  : Wanwan, Joy, Gloo, Lolita, Franco\nResult: RED Side Victory (ECHO won)\nKey Observation: ECHO won on RED side executing the draft [Yz, Barats, Kadita, Harith, Kaja].\n"
+      },
+      {
+        "document_id": "match_ev_match-m4-world-championship-r7m1-g2",
+        "rank": 3,
+        "score": 11.9784,
+        "source": "matches_extended.csv",
+        "date": "2023-01-15",
+        "patch": "1.7.44",
+        "source_type": "esports_match_record",
+        "title": "Match Evidence: match-m4-world-championship-r7m1-g2 (RED Win)",
+        "text": "Competitive Tournament Match Evidence: match-m4-world-championship-r7m1-g2\nTournament: M4 World Championship (Knockout Stage) | Format: BO7 (Game 2)\nDate: 2023-01-15 | Patch: 1.7.44\nDuration: 14:12 (852 seconds)\nBlue Side Team: Blacklist International\n  - Blue Picks: Joy, Fredrinn, Valentina, Beatrix, Lolita\n  - Blue Bans : Chou, Kaja, Yve, Harith, Atlas\nRed Side Team: ECHO\n  - Red Picks : Gloo, Barats, Pharsa, Brody, Franco\n  - Red Bans  : Wanwan, Karrie, Estes, Lapu-Lapu, Claude\nResult: RED Side Victory (ECHO won)\nKey Observation: ECHO won on RED side executing the draft [Gloo, Barats, Pharsa, Brody, Franco].\n"
+      }
+    ],
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are an expert Mobile Legends: Bang Bang (MLBB) AI Coaching Assistant.\nYour primary objective is to deliver accurate, strategic, and grounded gameplay advice strictly consistent with the designated patch version and decision date.\n\nMandatory Rules:\n1. Grounding: Answer using ONLY the supplied evidence documents. Never fabricate mechanics or statistics.\n2. Temporal Integrity: Respect the target query date. Never refer to future events, subsequent hero revamps, or post-date meta shifts.\n3. Patch Congruence: Adhere strictly to the designated target patch. Prioritize game attributes, skill scaling, and tournament drafting strategies relevant to that patch.\n4. Actionability: Provide clear, actionable recommendations for draft priority, lane matchups, itemization, or teamfight execution.\n5. Evidence Attribution: Reference supporting document IDs when justifying strategic decisions.\n6. Uncertainty: If the supplied evidence is insufficient or ambiguous, explicitly acknowledge the limitation."
+      },
+      {
+        "role": "user",
+        "content": "Target Patch: 1.7.44\nDecision Date: 2023-01-15\nQuery Category: Team Composition\n\nUser Query:\nKomposisi pick-off double hook lockdown Kaja dan Franco pada turnamen M4 per 15 Januari 2023\n\nRetrieved Evidence Context:\n--- [DOCUMENT: match_ev_match-m4-world-championship-r4m3-g4 | TITLE: Match Evidence: match-m4-world-championship-r4m3-g4 (RED Win)] ---\nCompetitive Tournament Match Evidence: match-m4-world-championship-r4m3-g4\nTournament: M4 World Championship (Knockout Stage) | Format: BO5 (Game 4)\nDate: 2023-01-13 | Patch: 1.7.44\nDuration: 18:15 (1095 seconds)\nBlue Side Team: RRQ Hoshi\n  - Blue Picks: Joy, Fredrinn, Lunox, Claude, Khufra\n  - Blue Bans : Faramis, Kadita, Kaja, Harith, Hayabusa\nRed Side Team: Falcon Esports\n  - Red Picks : Gloo, Martis, Valentina, Beatrix, Franco\n  - Red Bans  : Wanwan, Grock, Karrie, Hilda, Melissa\nResult: RED Side Victory (Falcon Esports won)\nKey Observation: Falcon Esports won on RED side executing the draft [Gloo, Martis, Valentina, Beatrix, Franco].\n\n--- [DOCUMENT: match_ev_match-m4-world-championship-r6m2-g1 | TITLE: Match Evidence: match-m4-world-championship-r6m2-g1 (RED Win)] ---\nCompetitive Tournament Match Evidence: match-m4-world-championship-r6m2-g1\nTournament: M4 World Championship (Knockout Stage) | Format: BO5 (Game 1)\nDate: 2023-01-14 | Patch: 1.7.44\nDuration: 15:58 (958 seconds)\nBlue Side Team: RRQ Hoshi\n  - Blue Picks: Lapu-Lapu, Martis, Yve, Beatrix, Grock\n  - Blue Bans : Chou, Fredrinn, Karrie, Valentina, Pharsa\nRed Side Team: ECHO\n  - Red Picks : Yz, Barats, Kadita, Harith, Kaja\n  - Red Bans  : Wanwan, Joy, Gloo, Lolita, Franco\nResult: RED Side Victory (ECHO won)\nKey Observation: ECHO won on RED side executing the draft [Yz, Barats, Kadita, Harith, Kaja].\n\n--- [DOCUMENT: match_ev_match-m4-world-championship-r7m1-g2 | TITLE: Match Evidence: match-m4-world-championship-r7m1-g2 (RED Win)] ---\nCompetitive Tournament Match Evidence: match-m4-world-championship-r7m1-g2\nTournament: M4 World Championship (Knockout Stage) | Format: BO7 (Game 2)\nDate: 2023-01-15 | Patch: 1.7.44\nDuration: 14:12 (852 seconds)\nBlue Side Team: Blacklist International\n  - Blue Picks: Joy, Fredrinn, Valentina, Beatrix, Lolita\n  - Blue Bans : Chou, Kaja, Yve, Harith, Atlas\nRed Side Team: ECHO\n  - Red Picks : Gloo, Barats, Pharsa, Brody, Franco\n  - Red Bans  : Wanwan, Karrie, Estes, Lapu-Lapu, Claude\nResult: RED Side Victory (ECHO won)\nKey Observation: ECHO won on RED side executing the draft [Gloo, Barats, Pharsa, Brody, Franco].\n\n\nPlease provide structured coaching advice comprising:\n1. Direct Answer\n2. Tactical Reasoning & Laning/Draft Mechanics\n3. Recommended In-Game Actions\n4. Supporting Evidence References\n5. Strategic Caveats"
+      },
+      {
+        "role": "assistant",
+        "content": "[GROUNDED COACHING TARGET]\nEvidence Attribution: match_ev_match-m4-world-championship-r4m3-g4; match_ev_match-m4-world-championship-r6m2-g1; match_ev_match-m4-world-championship-r7m1-g2\nTarget Patch: 1.7.44\nEvaluation Date: 2023-01-15\nStrategic Recommendation: Adhere strictly to Patch 1.7.44 meta dynamics as evidenced in retrieved documents."
+      }
+    ],
+    "metadata": {
+      "source": "mlbb_dynamic_dataset",
+      "evaluation_phase": "E07_Kaggle",
+      "num_evidence_documents": 3,
+      "split": "validation"
+    }
+  },
+  {
+    "id": "E06B-Q02-02",
+    "query": "Draft counter pick terhadap frontline tebal Fredrinn jungler pada playoff MPL S12 per 15 Oktober 2023",
+    "category": "Counter Recommendation",
+    "sub_experiment": "E06-B_Temporal_Conflict",
+    "target_patch": "1.8.20",
+    "query_date": "2023-10-15",
+    "instruction": "Provide actionable, patch-accurate MLBB coaching advice using only the supplied evidence context. Follow target patch and date constraints.",
+    "evidence_ids": [
+      "match_ev_match-mpl-id-s12-r1m1-g2",
+      "match_ev_match-mpl-id-s12-r4m1-g2",
+      "match_ev_match-mpl-id-s12-r2m2-g2"
+    ],
+    "context": [
+      {
+        "document_id": "match_ev_match-mpl-id-s12-r1m1-g2",
+        "rank": 1,
+        "score": 1.0,
+        "source": "matches_extended.csv",
+        "date": "2023-10-15",
+        "patch": "1.8.20",
+        "source_type": "esports_match_record",
+        "title": "Match Evidence: match-mpl-id-s12-r1m1-g2 (RED Win)",
+        "text": "Competitive Tournament Match Evidence: match-mpl-id-s12-r1m1-g2\nTournament: MPL Indonesia Season 12 (Playoffs) | Format: BO5 (Game 2)\nDate: 2023-10-15 | Patch: 1.8.20\nDuration: 15:41 (941 seconds)\nBlue Side Team: geek fam id\n  - Blue Picks: Yu Zhong, Akai, Valentina, Beatrix, Edith\n  - Blue Bans : Baxia, Fredrinn, Kaja, Franco, Novaria\nRed Side Team: dewa\n  - Red Picks : Terizla, Thamuz, Pharsa, Irithel, Chou\n  - Red Bans  : Fanny, Angela, Mathilda, Rafaela, Karrie\nResult: RED Side Victory (dewa won)\nKey Observation: dewa won on RED side executing the draft [Terizla, Thamuz, Pharsa, Irithel, Chou].\n"
+      },
+      {
+        "document_id": "match_ev_match-mpl-id-s12-r4m1-g2",
+        "rank": 2,
+        "score": 0.9935,
+        "source": "matches_extended.csv",
+        "date": "2023-10-15",
+        "patch": "1.8.20",
+        "source_type": "esports_match_record",
+        "title": "Match Evidence: match-mpl-id-s12-r4m1-g2 (RED Win)",
+        "text": "Competitive Tournament Match Evidence: match-mpl-id-s12-r4m1-g2\nTournament: MPL Indonesia Season 12 (Playoffs) | Format: BO7 (Game 2)\nDate: 2023-10-15 | Patch: 1.8.20\nDuration: 19:09 (1149 seconds)\nBlue Side Team: geek fam id\n  - Blue Picks: Paquito, Akai, Valentina, Claude, Ruby\n  - Blue Bans : Joy, Kadita, Mathilda, Novaria, Dyrroth\nRed Side Team: onic\n  - Red Picks : Terizla, Fredrinn, Gord, Irithel, Rafaela\n  - Red Bans  : Faramis, Baxia, Angela, Lapu-Lapu, Khaleed\nResult: RED Side Victory (onic won)\nKey Observation: onic won on RED side executing the draft [Terizla, Fredrinn, Gord, Irithel, Rafaela].\n"
+      },
+      {
+        "document_id": "match_ev_match-mpl-id-s12-r2m2-g2",
+        "rank": 3,
+        "score": 0.9783,
+        "source": "matches_extended.csv",
+        "date": "2023-10-15",
+        "patch": "1.8.20",
+        "source_type": "esports_match_record",
+        "title": "Match Evidence: match-mpl-id-s12-r2m2-g2 (RED Win)",
+        "text": "Competitive Tournament Match Evidence: match-mpl-id-s12-r2m2-g2\nTournament: MPL Indonesia Season 12 (Playoffs) | Format: BO3 (Game 2)\nDate: 2023-10-15 | Patch: 1.8.20\nDuration: 11:26 (686 seconds)\nBlue Side Team: onic esports\n  - Blue Picks: Uranus, Fanny, Pharsa, Claude, Akai\n  - Blue Bans : Paquito, Mathilda, Valentina, Minotaur, Grock\nRed Side Team: Bigetron Alpha\n  - Red Picks : Terizla, Baxia, Novaria, Brody, Kaja\n  - Red Bans  : Kadita, Fredrinn, Angela, Lylia, Faramis\nResult: RED Side Victory (Bigetron Alpha won)\nKey Observation: Bigetron Alpha won on RED side executing the draft [Terizla, Baxia, Novaria, Brody, Kaja].\n"
+      }
+    ],
+    "static_context": [
+      {
+        "document_id": "match_ev_match-mpl-id-s12-r1m1-g2",
+        "rank": 1,
+        "score": 10.0381,
+        "source": "matches_extended.csv",
+        "date": "2023-10-15",
+        "patch": "1.8.20",
+        "source_type": "esports_match_record",
+        "title": "Match Evidence: match-mpl-id-s12-r1m1-g2 (RED Win)",
+        "text": "Competitive Tournament Match Evidence: match-mpl-id-s12-r1m1-g2\nTournament: MPL Indonesia Season 12 (Playoffs) | Format: BO5 (Game 2)\nDate: 2023-10-15 | Patch: 1.8.20\nDuration: 15:41 (941 seconds)\nBlue Side Team: geek fam id\n  - Blue Picks: Yu Zhong, Akai, Valentina, Beatrix, Edith\n  - Blue Bans : Baxia, Fredrinn, Kaja, Franco, Novaria\nRed Side Team: dewa\n  - Red Picks : Terizla, Thamuz, Pharsa, Irithel, Chou\n  - Red Bans  : Fanny, Angela, Mathilda, Rafaela, Karrie\nResult: RED Side Victory (dewa won)\nKey Observation: dewa won on RED side executing the draft [Terizla, Thamuz, Pharsa, Irithel, Chou].\n"
+      },
+      {
+        "document_id": "match_ev_match-mpl-id-s13-r1m2-g2",
+        "rank": 2,
+        "score": 9.9861,
+        "source": "matches_extended.csv",
+        "date": "2024-06-09",
+        "patch": "1.8.84",
+        "source_type": "esports_match_record",
+        "title": "Match Evidence: match-mpl-id-s13-r1m2-g2 (RED Win)",
+        "text": "Competitive Tournament Match Evidence: match-mpl-id-s13-r1m2-g2\nTournament: MPL Indonesia Season 13 (Playoffs) | Format: BO5 (Game 2)\nDate: 2024-06-09 | Patch: 1.8.84\nDuration: 15:32 (932 seconds)\nBlue Side Team: Liquid Aura\n  - Blue Picks: Cici, Baxia, Vexana, Claude, Grock\n  - Blue Bans : Ling, X.Borg, Yu Zhong, Kaja, Carmilla\nRed Side Team: evos\n  - Red Picks : Terizla, Alpha, Luo Yi, Roger, Minotaur\n  - Red Bans  : Moskov, Harith, Fredrinn, Novaria, Benedetta\nResult: RED Side Victory (evos won)\nKey Observation: evos won on RED side executing the draft [Terizla, Alpha, Luo Yi, Roger, Minotaur].\n"
+      },
+      {
+        "document_id": "match_ev_match-mpl-id-s12-r4m1-g2",
+        "rank": 3,
+        "score": 9.8822,
+        "source": "matches_extended.csv",
+        "date": "2023-10-15",
+        "patch": "1.8.20",
+        "source_type": "esports_match_record",
+        "title": "Match Evidence: match-mpl-id-s12-r4m1-g2 (RED Win)",
+        "text": "Competitive Tournament Match Evidence: match-mpl-id-s12-r4m1-g2\nTournament: MPL Indonesia Season 12 (Playoffs) | Format: BO7 (Game 2)\nDate: 2023-10-15 | Patch: 1.8.20\nDuration: 19:09 (1149 seconds)\nBlue Side Team: geek fam id\n  - Blue Picks: Paquito, Akai, Valentina, Claude, Ruby\n  - Blue Bans : Joy, Kadita, Mathilda, Novaria, Dyrroth\nRed Side Team: onic\n  - Red Picks : Terizla, Fredrinn, Gord, Irithel, Rafaela\n  - Red Bans  : Faramis, Baxia, Angela, Lapu-Lapu, Khaleed\nResult: RED Side Victory (onic won)\nKey Observation: onic won on RED side executing the draft [Terizla, Fredrinn, Gord, Irithel, Rafaela].\n"
+      }
+    ],
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are an expert Mobile Legends: Bang Bang (MLBB) AI Coaching Assistant.\nYour primary objective is to deliver accurate, strategic, and grounded gameplay advice strictly consistent with the designated patch version and decision date.\n\nMandatory Rules:\n1. Grounding: Answer using ONLY the supplied evidence documents. Never fabricate mechanics or statistics.\n2. Temporal Integrity: Respect the target query date. Never refer to future events, subsequent hero revamps, or post-date meta shifts.\n3. Patch Congruence: Adhere strictly to the designated target patch. Prioritize game attributes, skill scaling, and tournament drafting strategies relevant to that patch.\n4. Actionability: Provide clear, actionable recommendations for draft priority, lane matchups, itemization, or teamfight execution.\n5. Evidence Attribution: Reference supporting document IDs when justifying strategic decisions.\n6. Uncertainty: If the supplied evidence is insufficient or ambiguous, explicitly acknowledge the limitation."
+      },
+      {
+        "role": "user",
+        "content": "Target Patch: 1.8.20\nDecision Date: 2023-10-15\nQuery Category: Counter Recommendation\n\nUser Query:\nDraft counter pick terhadap frontline tebal Fredrinn jungler pada playoff MPL S12 per 15 Oktober 2023\n\nRetrieved Evidence Context:\n--- [DOCUMENT: match_ev_match-mpl-id-s12-r1m1-g2 | TITLE: Match Evidence: match-mpl-id-s12-r1m1-g2 (RED Win)] ---\nCompetitive Tournament Match Evidence: match-mpl-id-s12-r1m1-g2\nTournament: MPL Indonesia Season 12 (Playoffs) | Format: BO5 (Game 2)\nDate: 2023-10-15 | Patch: 1.8.20\nDuration: 15:41 (941 seconds)\nBlue Side Team: geek fam id\n  - Blue Picks: Yu Zhong, Akai, Valentina, Beatrix, Edith\n  - Blue Bans : Baxia, Fredrinn, Kaja, Franco, Novaria\nRed Side Team: dewa\n  - Red Picks : Terizla, Thamuz, Pharsa, Irithel, Chou\n  - Red Bans  : Fanny, Angela, Mathilda, Rafaela, Karrie\nResult: RED Side Victory (dewa won)\nKey Observation: dewa won on RED side executing the draft [Terizla, Thamuz, Pharsa, Irithel, Chou].\n\n--- [DOCUMENT: match_ev_match-mpl-id-s12-r4m1-g2 | TITLE: Match Evidence: match-mpl-id-s12-r4m1-g2 (RED Win)] ---\nCompetitive Tournament Match Evidence: match-mpl-id-s12-r4m1-g2\nTournament: MPL Indonesia Season 12 (Playoffs) | Format: BO7 (Game 2)\nDate: 2023-10-15 | Patch: 1.8.20\nDuration: 19:09 (1149 seconds)\nBlue Side Team: geek fam id\n  - Blue Picks: Paquito, Akai, Valentina, Claude, Ruby\n  - Blue Bans : Joy, Kadita, Mathilda, Novaria, Dyrroth\nRed Side Team: onic\n  - Red Picks : Terizla, Fredrinn, Gord, Irithel, Rafaela\n  - Red Bans  : Faramis, Baxia, Angela, Lapu-Lapu, Khaleed\nResult: RED Side Victory (onic won)\nKey Observation: onic won on RED side executing the draft [Terizla, Fredrinn, Gord, Irithel, Rafaela].\n\n--- [DOCUMENT: match_ev_match-mpl-id-s12-r2m2-g2 | TITLE: Match Evidence: match-mpl-id-s12-r2m2-g2 (RED Win)] ---\nCompetitive Tournament Match Evidence: match-mpl-id-s12-r2m2-g2\nTournament: MPL Indonesia Season 12 (Playoffs) | Format: BO3 (Game 2)\nDate: 2023-10-15 | Patch: 1.8.20\nDuration: 11:26 (686 seconds)\nBlue Side Team: onic esports\n  - Blue Picks: Uranus, Fanny, Pharsa, Claude, Akai\n  - Blue Bans : Paquito, Mathilda, Valentina, Minotaur, Grock\nRed Side Team: Bigetron Alpha\n  - Red Picks : Terizla, Baxia, Novaria, Brody, Kaja\n  - Red Bans  : Kadita, Fredrinn, Angela, Lylia, Faramis\nResult: RED Side Victory (Bigetron Alpha won)\nKey Observation: Bigetron Alpha won on RED side executing the draft [Terizla, Baxia, Novaria, Brody, Kaja].\n\n\nPlease provide structured coaching advice comprising:\n1. Direct Answer\n2. Tactical Reasoning & Laning/Draft Mechanics\n3. Recommended In-Game Actions\n4. Supporting Evidence References\n5. Strategic Caveats"
+      },
+      {
+        "role": "assistant",
+        "content": "[GROUNDED COACHING TARGET]\nEvidence Attribution: match_ev_match-mpl-id-s12-r1m1-g2; match_ev_match-mpl-id-s12-r4m1-g2; match_ev_match-mpl-id-s12-r2m2-g2\nTarget Patch: 1.8.20\nEvaluation Date: 2023-10-15\nStrategic Recommendation: Adhere strictly to Patch 1.8.20 meta dynamics as evidenced in retrieved documents."
+      }
+    ],
+    "metadata": {
+      "source": "mlbb_dynamic_dataset",
+      "evaluation_phase": "E07_Kaggle",
+      "num_evidence_documents": 3,
+      "split": "validation"
+    }
+  },
+  {
+    "id": "E06C-Q02-03",
+    "query": "Hero zoning poke jarak jauh buat batalin efek immortal ulti Faramis di MPL S14",
+    "category": "Counter Recommendation",
+    "sub_experiment": "E06-C_Terminology_Drift",
+    "target_patch": "1.9.20",
+    "query_date": "2024-10-27",
+    "instruction": "Provide actionable, patch-accurate MLBB coaching advice using only the supplied evidence context. Follow target patch and date constraints.",
+    "evidence_ids": [
+      "match_ev_match-mpl-id-s14-r3m1-g4",
+      "match_ev_match-mpl-id-s14-r2m2-g3",
+      "match_ev_match-mpl-id-s14-r2m2-g4"
+    ],
+    "context": [
+      {
+        "document_id": "match_ev_match-mpl-id-s14-r3m1-g4",
+        "rank": 1,
+        "score": 0.8502,
+        "source": "matches_extended.csv",
+        "date": "2024-10-25",
+        "patch": "1.9.20",
+        "source_type": "esports_match_record",
+        "title": "Match Evidence: match-mpl-id-s14-r3m1-g4 (RED Win)",
+        "text": "Competitive Tournament Match Evidence: match-mpl-id-s14-r3m1-g4\nTournament: MPL Indonesia Season 14 (Playoffs) | Format: BO5 (Game 4)\nDate: 2024-10-25 | Patch: 1.9.20\nDuration: 13:46 (826 seconds)\nBlue Side Team: team liquid id\n  - Blue Picks: Phoveus, Ling, Angela, Harith, Hylos\n  - Blue Bans : Edith, Natan, Chip, Irithel, Claude\nRed Side Team: rrq hoshi\n  - Red Picks : Barats, Alpha, Faramis, Bruno, Mathilda\n  - Red Bans  : Fanny, Chou, Suyou, Ruby, Aurora\nResult: RED Side Victory (rrq hoshi won)\nKey Observation: rrq hoshi won on RED side executing the draft [Barats, Alpha, Faramis, Bruno, Mathilda].\n"
+      },
+      {
+        "document_id": "match_ev_match-mpl-id-s14-r2m2-g3",
+        "rank": 2,
+        "score": 0.8462,
+        "source": "matches_extended.csv",
+        "date": "2024-10-24",
+        "patch": "1.9.20",
+        "source_type": "esports_match_record",
+        "title": "Match Evidence: match-mpl-id-s14-r2m2-g3 (BLUE Win)",
+        "text": "Competitive Tournament Match Evidence: match-mpl-id-s14-r2m2-g3\nTournament: MPL Indonesia Season 14 (Playoffs) | Format: BO5 (Game 3)\nDate: 2024-10-24 | Patch: 1.9.20\nDuration: 21:31 (1291 seconds)\nBlue Side Team: rrq hoshi\n  - Blue Picks: Barats, Alpha, Faramis, Irithel, Mathilda\n  - Blue Bans : Helcurt, Hylos, Phoveus, Natan, Harith\nRed Side Team: geek fam id\n  - Red Picks : Khaleed, Nolan, Valentina, Beatrix, Chou\n  - Red Bans  : Zhuxin, Suyou, Chip, Bruno, Arlott\nResult: BLUE Side Victory (rrq hoshi won)\nKey Observation: rrq hoshi won on BLUE side executing the draft [Barats, Alpha, Faramis, Irithel, Mathilda].\n"
+      },
+      {
+        "document_id": "match_ev_match-mpl-id-s14-r2m2-g4",
+        "rank": 3,
+        "score": 0.845,
+        "source": "matches_extended.csv",
+        "date": "2024-10-24",
+        "patch": "1.9.20",
+        "source_type": "esports_match_record",
+        "title": "Match Evidence: match-mpl-id-s14-r2m2-g4 (BLUE Win)",
+        "text": "Competitive Tournament Match Evidence: match-mpl-id-s14-r2m2-g4\nTournament: MPL Indonesia Season 14 (Playoffs) | Format: BO5 (Game 4)\nDate: 2024-10-24 | Patch: 1.9.20\nDuration: 14:33 (873 seconds)\nBlue Side Team: rrq hoshi\n  - Blue Picks: Barats, Alpha, Faramis, Irithel, Mathilda\n  - Blue Bans : Helcurt, Phoveus, Hylos, Natan, Harith\nRed Side Team: geek fam id\n  - Red Picks : Edith, Nolan, Luo Yi, Beatrix, Chou\n  - Red Bans  : Zhuxin, Suyou, Chip, Bruno, Arlott\nResult: BLUE Side Victory (rrq hoshi won)\nKey Observation: rrq hoshi won on BLUE side executing the draft [Barats, Alpha, Faramis, Irithel, Mathilda].\n"
+      }
+    ],
+    "static_context": [
+      {
+        "document_id": "hero_kb_h038",
+        "rank": 1,
+        "score": 9.8011,
+        "source": "hero_meta.csv",
+        "date": "2026-08-20",
+        "patch": "2.1.88",
+        "source_type": "structured_feature_store",
+        "title": "Hero Knowledge Profile: Vexana",
+        "text": "Hero: Vexana (ID: h038)\nPrimary Role: Mage | Secondary: None\nRecommended Lane: Mid\nDamage Type: magic | Resource: mana\nSpecialties: Poke, Control\nBase Attributes (Lvl 1): HP=2481 (+137.5/lvl), Phys Atk=112 (+5.79/lvl), Phys Def=17, Magic Def=15, Move Speed=245\nCurrent Meta Tier: Tier B\nPro Tournament Stats: Win Rate=nan, Contest Rate=nan, Category=nan\nKey Counters: No hard counters recorded\nKey Synergies: No established synergies recorded\n"
+      },
+      {
+        "document_id": "match_ev_match-mpl-id-s13-r1m1-g3",
+        "rank": 2,
+        "score": 8.819,
+        "source": "matches_extended.csv",
+        "date": "2024-06-09",
+        "patch": "1.8.84",
+        "source_type": "esports_match_record",
+        "title": "Match Evidence: match-mpl-id-s13-r1m1-g3 (BLUE Win)",
+        "text": "Competitive Tournament Match Evidence: match-mpl-id-s13-r1m1-g3\nTournament: MPL Indonesia Season 13 (Playoffs) | Format: BO5 (Game 3)\nDate: 2024-06-09 | Patch: 1.8.84\nDuration: 18:22 (1102 seconds)\nBlue Side Team: rrq\n  - Blue Picks: Esmeralda, Fredrinn, Vexana, Roger, Chip\n  - Blue Bans : Helcurt, Faramis, Angela, Minotaur, Floryn\nRed Side Team: geek fam id\n  - Red Picks : Yu Zhong, Barats, Luo Yi, Natan, Mathilda\n  - Red Bans  : Harith, Moskov, Claude, Masha, X.Borg\nResult: BLUE Side Victory (rrq won)\nKey Observation: rrq won on BLUE side executing the draft [Esmeralda, Fredrinn, Vexana, Roger, Chip].\n"
+      },
+      {
+        "document_id": "match_ev_match-m6-world-championship-r2m1-g1",
+        "rank": 3,
+        "score": 8.7985,
+        "source": "matches_extended.csv",
+        "date": "2024-12-08",
+        "patch": "1.9.32",
+        "source_type": "esports_match_record",
+        "title": "Match Evidence: match-m6-world-championship-r2m1-g1 (BLUE Win)",
+        "text": "Competitive Tournament Match Evidence: match-m6-world-championship-r2m1-g1\nTournament: M6 World Championship (Knockout Stage) | Format: BO5 (Game 1)\nDate: 2024-12-08 | Patch: 1.9.32\nDuration: 11:40 (700 seconds)\nBlue Side Team: Fnatic ONIC PH\n  - Blue Picks: Chou, Fredrinn, Faramis, Bruno, Mathilda\n  - Blue Bans : Alpha, Hylos, Granger, Vexana, Luo Yi\nRed Side Team: Falcon Esports\n  - Red Picks : Phoveus, Joy, Pharsa, Karrie, Tigreal\n  - Red Bans  : Fanny, Zhuxin, Suyou, Hilda, Edith\nResult: BLUE Side Victory (Fnatic ONIC PH won)\nKey Observation: Fnatic ONIC PH won on BLUE side executing the draft [Chou, Fredrinn, Faramis, Bruno, Mathilda].\n"
+      }
+    ],
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are an expert Mobile Legends: Bang Bang (MLBB) AI Coaching Assistant.\nYour primary objective is to deliver accurate, strategic, and grounded gameplay advice strictly consistent with the designated patch version and decision date.\n\nMandatory Rules:\n1. Grounding: Answer using ONLY the supplied evidence documents. Never fabricate mechanics or statistics.\n2. Temporal Integrity: Respect the target query date. Never refer to future events, subsequent hero revamps, or post-date meta shifts.\n3. Patch Congruence: Adhere strictly to the designated target patch. Prioritize game attributes, skill scaling, and tournament drafting strategies relevant to that patch.\n4. Actionability: Provide clear, actionable recommendations for draft priority, lane matchups, itemization, or teamfight execution.\n5. Evidence Attribution: Reference supporting document IDs when justifying strategic decisions.\n6. Uncertainty: If the supplied evidence is insufficient or ambiguous, explicitly acknowledge the limitation."
+      },
+      {
+        "role": "user",
+        "content": "Target Patch: 1.9.20\nDecision Date: 2024-10-27\nQuery Category: Counter Recommendation\n\nUser Query:\nHero zoning poke jarak jauh buat batalin efek immortal ulti Faramis di MPL S14\n\nRetrieved Evidence Context:\n--- [DOCUMENT: match_ev_match-mpl-id-s14-r3m1-g4 | TITLE: Match Evidence: match-mpl-id-s14-r3m1-g4 (RED Win)] ---\nCompetitive Tournament Match Evidence: match-mpl-id-s14-r3m1-g4\nTournament: MPL Indonesia Season 14 (Playoffs) | Format: BO5 (Game 4)\nDate: 2024-10-25 | Patch: 1.9.20\nDuration: 13:46 (826 seconds)\nBlue Side Team: team liquid id\n  - Blue Picks: Phoveus, Ling, Angela, Harith, Hylos\n  - Blue Bans : Edith, Natan, Chip, Irithel, Claude\nRed Side Team: rrq hoshi\n  - Red Picks : Barats, Alpha, Faramis, Bruno, Mathilda\n  - Red Bans  : Fanny, Chou, Suyou, Ruby, Aurora\nResult: RED Side Victory (rrq hoshi won)\nKey Observation: rrq hoshi won on RED side executing the draft [Barats, Alpha, Faramis, Bruno, Mathilda].\n\n--- [DOCUMENT: match_ev_match-mpl-id-s14-r2m2-g3 | TITLE: Match Evidence: match-mpl-id-s14-r2m2-g3 (BLUE Win)] ---\nCompetitive Tournament Match Evidence: match-mpl-id-s14-r2m2-g3\nTournament: MPL Indonesia Season 14 (Playoffs) | Format: BO5 (Game 3)\nDate: 2024-10-24 | Patch: 1.9.20\nDuration: 21:31 (1291 seconds)\nBlue Side Team: rrq hoshi\n  - Blue Picks: Barats, Alpha, Faramis, Irithel, Mathilda\n  - Blue Bans : Helcurt, Hylos, Phoveus, Natan, Harith\nRed Side Team: geek fam id\n  - Red Picks : Khaleed, Nolan, Valentina, Beatrix, Chou\n  - Red Bans  : Zhuxin, Suyou, Chip, Bruno, Arlott\nResult: BLUE Side Victory (rrq hoshi won)\nKey Observation: rrq hoshi won on BLUE side executing the draft [Barats, Alpha, Faramis, Irithel, Mathilda].\n\n--- [DOCUMENT: match_ev_match-mpl-id-s14-r2m2-g4 | TITLE: Match Evidence: match-mpl-id-s14-r2m2-g4 (BLUE Win)] ---\nCompetitive Tournament Match Evidence: match-mpl-id-s14-r2m2-g4\nTournament: MPL Indonesia Season 14 (Playoffs) | Format: BO5 (Game 4)\nDate: 2024-10-24 | Patch: 1.9.20\nDuration: 14:33 (873 seconds)\nBlue Side Team: rrq hoshi\n  - Blue Picks: Barats, Alpha, Faramis, Irithel, Mathilda\n  - Blue Bans : Helcurt, Phoveus, Hylos, Natan, Harith\nRed Side Team: geek fam id\n  - Red Picks : Edith, Nolan, Luo Yi, Beatrix, Chou\n  - Red Bans  : Zhuxin, Suyou, Chip, Bruno, Arlott\nResult: BLUE Side Victory (rrq hoshi won)\nKey Observation: rrq hoshi won on BLUE side executing the draft [Barats, Alpha, Faramis, Irithel, Mathilda].\n\n\nPlease provide structured coaching advice comprising:\n1. Direct Answer\n2. Tactical Reasoning & Laning/Draft Mechanics\n3. Recommended In-Game Actions\n4. Supporting Evidence References\n5. Strategic Caveats"
+      },
+      {
+        "role": "assistant",
+        "content": "[GROUNDED COACHING TARGET]\nEvidence Attribution: match_ev_match-mpl-id-s14-r3m1-g4; match_ev_match-mpl-id-s14-r2m2-g3; match_ev_match-mpl-id-s14-r2m2-g4\nTarget Patch: 1.9.20\nEvaluation Date: 2024-10-27\nStrategic Recommendation: Adhere strictly to Patch 1.9.20 meta dynamics as evidenced in retrieved documents."
+      }
+    ],
+    "metadata": {
+      "source": "mlbb_dynamic_dataset",
+      "evaluation_phase": "E07_Kaggle",
+      "num_evidence_documents": 3,
+      "split": "validation"
+    }
+  },
+  {
+    "id": "E06C-Q03-04",
+    "query": "Laning trade petinju Paquito shield combo vs tendangan Chou di EXP lane patch 2.1.88",
+    "category": "Lane Matchup",
+    "sub_experiment": "E06-C_Terminology_Drift",
+    "target_patch": "2.1.88",
+    "query_date": "2026-08-20",
+    "instruction": "Provide actionable, patch-accurate MLBB coaching advice using only the supplied evidence context. Follow target patch and date constraints.",
+    "evidence_ids": [
+      "drift_h103_paquito",
+      "drift_h026_chou",
+      "hero_kb_h103"
+    ],
+    "context": [
+      {
+        "document_id": "drift_h103_paquito",
+        "rank": 1,
+        "score": 0.9163,
+        "source": "meta_drift.csv",
+        "date": "2026-08-20",
+        "patch": "2.1.88",
+        "source_type": "derived_drift_analytics",
+        "title": "Meta Drift Analysis: Paquito (S (Unchanged))",
+        "text": "Meta Drift Report: Paquito (Role: Fighter, Lane: nan)\nChronological Transition: Patch 1.8.44 -> Patch 2.1.88\nTier Evolution: S (Unchanged)\nContest Rate Shift: +59.31% (Pick Shift: +27.85%, Ban Shift: +31.46%)\nObserved Win Rate Shift: -10.87%\nDrift Magnitude Score: 26.98/100 | Classification: META_SURGE\nCoaching Implication: Paquito experienced a Meta Surge. Priority in draft planning should be adjusted accordingly.\n"
+      },
+      {
+        "document_id": "drift_h026_chou",
+        "rank": 2,
+        "score": 0.8708,
+        "source": "meta_drift.csv",
+        "date": "2026-08-20",
+        "patch": "2.1.88",
+        "source_type": "derived_drift_analytics",
+        "title": "Meta Drift Analysis: Chou (C (Unchanged))",
+        "text": "Meta Drift Report: Chou (Role: Fighter, Lane: Roam)\nChronological Transition: Patch 1.8.44 -> Patch 2.1.88\nTier Evolution: C (Unchanged)\nContest Rate Shift: +9.47% (Pick Shift: +1.23%, Ban Shift: +8.25%)\nObserved Win Rate Shift: +0.00%\nDrift Magnitude Score: 3.79/100 | Classification: STABLE\nCoaching Implication: Chou experienced a Stable. Priority in draft planning should be adjusted accordingly.\n"
+      },
+      {
+        "document_id": "hero_kb_h103",
+        "rank": 3,
+        "score": 0.7776,
+        "source": "hero_meta.csv",
+        "date": "2026-08-20",
+        "patch": "2.1.88",
+        "source_type": "structured_feature_store",
+        "title": "Hero Knowledge Profile: Paquito",
+        "text": "Hero: Paquito (ID: h103)\nPrimary Role: Fighter | Secondary: Assassin\nRecommended Lane: nan\nDamage Type: physical | Resource: none\nSpecialties: Chase, Damage\nBase Attributes (Lvl 1): HP=2798 (+190.0/lvl), Phys Atk=121 (+10.07/lvl), Phys Def=22, Magic Def=15, Move Speed=260\nCurrent Meta Tier: Tier S\nPro Tournament Stats: Win Rate=0.6667, Contest Rate=0.3509, Category=MEDIUM_CONTEST\nKey Counters: Beatrix (100.0%); Gloo (100.0%); Joy (100.0%)\nKey Synergies: Valentina (50.0%); Fredrinn (75.0%); Novaria (100.0%); Arlott (100.0%)\n"
+      }
+    ],
+    "static_context": [
+      {
+        "document_id": "patch_1.8.30_010_minsitthar",
+        "rank": 1,
+        "score": 12.278,
+        "source": "mlbb_api/patches/1.8.30",
+        "date": "2023-11-07",
+        "patch": "1.8.30",
+        "source_type": "official_patch_notes",
+        "title": "Patch 1.8.30 - Minsitthar (ADJUSTMENT)",
+        "text": "Patch 1.8.30 Balance Adjustment for HERO: Minsitthar\nRelease Date: 2023-11-07 | Season: 30\nAdjustment Type: ADJUSTMENT\nDeveloper Rationale / Summary: We want Minsitthar to connect his Spear of Glory to following attacks more consistently. For example, use Spear of Glory + Ultimate as a great control combo; or use Spear of Glory + Shield Assault as a quick stun combo. (Enemy heroes can easily escape after being caught by Spear of Glory.)\nStat & Skill Detail Changes: Skill 1 - Spear of Glory New Effect: Minsitthar can cast other skills while retracting the spear.\n"
+      },
+      {
+        "document_id": "drift_h103_paquito",
+        "rank": 2,
+        "score": 10.6541,
+        "source": "meta_drift.csv",
+        "date": "2026-08-20",
+        "patch": "2.1.88",
+        "source_type": "derived_drift_analytics",
+        "title": "Meta Drift Analysis: Paquito (S (Unchanged))",
+        "text": "Meta Drift Report: Paquito (Role: Fighter, Lane: nan)\nChronological Transition: Patch 1.8.44 -> Patch 2.1.88\nTier Evolution: S (Unchanged)\nContest Rate Shift: +59.31% (Pick Shift: +27.85%, Ban Shift: +31.46%)\nObserved Win Rate Shift: -10.87%\nDrift Magnitude Score: 26.98/100 | Classification: META_SURGE\nCoaching Implication: Paquito experienced a Meta Surge. Priority in draft planning should be adjusted accordingly.\n"
+      },
+      {
+        "document_id": "drift_h026_chou",
+        "rank": 3,
+        "score": 9.2765,
+        "source": "meta_drift.csv",
+        "date": "2026-08-20",
+        "patch": "2.1.88",
+        "source_type": "derived_drift_analytics",
+        "title": "Meta Drift Analysis: Chou (C (Unchanged))",
+        "text": "Meta Drift Report: Chou (Role: Fighter, Lane: Roam)\nChronological Transition: Patch 1.8.44 -> Patch 2.1.88\nTier Evolution: C (Unchanged)\nContest Rate Shift: +9.47% (Pick Shift: +1.23%, Ban Shift: +8.25%)\nObserved Win Rate Shift: +0.00%\nDrift Magnitude Score: 3.79/100 | Classification: STABLE\nCoaching Implication: Chou experienced a Stable. Priority in draft planning should be adjusted accordingly.\n"
+      }
+    ],
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are an expert Mobile Legends: Bang Bang (MLBB) AI Coaching Assistant.\nYour primary objective is to deliver accurate, strategic, and grounded gameplay advice strictly consistent with the designated patch version and decision date.\n\nMandatory Rules:\n1. Grounding: Answer using ONLY the supplied evidence documents. Never fabricate mechanics or statistics.\n2. Temporal Integrity: Respect the target query date. Never refer to future events, subsequent hero revamps, or post-date meta shifts.\n3. Patch Congruence: Adhere strictly to the designated target patch. Prioritize game attributes, skill scaling, and tournament drafting strategies relevant to that patch.\n4. Actionability: Provide clear, actionable recommendations for draft priority, lane matchups, itemization, or teamfight execution.\n5. Evidence Attribution: Reference supporting document IDs when justifying strategic decisions.\n6. Uncertainty: If the supplied evidence is insufficient or ambiguous, explicitly acknowledge the limitation."
+      },
+      {
+        "role": "user",
+        "content": "Target Patch: 2.1.88\nDecision Date: 2026-08-20\nQuery Category: Lane Matchup\n\nUser Query:\nLaning trade petinju Paquito shield combo vs tendangan Chou di EXP lane patch 2.1.88\n\nRetrieved Evidence Context:\n--- [DOCUMENT: drift_h103_paquito | TITLE: Meta Drift Analysis: Paquito (S (Unchanged))] ---\nMeta Drift Report: Paquito (Role: Fighter, Lane: nan)\nChronological Transition: Patch 1.8.44 -> Patch 2.1.88\nTier Evolution: S (Unchanged)\nContest Rate Shift: +59.31% (Pick Shift: +27.85%, Ban Shift: +31.46%)\nObserved Win Rate Shift: -10.87%\nDrift Magnitude Score: 26.98/100 | Classification: META_SURGE\nCoaching Implication: Paquito experienced a Meta Surge. Priority in draft planning should be adjusted accordingly.\n\n--- [DOCUMENT: drift_h026_chou | TITLE: Meta Drift Analysis: Chou (C (Unchanged))] ---\nMeta Drift Report: Chou (Role: Fighter, Lane: Roam)\nChronological Transition: Patch 1.8.44 -> Patch 2.1.88\nTier Evolution: C (Unchanged)\nContest Rate Shift: +9.47% (Pick Shift: +1.23%, Ban Shift: +8.25%)\nObserved Win Rate Shift: +0.00%\nDrift Magnitude Score: 3.79/100 | Classification: STABLE\nCoaching Implication: Chou experienced a Stable. Priority in draft planning should be adjusted accordingly.\n\n--- [DOCUMENT: hero_kb_h103 | TITLE: Hero Knowledge Profile: Paquito] ---\nHero: Paquito (ID: h103)\nPrimary Role: Fighter | Secondary: Assassin\nRecommended Lane: nan\nDamage Type: physical | Resource: none\nSpecialties: Chase, Damage\nBase Attributes (Lvl 1): HP=2798 (+190.0/lvl), Phys Atk=121 (+10.07/lvl), Phys Def=22, Magic Def=15, Move Speed=260\nCurrent Meta Tier: Tier S\nPro Tournament Stats: Win Rate=0.6667, Contest Rate=0.3509, Category=MEDIUM_CONTEST\nKey Counters: Beatrix (100.0%); Gloo (100.0%); Joy (100.0%)\nKey Synergies: Valentina (50.0%); Fredrinn (75.0%); Novaria (100.0%); Arlott (100.0%)\n\n\nPlease provide structured coaching advice comprising:\n1. Direct Answer\n2. Tactical Reasoning & Laning/Draft Mechanics\n3. Recommended In-Game Actions\n4. Supporting Evidence References\n5. Strategic Caveats"
+      },
+      {
+        "role": "assistant",
+        "content": "[GROUNDED COACHING TARGET]\nEvidence Attribution: drift_h103_paquito; drift_h026_chou; hero_kb_h103\nTarget Patch: 2.1.88\nEvaluation Date: 2026-08-20\nStrategic Recommendation: Adhere strictly to Patch 2.1.88 meta dynamics as evidenced in retrieved documents."
+      }
+    ],
+    "metadata": {
+      "source": "mlbb_dynamic_dataset",
+      "evaluation_phase": "E07_Kaggle",
+      "num_evidence_documents": 3,
+      "split": "validation"
+    }
+  },
+  {
+    "id": "E06C-Q05-04",
+    "query": "Penyesuaian efek lambat tembakan jarak jauh Novaria di update Patch 2.1.95",
+    "category": "Patch Adaptation",
+    "sub_experiment": "E06-C_Terminology_Drift",
+    "target_patch": "2.1.95",
+    "query_date": "2026-08-20",
+    "instruction": "Provide actionable, patch-accurate MLBB coaching advice using only the supplied evidence context. Follow target patch and date constraints.",
+    "evidence_ids": [
+      "patch_2.1.95_147_novaria",
+      "patch_2.1.95_146_gord",
+      "patch_2.1.95_145_kaja"
+    ],
+    "context": [
+      {
+        "document_id": "patch_2.1.95_147_novaria",
+        "rank": 1,
+        "score": 0.9265,
+        "source": "mlbb_api/patches/2.1.95",
+        "date": "2026-08-04",
+        "patch": "2.1.95",
+        "source_type": "official_patch_notes",
+        "title": "Patch 2.1.95 - Novaria (BUFF)",
+        "text": "Patch 2.1.95 Balance Adjustment for HERO: Novaria\nRelease Date: 2026-08-04 | Season: 35\nAdjustment Type: BUFF\nDeveloper Rationale / Summary: We've noticed that Novaria's Skill 2 had too large a gap between average and high-level performance. To address this, we've made it easier to use effectively without lowering its high-end potential.\nStat & Skill Detail Changes: Skill 2 - Astral Recall {{TextID|buff\n"
+      },
+      {
+        "document_id": "patch_2.1.95_146_gord",
+        "rank": 2,
+        "score": 0.7675,
+        "source": "mlbb_api/patches/2.1.95",
+        "date": "2026-08-04",
+        "patch": "2.1.95",
+        "source_type": "official_patch_notes",
+        "title": "Patch 2.1.95 - Gord (NERF)",
+        "text": "Patch 2.1.95 Balance Adjustment for HERO: Gord\nRelease Date: 2026-08-04 | Season: 35\nAdjustment Type: NERF\nDeveloper Rationale / Summary: Slightly reduced his early-to-mid-game damage output.\nStat & Skill Detail Changes: Passive - Mystic Favor {{TextID|nerf\n"
+      },
+      {
+        "document_id": "patch_2.1.95_145_kaja",
+        "rank": 3,
+        "score": 0.7534,
+        "source": "mlbb_api/patches/2.1.95",
+        "date": "2026-08-04",
+        "patch": "2.1.95",
+        "source_type": "official_patch_notes",
+        "title": "Patch 2.1.95 - Kaja (REVAMP)",
+        "text": "Patch 2.1.95 Balance Adjustment for HERO: Kaja\nRelease Date: 2026-08-04 | Season: 35\nAdjustment Type: REVAMP\nDeveloper Rationale / Summary: Hero Feature: A highly mobile control Support who masters Primal Lightning to soar freely across the battlefield.\nStat & Skill Detail Changes: Passive - {{ai|Kaja|Wings of Lightning\n"
+      }
+    ],
+    "static_context": [
+      {
+        "document_id": "patch_2.1.95_147_novaria",
+        "rank": 1,
+        "score": 15.5548,
+        "source": "mlbb_api/patches/2.1.95",
+        "date": "2026-08-04",
+        "patch": "2.1.95",
+        "source_type": "official_patch_notes",
+        "title": "Patch 2.1.95 - Novaria (BUFF)",
+        "text": "Patch 2.1.95 Balance Adjustment for HERO: Novaria\nRelease Date: 2026-08-04 | Season: 35\nAdjustment Type: BUFF\nDeveloper Rationale / Summary: We've noticed that Novaria's Skill 2 had too large a gap between average and high-level performance. To address this, we've made it easier to use effectively without lowering its high-end potential.\nStat & Skill Detail Changes: Skill 2 - Astral Recall {{TextID|buff\n"
+      },
+      {
+        "document_id": "patch_2.1.95_146_gord",
+        "rank": 2,
+        "score": 9.3735,
+        "source": "mlbb_api/patches/2.1.95",
+        "date": "2026-08-04",
+        "patch": "2.1.95",
+        "source_type": "official_patch_notes",
+        "title": "Patch 2.1.95 - Gord (NERF)",
+        "text": "Patch 2.1.95 Balance Adjustment for HERO: Gord\nRelease Date: 2026-08-04 | Season: 35\nAdjustment Type: NERF\nDeveloper Rationale / Summary: Slightly reduced his early-to-mid-game damage output.\nStat & Skill Detail Changes: Passive - Mystic Favor {{TextID|nerf\n"
+      },
+      {
+        "document_id": "patch_2.1.95_145_kaja",
+        "rank": 3,
+        "score": 8.8237,
+        "source": "mlbb_api/patches/2.1.95",
+        "date": "2026-08-04",
+        "patch": "2.1.95",
+        "source_type": "official_patch_notes",
+        "title": "Patch 2.1.95 - Kaja (REVAMP)",
+        "text": "Patch 2.1.95 Balance Adjustment for HERO: Kaja\nRelease Date: 2026-08-04 | Season: 35\nAdjustment Type: REVAMP\nDeveloper Rationale / Summary: Hero Feature: A highly mobile control Support who masters Primal Lightning to soar freely across the battlefield.\nStat & Skill Detail Changes: Passive - {{ai|Kaja|Wings of Lightning\n"
+      }
+    ],
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are an expert Mobile Legends: Bang Bang (MLBB) AI Coaching Assistant.\nYour primary objective is to deliver accurate, strategic, and grounded gameplay advice strictly consistent with the designated patch version and decision date.\n\nMandatory Rules:\n1. Grounding: Answer using ONLY the supplied evidence documents. Never fabricate mechanics or statistics.\n2. Temporal Integrity: Respect the target query date. Never refer to future events, subsequent hero revamps, or post-date meta shifts.\n3. Patch Congruence: Adhere strictly to the designated target patch. Prioritize game attributes, skill scaling, and tournament drafting strategies relevant to that patch.\n4. Actionability: Provide clear, actionable recommendations for draft priority, lane matchups, itemization, or teamfight execution.\n5. Evidence Attribution: Reference supporting document IDs when justifying strategic decisions.\n6. Uncertainty: If the supplied evidence is insufficient or ambiguous, explicitly acknowledge the limitation."
+      },
+      {
+        "role": "user",
+        "content": "Target Patch: 2.1.95\nDecision Date: 2026-08-20\nQuery Category: Patch Adaptation\n\nUser Query:\nPenyesuaian efek lambat tembakan jarak jauh Novaria di update Patch 2.1.95\n\nRetrieved Evidence Context:\n--- [DOCUMENT: patch_2.1.95_147_novaria | TITLE: Patch 2.1.95 - Novaria (BUFF)] ---\nPatch 2.1.95 Balance Adjustment for HERO: Novaria\nRelease Date: 2026-08-04 | Season: 35\nAdjustment Type: BUFF\nDeveloper Rationale / Summary: We've noticed that Novaria's Skill 2 had too large a gap between average and high-level performance. To address this, we've made it easier to use effectively without lowering its high-end potential.\nStat & Skill Detail Changes: Skill 2 - Astral Recall {{TextID|buff\n\n--- [DOCUMENT: patch_2.1.95_146_gord | TITLE: Patch 2.1.95 - Gord (NERF)] ---\nPatch 2.1.95 Balance Adjustment for HERO: Gord\nRelease Date: 2026-08-04 | Season: 35\nAdjustment Type: NERF\nDeveloper Rationale / Summary: Slightly reduced his early-to-mid-game damage output.\nStat & Skill Detail Changes: Passive - Mystic Favor {{TextID|nerf\n\n--- [DOCUMENT: patch_2.1.95_145_kaja | TITLE: Patch 2.1.95 - Kaja (REVAMP)] ---\nPatch 2.1.95 Balance Adjustment for HERO: Kaja\nRelease Date: 2026-08-04 | Season: 35\nAdjustment Type: REVAMP\nDeveloper Rationale / Summary: Hero Feature: A highly mobile control Support who masters Primal Lightning to soar freely across the battlefield.\nStat & Skill Detail Changes: Passive - {{ai|Kaja|Wings of Lightning\n\n\nPlease provide structured coaching advice comprising:\n1. Direct Answer\n2. Tactical Reasoning & Laning/Draft Mechanics\n3. Recommended In-Game Actions\n4. Supporting Evidence References\n5. Strategic Caveats"
+      },
+      {
+        "role": "assistant",
+        "content": "[GROUNDED COACHING TARGET]\nEvidence Attribution: patch_2.1.95_147_novaria; patch_2.1.95_146_gord; patch_2.1.95_145_kaja\nTarget Patch: 2.1.95\nEvaluation Date: 2026-08-20\nStrategic Recommendation: Adhere strictly to Patch 2.1.95 meta dynamics as evidenced in retrieved documents."
+      }
+    ],
+    "metadata": {
+      "source": "mlbb_dynamic_dataset",
+      "evaluation_phase": "E07_Kaggle",
+      "num_evidence_documents": 3,
+      "split": "validation"
+    }
+  },
+  {
+    "id": "E06C-Q03-02",
+    "query": "Trade pukulan basic attack burst Brody vs senjata Beatrix di laning phase M4",
+    "category": "Lane Matchup",
+    "sub_experiment": "E06-C_Terminology_Drift",
+    "target_patch": "1.7.44",
+    "query_date": "2023-01-12",
+    "instruction": "Provide actionable, patch-accurate MLBB coaching advice using only the supplied evidence context. Follow target patch and date constraints.",
+    "evidence_ids": [
+      "match_ev_match-m4-world-championship-r2m8-g2",
+      "match_ev_match-m4-world-championship-r1m2-g2",
+      "match_ev_match-m4-world-championship-r2m2-g5"
+    ],
+    "context": [
+      {
+        "document_id": "match_ev_match-m4-world-championship-r2m8-g2",
+        "rank": 1,
+        "score": 0.985,
+        "source": "matches_extended.csv",
+        "date": "2023-01-10",
+        "patch": "1.7.44",
+        "source_type": "esports_match_record",
+        "title": "Match Evidence: match-m4-world-championship-r2m8-g2 (BLUE Win)",
+        "text": "Competitive Tournament Match Evidence: match-m4-world-championship-r2m8-g2\nTournament: M4 World Championship (Knockout Stage) | Format: BO3 (Game 2)\nDate: 2023-01-10 | Patch: 1.7.44\nDuration: 22:26 (1346 seconds)\nBlue Side Team: RRQ Akira\n  - Blue Picks: Lapu-Lapu, Joy, Yve, Brody, Chou\n  - Blue Bans : Fanny, Franco, Kaja, Mathilda, Beatrix\nRed Side Team: Occupy Thrones\n  - Red Picks : Fredrinn, Hayabusa, Valentina, Lunox, Hilda\n  - Red Bans  : Karrie, Gloo, Wanwan, Benedetta, Claude\nResult: BLUE Side Victory (RRQ Akira won)\nKey Observation: RRQ Akira won on BLUE side executing the draft [Lapu-Lapu, Joy, Yve, Brody, Chou].\n"
+      },
+      {
+        "document_id": "match_ev_match-m4-world-championship-r1m2-g2",
+        "rank": 2,
+        "score": 0.981,
+        "source": "matches_extended.csv",
+        "date": "2023-01-09",
+        "patch": "1.7.44",
+        "source_type": "esports_match_record",
+        "title": "Match Evidence: match-m4-world-championship-r1m2-g2 (RED Win)",
+        "text": "Competitive Tournament Match Evidence: match-m4-world-championship-r1m2-g2\nTournament: M4 World Championship (Knockout Stage) | Format: BO3 (Game 2)\nDate: 2023-01-09 | Patch: 1.7.44\nDuration: 11:32 (692 seconds)\nBlue Side Team: MDH Esports\n  - Blue Picks: Benedetta, Aamon, Faramis, Karrie, Khufra\n  - Blue Bans : Grock, Hilda, Yve, Beatrix, Martis\nRed Side Team: Incendio Supremacy\n  - Red Picks : Gloo, Leomord, Pharsa, Brody, Kaja\n  - Red Bans  : Wanwan, Fanny, Joy, Lapu-Lapu, Hayabusa\nResult: RED Side Victory (Incendio Supremacy won)\nKey Observation: Incendio Supremacy won on RED side executing the draft [Gloo, Leomord, Pharsa, Brody, Kaja].\n"
+      },
+      {
+        "document_id": "match_ev_match-m4-world-championship-r2m2-g5",
+        "rank": 3,
+        "score": 0.98,
+        "source": "matches_extended.csv",
+        "date": "2023-01-07",
+        "patch": "1.7.44",
+        "source_type": "esports_match_record",
+        "title": "Match Evidence: match-m4-world-championship-r2m2-g5 (BLUE Win)",
+        "text": "Competitive Tournament Match Evidence: match-m4-world-championship-r2m2-g5\nTournament: M4 World Championship (Knockout Stage) | Format: BO5 (Game 5)\nDate: 2023-01-07 | Patch: 1.7.44\nDuration: 10:56 (656 seconds)\nBlue Side Team: ECHO\n  - Blue Picks: Yz, Fredrinn, Yve, Brody, Kaja\n  - Blue Bans : Joy, Gloo, Claude, Valentina, Harith\nRed Side Team: team haq\n  - Red Picks : Chou, Ling, Xavier, Beatrix, Hilda\n  - Red Bans  : Wanwan, Grock, Karrie, Martis, Khufra\nResult: BLUE Side Victory (ECHO won)\nKey Observation: ECHO won on BLUE side executing the draft [Yz, Fredrinn, Yve, Brody, Kaja].\n"
+      }
+    ],
+    "static_context": [
+      {
+        "document_id": "patch_1.8.30_002_argus",
+        "rank": 1,
+        "score": 15.1506,
+        "source": "mlbb_api/patches/1.8.30",
+        "date": "2023-11-07",
+        "patch": "1.8.30",
+        "source_type": "official_patch_notes",
+        "title": "Patch 1.8.30 - Argus (ADJUSTMENT)",
+        "text": "Patch 1.8.30 Balance Adjustment for HERO: Argus\nRelease Date: 2023-11-07 | Season: 30\nAdjustment Type: ADJUSTMENT\nDeveloper Rationale / Summary: Experimental Adjustments: Argus's current gameplay is a bit too bland. His Ultimate seems to be both offensive and defensive, but in fact, it's difficult to achieve the desired effect. The Curse Damage of Meteoric Sword constitutes a lot of his strength, but it doesn't match his style of spamming Basic Attack. So we decided to redesign Argus's skill set and combat experience. As well as his early to mid game laning ability.\nStat & Skill Detail Changes: Passive - Warmonger HP Regen: 65 + 40% Total Physical Attack → 200 + 10% Total Physical Attack Extra Physical Damage: 155 + 100% Total Physical Attack → 200 + 100% Total Physical Attac\n"
+      },
+      {
+        "document_id": "patch_1.8.30_034_weakness_finder",
+        "rank": 2,
+        "score": 14.4746,
+        "source": "mlbb_api/patches/1.8.30",
+        "date": "2023-11-07",
+        "patch": "1.8.30",
+        "source_type": "official_patch_notes",
+        "title": "Patch 1.8.30 - Weakness Finder (ADJUSTMENT)",
+        "text": "Patch 1.8.30 Balance Adjustment for EQUIPMENT: Weakness Finder\nRelease Date: 2023-11-07 | Season: 30\nAdjustment Type: ADJUSTMENT\nDeveloper Rationale / Summary: nan\nStat & Skill Detail Changes: Basic Attacks slow enemies' Movement Speed by 90% and Attack Speed by 50% for 0.5s Cooldown: 10s. Every Basic Attack reduces it by 1s, down to 3s\n"
+      },
+      {
+        "document_id": "match_ev_match-m4-world-championship-r2m2-g5",
+        "rank": 3,
+        "score": 12.3615,
+        "source": "matches_extended.csv",
+        "date": "2023-01-07",
+        "patch": "1.7.44",
+        "source_type": "esports_match_record",
+        "title": "Match Evidence: match-m4-world-championship-r2m2-g5 (BLUE Win)",
+        "text": "Competitive Tournament Match Evidence: match-m4-world-championship-r2m2-g5\nTournament: M4 World Championship (Knockout Stage) | Format: BO5 (Game 5)\nDate: 2023-01-07 | Patch: 1.7.44\nDuration: 10:56 (656 seconds)\nBlue Side Team: ECHO\n  - Blue Picks: Yz, Fredrinn, Yve, Brody, Kaja\n  - Blue Bans : Joy, Gloo, Claude, Valentina, Harith\nRed Side Team: team haq\n  - Red Picks : Chou, Ling, Xavier, Beatrix, Hilda\n  - Red Bans  : Wanwan, Grock, Karrie, Martis, Khufra\nResult: BLUE Side Victory (ECHO won)\nKey Observation: ECHO won on BLUE side executing the draft [Yz, Fredrinn, Yve, Brody, Kaja].\n"
+      }
+    ],
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are an expert Mobile Legends: Bang Bang (MLBB) AI Coaching Assistant.\nYour primary objective is to deliver accurate, strategic, and grounded gameplay advice strictly consistent with the designated patch version and decision date.\n\nMandatory Rules:\n1. Grounding: Answer using ONLY the supplied evidence documents. Never fabricate mechanics or statistics.\n2. Temporal Integrity: Respect the target query date. Never refer to future events, subsequent hero revamps, or post-date meta shifts.\n3. Patch Congruence: Adhere strictly to the designated target patch. Prioritize game attributes, skill scaling, and tournament drafting strategies relevant to that patch.\n4. Actionability: Provide clear, actionable recommendations for draft priority, lane matchups, itemization, or teamfight execution.\n5. Evidence Attribution: Reference supporting document IDs when justifying strategic decisions.\n6. Uncertainty: If the supplied evidence is insufficient or ambiguous, explicitly acknowledge the limitation."
+      },
+      {
+        "role": "user",
+        "content": "Target Patch: 1.7.44\nDecision Date: 2023-01-12\nQuery Category: Lane Matchup\n\nUser Query:\nTrade pukulan basic attack burst Brody vs senjata Beatrix di laning phase M4\n\nRetrieved Evidence Context:\n--- [DOCUMENT: match_ev_match-m4-world-championship-r2m8-g2 | TITLE: Match Evidence: match-m4-world-championship-r2m8-g2 (BLUE Win)] ---\nCompetitive Tournament Match Evidence: match-m4-world-championship-r2m8-g2\nTournament: M4 World Championship (Knockout Stage) | Format: BO3 (Game 2)\nDate: 2023-01-10 | Patch: 1.7.44\nDuration: 22:26 (1346 seconds)\nBlue Side Team: RRQ Akira\n  - Blue Picks: Lapu-Lapu, Joy, Yve, Brody, Chou\n  - Blue Bans : Fanny, Franco, Kaja, Mathilda, Beatrix\nRed Side Team: Occupy Thrones\n  - Red Picks : Fredrinn, Hayabusa, Valentina, Lunox, Hilda\n  - Red Bans  : Karrie, Gloo, Wanwan, Benedetta, Claude\nResult: BLUE Side Victory (RRQ Akira won)\nKey Observation: RRQ Akira won on BLUE side executing the draft [Lapu-Lapu, Joy, Yve, Brody, Chou].\n\n--- [DOCUMENT: match_ev_match-m4-world-championship-r1m2-g2 | TITLE: Match Evidence: match-m4-world-championship-r1m2-g2 (RED Win)] ---\nCompetitive Tournament Match Evidence: match-m4-world-championship-r1m2-g2\nTournament: M4 World Championship (Knockout Stage) | Format: BO3 (Game 2)\nDate: 2023-01-09 | Patch: 1.7.44\nDuration: 11:32 (692 seconds)\nBlue Side Team: MDH Esports\n  - Blue Picks: Benedetta, Aamon, Faramis, Karrie, Khufra\n  - Blue Bans : Grock, Hilda, Yve, Beatrix, Martis\nRed Side Team: Incendio Supremacy\n  - Red Picks : Gloo, Leomord, Pharsa, Brody, Kaja\n  - Red Bans  : Wanwan, Fanny, Joy, Lapu-Lapu, Hayabusa\nResult: RED Side Victory (Incendio Supremacy won)\nKey Observation: Incendio Supremacy won on RED side executing the draft [Gloo, Leomord, Pharsa, Brody, Kaja].\n\n--- [DOCUMENT: match_ev_match-m4-world-championship-r2m2-g5 | TITLE: Match Evidence: match-m4-world-championship-r2m2-g5 (BLUE Win)] ---\nCompetitive Tournament Match Evidence: match-m4-world-championship-r2m2-g5\nTournament: M4 World Championship (Knockout Stage) | Format: BO5 (Game 5)\nDate: 2023-01-07 | Patch: 1.7.44\nDuration: 10:56 (656 seconds)\nBlue Side Team: ECHO\n  - Blue Picks: Yz, Fredrinn, Yve, Brody, Kaja\n  - Blue Bans : Joy, Gloo, Claude, Valentina, Harith\nRed Side Team: team haq\n  - Red Picks : Chou, Ling, Xavier, Beatrix, Hilda\n  - Red Bans  : Wanwan, Grock, Karrie, Martis, Khufra\nResult: BLUE Side Victory (ECHO won)\nKey Observation: ECHO won on BLUE side executing the draft [Yz, Fredrinn, Yve, Brody, Kaja].\n\n\nPlease provide structured coaching advice comprising:\n1. Direct Answer\n2. Tactical Reasoning & Laning/Draft Mechanics\n3. Recommended In-Game Actions\n4. Supporting Evidence References\n5. Strategic Caveats"
+      },
+      {
+        "role": "assistant",
+        "content": "[GROUNDED COACHING TARGET]\nEvidence Attribution: match_ev_match-m4-world-championship-r2m8-g2; match_ev_match-m4-world-championship-r1m2-g2; match_ev_match-m4-world-championship-r2m2-g5\nTarget Patch: 1.7.44\nEvaluation Date: 2023-01-12\nStrategic Recommendation: Adhere strictly to Patch 1.7.44 meta dynamics as evidenced in retrieved documents."
+      }
+    ],
+    "metadata": {
+      "source": "mlbb_dynamic_dataset",
+      "evaluation_phase": "E07_Kaggle",
+      "num_evidence_documents": 3,
+      "split": "validation"
+    }
+  },
+  {
+    "id": "E06D-Q05-02",
+    "query": "Vexana Eternal Guard and Nana Molina Smooch balance adjustments in Patch 1.8.44",
+    "category": "Patch Adaptation",
+    "sub_experiment": "E06-D_Hard_Negative",
+    "target_patch": "1.8.44",
+    "query_date": "2023-12-25",
+    "instruction": "Provide actionable, patch-accurate MLBB coaching advice using only the supplied evidence context. Follow target patch and date constraints.",
+    "evidence_ids": [
+      "patch_1.8.44_042_nana",
+      "patch_1.8.44_041_vexana",
+      "patch_1.8.44_095_popol_and_kupa"
+    ],
+    "context": [
+      {
+        "document_id": "patch_1.8.44_042_nana",
+        "rank": 1,
+        "score": 0.965,
+        "source": "mlbb_api/patches/1.8.44",
+        "date": "2023-12-20",
+        "patch": "1.8.44",
+        "source_type": "official_patch_notes",
+        "title": "Patch 1.8.44 - Nana (ADJUSTMENT)",
+        "text": "Patch 1.8.44 Balance Adjustment for HERO: Nana\nRelease Date: 2023-12-20 | Season: 30\nAdjustment Type: ADJUSTMENT\nDeveloper Rationale / Summary: Nana adjusted in patch notes.\nStat & Skill Detail Changes: See official Liquipedia patch notes for full breakdown.\n"
+      },
+      {
+        "document_id": "patch_1.8.44_041_vexana",
+        "rank": 2,
+        "score": 0.8534,
+        "source": "mlbb_api/patches/1.8.44",
+        "date": "2023-12-20",
+        "patch": "1.8.44",
+        "source_type": "official_patch_notes",
+        "title": "Patch 1.8.44 - Vexana (ADJUSTMENT)",
+        "text": "Patch 1.8.44 Balance Adjustment for HERO: Vexana\nRelease Date: 2023-12-20 | Season: 30\nAdjustment Type: ADJUSTMENT\nDeveloper Rationale / Summary: Vexana adjusted in patch notes.\nStat & Skill Detail Changes: See official Liquipedia patch notes for full breakdown.\n"
+      },
+      {
+        "document_id": "patch_1.8.44_095_popol_and_kupa",
+        "rank": 3,
+        "score": 0.7395,
+        "source": "mlbb_api/patches/1.8.44",
+        "date": "2023-12-20",
+        "patch": "1.8.44",
+        "source_type": "official_patch_notes",
+        "title": "Patch 1.8.44 - Popol and Kupa (ADJUSTMENT)",
+        "text": "Patch 1.8.44 Balance Adjustment for HERO: Popol and Kupa\nRelease Date: 2023-12-20 | Season: 30\nAdjustment Type: ADJUSTMENT\nDeveloper Rationale / Summary: Popol and Kupa adjusted in patch notes.\nStat & Skill Detail Changes: See official Liquipedia patch notes for full breakdown.\n"
+      }
+    ],
+    "static_context": [
+      {
+        "document_id": "patch_1.8.44_042_nana",
+        "rank": 1,
+        "score": 24.2035,
+        "source": "mlbb_api/patches/1.8.44",
+        "date": "2023-12-20",
+        "patch": "1.8.44",
+        "source_type": "official_patch_notes",
+        "title": "Patch 1.8.44 - Nana (ADJUSTMENT)",
+        "text": "Patch 1.8.44 Balance Adjustment for HERO: Nana\nRelease Date: 2023-12-20 | Season: 30\nAdjustment Type: ADJUSTMENT\nDeveloper Rationale / Summary: Nana adjusted in patch notes.\nStat & Skill Detail Changes: See official Liquipedia patch notes for full breakdown.\n"
+      },
+      {
+        "document_id": "drift_h005_nana",
+        "rank": 2,
+        "score": 19.936,
+        "source": "meta_drift.csv",
+        "date": "2026-08-20",
+        "patch": "2.1.88",
+        "source_type": "derived_drift_analytics",
+        "title": "Meta Drift Analysis: Nana (C (Unchanged))",
+        "text": "Meta Drift Report: Nana (Role: Mage, Lane: Mid)\nChronological Transition: Patch 1.8.44 -> Patch 2.1.88\nTier Evolution: C (Unchanged)\nContest Rate Shift: +10.00% (Pick Shift: +5.00%, Ban Shift: +5.00%)\nObserved Win Rate Shift: +0.00%\nDrift Magnitude Score: 4.0/100 | Classification: MODERATE_SHIFT\nCoaching Implication: Nana experienced a Moderate Shift. Priority in draft planning should be adjusted accordingly.\n"
+      },
+      {
+        "document_id": "patch_1.8.44_041_vexana",
+        "rank": 3,
+        "score": 17.5047,
+        "source": "mlbb_api/patches/1.8.44",
+        "date": "2023-12-20",
+        "patch": "1.8.44",
+        "source_type": "official_patch_notes",
+        "title": "Patch 1.8.44 - Vexana (ADJUSTMENT)",
+        "text": "Patch 1.8.44 Balance Adjustment for HERO: Vexana\nRelease Date: 2023-12-20 | Season: 30\nAdjustment Type: ADJUSTMENT\nDeveloper Rationale / Summary: Vexana adjusted in patch notes.\nStat & Skill Detail Changes: See official Liquipedia patch notes for full breakdown.\n"
+      }
+    ],
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are an expert Mobile Legends: Bang Bang (MLBB) AI Coaching Assistant.\nYour primary objective is to deliver accurate, strategic, and grounded gameplay advice strictly consistent with the designated patch version and decision date.\n\nMandatory Rules:\n1. Grounding: Answer using ONLY the supplied evidence documents. Never fabricate mechanics or statistics.\n2. Temporal Integrity: Respect the target query date. Never refer to future events, subsequent hero revamps, or post-date meta shifts.\n3. Patch Congruence: Adhere strictly to the designated target patch. Prioritize game attributes, skill scaling, and tournament drafting strategies relevant to that patch.\n4. Actionability: Provide clear, actionable recommendations for draft priority, lane matchups, itemization, or teamfight execution.\n5. Evidence Attribution: Reference supporting document IDs when justifying strategic decisions.\n6. Uncertainty: If the supplied evidence is insufficient or ambiguous, explicitly acknowledge the limitation."
+      },
+      {
+        "role": "user",
+        "content": "Target Patch: 1.8.44\nDecision Date: 2023-12-25\nQuery Category: Patch Adaptation\n\nUser Query:\nVexana Eternal Guard and Nana Molina Smooch balance adjustments in Patch 1.8.44\n\nRetrieved Evidence Context:\n--- [DOCUMENT: patch_1.8.44_042_nana | TITLE: Patch 1.8.44 - Nana (ADJUSTMENT)] ---\nPatch 1.8.44 Balance Adjustment for HERO: Nana\nRelease Date: 2023-12-20 | Season: 30\nAdjustment Type: ADJUSTMENT\nDeveloper Rationale / Summary: Nana adjusted in patch notes.\nStat & Skill Detail Changes: See official Liquipedia patch notes for full breakdown.\n\n--- [DOCUMENT: patch_1.8.44_041_vexana | TITLE: Patch 1.8.44 - Vexana (ADJUSTMENT)] ---\nPatch 1.8.44 Balance Adjustment for HERO: Vexana\nRelease Date: 2023-12-20 | Season: 30\nAdjustment Type: ADJUSTMENT\nDeveloper Rationale / Summary: Vexana adjusted in patch notes.\nStat & Skill Detail Changes: See official Liquipedia patch notes for full breakdown.\n\n--- [DOCUMENT: patch_1.8.44_095_popol_and_kupa | TITLE: Patch 1.8.44 - Popol and Kupa (ADJUSTMENT)] ---\nPatch 1.8.44 Balance Adjustment for HERO: Popol and Kupa\nRelease Date: 2023-12-20 | Season: 30\nAdjustment Type: ADJUSTMENT\nDeveloper Rationale / Summary: Popol and Kupa adjusted in patch notes.\nStat & Skill Detail Changes: See official Liquipedia patch notes for full breakdown.\n\n\nPlease provide structured coaching advice comprising:\n1. Direct Answer\n2. Tactical Reasoning & Laning/Draft Mechanics\n3. Recommended In-Game Actions\n4. Supporting Evidence References\n5. Strategic Caveats"
+      },
+      {
+        "role": "assistant",
+        "content": "[GROUNDED COACHING TARGET]\nEvidence Attribution: patch_1.8.44_042_nana; patch_1.8.44_041_vexana; patch_1.8.44_095_popol_and_kupa\nTarget Patch: 1.8.44\nEvaluation Date: 2023-12-25\nStrategic Recommendation: Adhere strictly to Patch 1.8.44 meta dynamics as evidenced in retrieved documents."
+      }
+    ],
+    "metadata": {
+      "source": "mlbb_dynamic_dataset",
+      "evaluation_phase": "E07_Kaggle",
+      "num_evidence_documents": 3,
+      "split": "validation"
+    }
+  },
+  {
+    "id": "E06D-Q02-02",
+    "query": "Terizla and Baxia frontline sustain counter against Fredrinn in MPL ID S12 patch 1.8.20",
+    "category": "Counter Recommendation",
+    "sub_experiment": "E06-D_Hard_Negative",
+    "target_patch": "1.8.20",
+    "query_date": "2023-10-15",
+    "instruction": "Provide actionable, patch-accurate MLBB coaching advice using only the supplied evidence context. Follow target patch and date constraints.",
+    "evidence_ids": [
+      "match_ev_match-mpl-id-s12-r4m1-g2",
+      "match_ev_match-mpl-id-s12-r2m2-g2",
+      "match_ev_match-mpl-id-s12-r1m1-g4"
+    ],
+    "context": [
+      {
+        "document_id": "match_ev_match-mpl-id-s12-r4m1-g2",
+        "rank": 1,
+        "score": 1.0,
+        "source": "matches_extended.csv",
+        "date": "2023-10-15",
+        "patch": "1.8.20",
+        "source_type": "esports_match_record",
+        "title": "Match Evidence: match-mpl-id-s12-r4m1-g2 (RED Win)",
+        "text": "Competitive Tournament Match Evidence: match-mpl-id-s12-r4m1-g2\nTournament: MPL Indonesia Season 12 (Playoffs) | Format: BO7 (Game 2)\nDate: 2023-10-15 | Patch: 1.8.20\nDuration: 19:09 (1149 seconds)\nBlue Side Team: geek fam id\n  - Blue Picks: Paquito, Akai, Valentina, Claude, Ruby\n  - Blue Bans : Joy, Kadita, Mathilda, Novaria, Dyrroth\nRed Side Team: onic\n  - Red Picks : Terizla, Fredrinn, Gord, Irithel, Rafaela\n  - Red Bans  : Faramis, Baxia, Angela, Lapu-Lapu, Khaleed\nResult: RED Side Victory (onic won)\nKey Observation: onic won on RED side executing the draft [Terizla, Fredrinn, Gord, Irithel, Rafaela].\n"
+      },
+      {
+        "document_id": "match_ev_match-mpl-id-s12-r2m2-g2",
+        "rank": 2,
+        "score": 0.986,
+        "source": "matches_extended.csv",
+        "date": "2023-10-15",
+        "patch": "1.8.20",
+        "source_type": "esports_match_record",
+        "title": "Match Evidence: match-mpl-id-s12-r2m2-g2 (RED Win)",
+        "text": "Competitive Tournament Match Evidence: match-mpl-id-s12-r2m2-g2\nTournament: MPL Indonesia Season 12 (Playoffs) | Format: BO3 (Game 2)\nDate: 2023-10-15 | Patch: 1.8.20\nDuration: 11:26 (686 seconds)\nBlue Side Team: onic esports\n  - Blue Picks: Uranus, Fanny, Pharsa, Claude, Akai\n  - Blue Bans : Paquito, Mathilda, Valentina, Minotaur, Grock\nRed Side Team: Bigetron Alpha\n  - Red Picks : Terizla, Baxia, Novaria, Brody, Kaja\n  - Red Bans  : Kadita, Fredrinn, Angela, Lylia, Faramis\nResult: RED Side Victory (Bigetron Alpha won)\nKey Observation: Bigetron Alpha won on RED side executing the draft [Terizla, Baxia, Novaria, Brody, Kaja].\n"
+      },
+      {
+        "document_id": "match_ev_match-mpl-id-s12-r1m1-g4",
+        "rank": 3,
+        "score": 0.9839,
+        "source": "matches_extended.csv",
+        "date": "2023-10-15",
+        "patch": "1.8.20",
+        "source_type": "esports_match_record",
+        "title": "Match Evidence: match-mpl-id-s12-r1m1-g4 (RED Win)",
+        "text": "Competitive Tournament Match Evidence: match-mpl-id-s12-r1m1-g4\nTournament: MPL Indonesia Season 12 (Playoffs) | Format: BO5 (Game 4)\nDate: 2023-10-15 | Patch: 1.8.20\nDuration: 16:39 (999 seconds)\nBlue Side Team: dewa\n  - Blue Picks: X.Borg, Thamuz, Pharsa, Ixia, Kaja\n  - Blue Bans : Fanny, Angela, Mathilda, Lancelot, Edith\nRed Side Team: geek fam id\n  - Red Picks : Terizla, Akai, Valentina, Karrie, Ruby\n  - Red Bans  : Baxia, Fredrinn, Irithel, Brody, Uranus\nResult: RED Side Victory (geek fam id won)\nKey Observation: geek fam id won on RED side executing the draft [Terizla, Akai, Valentina, Karrie, Ruby].\n"
+      }
+    ],
+    "static_context": [
+      {
+        "document_id": "match_ev_match-mpl-id-s12-r4m1-g2",
+        "rank": 1,
+        "score": 17.5537,
+        "source": "matches_extended.csv",
+        "date": "2023-10-15",
+        "patch": "1.8.20",
+        "source_type": "esports_match_record",
+        "title": "Match Evidence: match-mpl-id-s12-r4m1-g2 (RED Win)",
+        "text": "Competitive Tournament Match Evidence: match-mpl-id-s12-r4m1-g2\nTournament: MPL Indonesia Season 12 (Playoffs) | Format: BO7 (Game 2)\nDate: 2023-10-15 | Patch: 1.8.20\nDuration: 19:09 (1149 seconds)\nBlue Side Team: geek fam id\n  - Blue Picks: Paquito, Akai, Valentina, Claude, Ruby\n  - Blue Bans : Joy, Kadita, Mathilda, Novaria, Dyrroth\nRed Side Team: onic\n  - Red Picks : Terizla, Fredrinn, Gord, Irithel, Rafaela\n  - Red Bans  : Faramis, Baxia, Angela, Lapu-Lapu, Khaleed\nResult: RED Side Victory (onic won)\nKey Observation: onic won on RED side executing the draft [Terizla, Fredrinn, Gord, Irithel, Rafaela].\n"
+      },
+      {
+        "document_id": "match_ev_match-mpl-id-s12-r2m2-g2",
+        "rank": 2,
+        "score": 16.9465,
+        "source": "matches_extended.csv",
+        "date": "2023-10-15",
+        "patch": "1.8.20",
+        "source_type": "esports_match_record",
+        "title": "Match Evidence: match-mpl-id-s12-r2m2-g2 (RED Win)",
+        "text": "Competitive Tournament Match Evidence: match-mpl-id-s12-r2m2-g2\nTournament: MPL Indonesia Season 12 (Playoffs) | Format: BO3 (Game 2)\nDate: 2023-10-15 | Patch: 1.8.20\nDuration: 11:26 (686 seconds)\nBlue Side Team: onic esports\n  - Blue Picks: Uranus, Fanny, Pharsa, Claude, Akai\n  - Blue Bans : Paquito, Mathilda, Valentina, Minotaur, Grock\nRed Side Team: Bigetron Alpha\n  - Red Picks : Terizla, Baxia, Novaria, Brody, Kaja\n  - Red Bans  : Kadita, Fredrinn, Angela, Lylia, Faramis\nResult: RED Side Victory (Bigetron Alpha won)\nKey Observation: Bigetron Alpha won on RED side executing the draft [Terizla, Baxia, Novaria, Brody, Kaja].\n"
+      },
+      {
+        "document_id": "match_ev_match-mpl-id-s12-r1m1-g4",
+        "rank": 3,
+        "score": 16.8563,
+        "source": "matches_extended.csv",
+        "date": "2023-10-15",
+        "patch": "1.8.20",
+        "source_type": "esports_match_record",
+        "title": "Match Evidence: match-mpl-id-s12-r1m1-g4 (RED Win)",
+        "text": "Competitive Tournament Match Evidence: match-mpl-id-s12-r1m1-g4\nTournament: MPL Indonesia Season 12 (Playoffs) | Format: BO5 (Game 4)\nDate: 2023-10-15 | Patch: 1.8.20\nDuration: 16:39 (999 seconds)\nBlue Side Team: dewa\n  - Blue Picks: X.Borg, Thamuz, Pharsa, Ixia, Kaja\n  - Blue Bans : Fanny, Angela, Mathilda, Lancelot, Edith\nRed Side Team: geek fam id\n  - Red Picks : Terizla, Akai, Valentina, Karrie, Ruby\n  - Red Bans  : Baxia, Fredrinn, Irithel, Brody, Uranus\nResult: RED Side Victory (geek fam id won)\nKey Observation: geek fam id won on RED side executing the draft [Terizla, Akai, Valentina, Karrie, Ruby].\n"
+      }
+    ],
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are an expert Mobile Legends: Bang Bang (MLBB) AI Coaching Assistant.\nYour primary objective is to deliver accurate, strategic, and grounded gameplay advice strictly consistent with the designated patch version and decision date.\n\nMandatory Rules:\n1. Grounding: Answer using ONLY the supplied evidence documents. Never fabricate mechanics or statistics.\n2. Temporal Integrity: Respect the target query date. Never refer to future events, subsequent hero revamps, or post-date meta shifts.\n3. Patch Congruence: Adhere strictly to the designated target patch. Prioritize game attributes, skill scaling, and tournament drafting strategies relevant to that patch.\n4. Actionability: Provide clear, actionable recommendations for draft priority, lane matchups, itemization, or teamfight execution.\n5. Evidence Attribution: Reference supporting document IDs when justifying strategic decisions.\n6. Uncertainty: If the supplied evidence is insufficient or ambiguous, explicitly acknowledge the limitation."
+      },
+      {
+        "role": "user",
+        "content": "Target Patch: 1.8.20\nDecision Date: 2023-10-15\nQuery Category: Counter Recommendation\n\nUser Query:\nTerizla and Baxia frontline sustain counter against Fredrinn in MPL ID S12 patch 1.8.20\n\nRetrieved Evidence Context:\n--- [DOCUMENT: match_ev_match-mpl-id-s12-r4m1-g2 | TITLE: Match Evidence: match-mpl-id-s12-r4m1-g2 (RED Win)] ---\nCompetitive Tournament Match Evidence: match-mpl-id-s12-r4m1-g2\nTournament: MPL Indonesia Season 12 (Playoffs) | Format: BO7 (Game 2)\nDate: 2023-10-15 | Patch: 1.8.20\nDuration: 19:09 (1149 seconds)\nBlue Side Team: geek fam id\n  - Blue Picks: Paquito, Akai, Valentina, Claude, Ruby\n  - Blue Bans : Joy, Kadita, Mathilda, Novaria, Dyrroth\nRed Side Team: onic\n  - Red Picks : Terizla, Fredrinn, Gord, Irithel, Rafaela\n  - Red Bans  : Faramis, Baxia, Angela, Lapu-Lapu, Khaleed\nResult: RED Side Victory (onic won)\nKey Observation: onic won on RED side executing the draft [Terizla, Fredrinn, Gord, Irithel, Rafaela].\n\n--- [DOCUMENT: match_ev_match-mpl-id-s12-r2m2-g2 | TITLE: Match Evidence: match-mpl-id-s12-r2m2-g2 (RED Win)] ---\nCompetitive Tournament Match Evidence: match-mpl-id-s12-r2m2-g2\nTournament: MPL Indonesia Season 12 (Playoffs) | Format: BO3 (Game 2)\nDate: 2023-10-15 | Patch: 1.8.20\nDuration: 11:26 (686 seconds)\nBlue Side Team: onic esports\n  - Blue Picks: Uranus, Fanny, Pharsa, Claude, Akai\n  - Blue Bans : Paquito, Mathilda, Valentina, Minotaur, Grock\nRed Side Team: Bigetron Alpha\n  - Red Picks : Terizla, Baxia, Novaria, Brody, Kaja\n  - Red Bans  : Kadita, Fredrinn, Angela, Lylia, Faramis\nResult: RED Side Victory (Bigetron Alpha won)\nKey Observation: Bigetron Alpha won on RED side executing the draft [Terizla, Baxia, Novaria, Brody, Kaja].\n\n--- [DOCUMENT: match_ev_match-mpl-id-s12-r1m1-g4 | TITLE: Match Evidence: match-mpl-id-s12-r1m1-g4 (RED Win)] ---\nCompetitive Tournament Match Evidence: match-mpl-id-s12-r1m1-g4\nTournament: MPL Indonesia Season 12 (Playoffs) | Format: BO5 (Game 4)\nDate: 2023-10-15 | Patch: 1.8.20\nDuration: 16:39 (999 seconds)\nBlue Side Team: dewa\n  - Blue Picks: X.Borg, Thamuz, Pharsa, Ixia, Kaja\n  - Blue Bans : Fanny, Angela, Mathilda, Lancelot, Edith\nRed Side Team: geek fam id\n  - Red Picks : Terizla, Akai, Valentina, Karrie, Ruby\n  - Red Bans  : Baxia, Fredrinn, Irithel, Brody, Uranus\nResult: RED Side Victory (geek fam id won)\nKey Observation: geek fam id won on RED side executing the draft [Terizla, Akai, Valentina, Karrie, Ruby].\n\n\nPlease provide structured coaching advice comprising:\n1. Direct Answer\n2. Tactical Reasoning & Laning/Draft Mechanics\n3. Recommended In-Game Actions\n4. Supporting Evidence References\n5. Strategic Caveats"
+      },
+      {
+        "role": "assistant",
+        "content": "[GROUNDED COACHING TARGET]\nEvidence Attribution: match_ev_match-mpl-id-s12-r4m1-g2; match_ev_match-mpl-id-s12-r2m2-g2; match_ev_match-mpl-id-s12-r1m1-g4\nTarget Patch: 1.8.20\nEvaluation Date: 2023-10-15\nStrategic Recommendation: Adhere strictly to Patch 1.8.20 meta dynamics as evidenced in retrieved documents."
+      }
+    ],
+    "metadata": {
+      "source": "mlbb_dynamic_dataset",
+      "evaluation_phase": "E07_Kaggle",
+      "num_evidence_documents": 3,
+      "split": "validation"
+    }
+  },
+  {
+    "id": "E06D-Q01-03",
+    "query": "Roger vs Harith gold lane marksman drafting priority in MPL ID S14 playoff patch 1.9.20",
+    "category": "Draft Recommendation",
+    "sub_experiment": "E06-D_Hard_Negative",
+    "target_patch": "1.9.20",
+    "query_date": "2024-10-27",
+    "instruction": "Provide actionable, patch-accurate MLBB coaching advice using only the supplied evidence context. Follow target patch and date constraints.",
+    "evidence_ids": [
+      "match_ev_match-mpl-id-s14-r4m1-g7",
+      "match_ev_match-mpl-id-s14-r3m2-g2",
+      "match_ev_match-mpl-id-s14-r4m1-g1"
+    ],
+    "context": [
+      {
+        "document_id": "match_ev_match-mpl-id-s14-r4m1-g7",
+        "rank": 1,
+        "score": 0.8799,
+        "source": "matches_extended.csv",
+        "date": "2024-10-27",
+        "patch": "1.9.20",
+        "source_type": "esports_match_record",
+        "title": "Match Evidence: match-mpl-id-s14-r4m1-g7 (RED Win)",
+        "text": "Competitive Tournament Match Evidence: match-mpl-id-s14-r4m1-g7\nTournament: MPL Indonesia Season 14 (Playoffs) | Format: BO7 (Game 7)\nDate: 2024-10-27 | Patch: 1.9.20\nDuration: 14:43 (883 seconds)\nBlue Side Team: rrq\n  - Blue Picks: Barats, Alpha, Faramis, Ixia, Mathilda\n  - Blue Bans : Fanny, Hilda, Khaleed, Ruby, Lunox\nRed Side Team: team liquid id\n  - Red Picks : Terizla, Ling, Angela, Harith, Chou\n  - Red Bans  : Chip, Suyou, Zhuxin, Phoveus, Bruno\nResult: RED Side Victory (team liquid id won)\nKey Observation: team liquid id won on RED side executing the draft [Terizla, Ling, Angela, Harith, Chou].\n"
+      },
+      {
+        "document_id": "match_ev_match-mpl-id-s14-r3m2-g2",
+        "rank": 2,
+        "score": 0.8758,
+        "source": "matches_extended.csv",
+        "date": "2024-10-26",
+        "patch": "1.9.20",
+        "source_type": "esports_match_record",
+        "title": "Match Evidence: match-mpl-id-s14-r3m2-g2 (RED Win)",
+        "text": "Competitive Tournament Match Evidence: match-mpl-id-s14-r3m2-g2\nTournament: MPL Indonesia Season 14 (Playoffs) | Format: BO5 (Game 2)\nDate: 2024-10-26 | Patch: 1.9.20\nDuration: 13:28 (808 seconds)\nBlue Side Team: btr\n  - Blue Picks: Khaleed, Nolan, Zhuxin, Natan, Mathilda\n  - Blue Bans : Fanny, Phoveus, Angela, Chou, Gatotkaca\nRed Side Team: team liquid id\n  - Red Picks : Hilda, Alpha, Yve, Harith, Rafaela\n  - Red Bans  : Wanwan, Suyou, Chip, X.Borg, Bane\nResult: RED Side Victory (team liquid id won)\nKey Observation: team liquid id won on RED side executing the draft [Hilda, Alpha, Yve, Harith, Rafaela].\n"
+      },
+      {
+        "document_id": "match_ev_match-mpl-id-s14-r4m1-g1",
+        "rank": 3,
+        "score": 0.841,
+        "source": "matches_extended.csv",
+        "date": "2024-10-27",
+        "patch": "1.9.20",
+        "source_type": "esports_match_record",
+        "title": "Match Evidence: match-mpl-id-s14-r4m1-g1 (BLUE Win)",
+        "text": "Competitive Tournament Match Evidence: match-mpl-id-s14-r4m1-g1\nTournament: MPL Indonesia Season 14 (Playoffs) | Format: BO7 (Game 1)\nDate: 2024-10-27 | Patch: 1.9.20\nDuration: 13:23 (803 seconds)\nBlue Side Team: team liquid id\n  - Blue Picks: Hilda, Alpha, Pharsa, Beatrix, Chip\n  - Blue Bans : Edith, Phoveus, Mathilda, Carmilla, Khaleed\nRed Side Team: rrq\n  - Red Picks : Terizla, Bane, Yve, Natan, Tigreal\n  - Red Bans  : Chou, Fanny, Suyou, Lylia, Harith\nResult: BLUE Side Victory (team liquid id won)\nKey Observation: team liquid id won on BLUE side executing the draft [Hilda, Alpha, Pharsa, Beatrix, Chip].\n"
+      }
+    ],
+    "static_context": [
+      {
+        "document_id": "patch_1.8.30_004_roger",
+        "rank": 1,
+        "score": 15.5167,
+        "source": "mlbb_api/patches/1.8.30",
+        "date": "2023-11-07",
+        "patch": "1.8.30",
+        "source_type": "official_patch_notes",
+        "title": "Patch 1.8.30 - Roger (ADJUSTMENT)",
+        "text": "Patch 1.8.30 Balance Adjustment for HERO: Roger\nRelease Date: 2023-11-07 | Season: 30\nAdjustment Type: ADJUSTMENT\nDeveloper Rationale / Summary: We want to emphasize Roger's tactical significance and performance, as most of the time he just dominates the game in the wolf form when the team is leading in Gold. So, we've balanced the difference in damage output between his human and the wolf forms. Roger's human form is now stronger at lowering enemies' HP while his wolf form is stronger at finishing them off.\nStat & Skill Detail Changes: Passive - Full Moon Curse Revamped Passive: In human form, Roger's Basic Attack and skills deal additional damage equal to 5% of the target's current HP; in wolf form, Roger's Basic Att\n"
+      },
+      {
+        "document_id": "drift_h039_roger",
+        "rank": 2,
+        "score": 15.2714,
+        "source": "meta_drift.csv",
+        "date": "2026-08-20",
+        "patch": "2.1.88",
+        "source_type": "derived_drift_analytics",
+        "title": "Meta Drift Analysis: Roger (C -> D (-1))",
+        "text": "Meta Drift Report: Roger (Role: Fighter, Lane: Jungle)\nChronological Transition: Patch 1.8.44 -> Patch 2.1.88\nTier Evolution: C -> D (-1)\nContest Rate Shift: +10.00% (Pick Shift: +5.00%, Ban Shift: +5.00%)\nObserved Win Rate Shift: +0.00%\nDrift Magnitude Score: 10.0/100 | Classification: MODERATE_SHIFT\nCoaching Implication: Roger experienced a Moderate Shift. Priority in draft planning should be adjusted accordingly.\n"
+      },
+      {
+        "document_id": "match_ev_match-mpl-id-s13-r1m1-g3",
+        "rank": 3,
+        "score": 14.6345,
+        "source": "matches_extended.csv",
+        "date": "2024-06-09",
+        "patch": "1.8.84",
+        "source_type": "esports_match_record",
+        "title": "Match Evidence: match-mpl-id-s13-r1m1-g3 (BLUE Win)",
+        "text": "Competitive Tournament Match Evidence: match-mpl-id-s13-r1m1-g3\nTournament: MPL Indonesia Season 13 (Playoffs) | Format: BO5 (Game 3)\nDate: 2024-06-09 | Patch: 1.8.84\nDuration: 18:22 (1102 seconds)\nBlue Side Team: rrq\n  - Blue Picks: Esmeralda, Fredrinn, Vexana, Roger, Chip\n  - Blue Bans : Helcurt, Faramis, Angela, Minotaur, Floryn\nRed Side Team: geek fam id\n  - Red Picks : Yu Zhong, Barats, Luo Yi, Natan, Mathilda\n  - Red Bans  : Harith, Moskov, Claude, Masha, X.Borg\nResult: BLUE Side Victory (rrq won)\nKey Observation: rrq won on BLUE side executing the draft [Esmeralda, Fredrinn, Vexana, Roger, Chip].\n"
+      }
+    ],
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are an expert Mobile Legends: Bang Bang (MLBB) AI Coaching Assistant.\nYour primary objective is to deliver accurate, strategic, and grounded gameplay advice strictly consistent with the designated patch version and decision date.\n\nMandatory Rules:\n1. Grounding: Answer using ONLY the supplied evidence documents. Never fabricate mechanics or statistics.\n2. Temporal Integrity: Respect the target query date. Never refer to future events, subsequent hero revamps, or post-date meta shifts.\n3. Patch Congruence: Adhere strictly to the designated target patch. Prioritize game attributes, skill scaling, and tournament drafting strategies relevant to that patch.\n4. Actionability: Provide clear, actionable recommendations for draft priority, lane matchups, itemization, or teamfight execution.\n5. Evidence Attribution: Reference supporting document IDs when justifying strategic decisions.\n6. Uncertainty: If the supplied evidence is insufficient or ambiguous, explicitly acknowledge the limitation."
+      },
+      {
+        "role": "user",
+        "content": "Target Patch: 1.9.20\nDecision Date: 2024-10-27\nQuery Category: Draft Recommendation\n\nUser Query:\nRoger vs Harith gold lane marksman drafting priority in MPL ID S14 playoff patch 1.9.20\n\nRetrieved Evidence Context:\n--- [DOCUMENT: match_ev_match-mpl-id-s14-r4m1-g7 | TITLE: Match Evidence: match-mpl-id-s14-r4m1-g7 (RED Win)] ---\nCompetitive Tournament Match Evidence: match-mpl-id-s14-r4m1-g7\nTournament: MPL Indonesia Season 14 (Playoffs) | Format: BO7 (Game 7)\nDate: 2024-10-27 | Patch: 1.9.20\nDuration: 14:43 (883 seconds)\nBlue Side Team: rrq\n  - Blue Picks: Barats, Alpha, Faramis, Ixia, Mathilda\n  - Blue Bans : Fanny, Hilda, Khaleed, Ruby, Lunox\nRed Side Team: team liquid id\n  - Red Picks : Terizla, Ling, Angela, Harith, Chou\n  - Red Bans  : Chip, Suyou, Zhuxin, Phoveus, Bruno\nResult: RED Side Victory (team liquid id won)\nKey Observation: team liquid id won on RED side executing the draft [Terizla, Ling, Angela, Harith, Chou].\n\n--- [DOCUMENT: match_ev_match-mpl-id-s14-r3m2-g2 | TITLE: Match Evidence: match-mpl-id-s14-r3m2-g2 (RED Win)] ---\nCompetitive Tournament Match Evidence: match-mpl-id-s14-r3m2-g2\nTournament: MPL Indonesia Season 14 (Playoffs) | Format: BO5 (Game 2)\nDate: 2024-10-26 | Patch: 1.9.20\nDuration: 13:28 (808 seconds)\nBlue Side Team: btr\n  - Blue Picks: Khaleed, Nolan, Zhuxin, Natan, Mathilda\n  - Blue Bans : Fanny, Phoveus, Angela, Chou, Gatotkaca\nRed Side Team: team liquid id\n  - Red Picks : Hilda, Alpha, Yve, Harith, Rafaela\n  - Red Bans  : Wanwan, Suyou, Chip, X.Borg, Bane\nResult: RED Side Victory (team liquid id won)\nKey Observation: team liquid id won on RED side executing the draft [Hilda, Alpha, Yve, Harith, Rafaela].\n\n--- [DOCUMENT: match_ev_match-mpl-id-s14-r4m1-g1 | TITLE: Match Evidence: match-mpl-id-s14-r4m1-g1 (BLUE Win)] ---\nCompetitive Tournament Match Evidence: match-mpl-id-s14-r4m1-g1\nTournament: MPL Indonesia Season 14 (Playoffs) | Format: BO7 (Game 1)\nDate: 2024-10-27 | Patch: 1.9.20\nDuration: 13:23 (803 seconds)\nBlue Side Team: team liquid id\n  - Blue Picks: Hilda, Alpha, Pharsa, Beatrix, Chip\n  - Blue Bans : Edith, Phoveus, Mathilda, Carmilla, Khaleed\nRed Side Team: rrq\n  - Red Picks : Terizla, Bane, Yve, Natan, Tigreal\n  - Red Bans  : Chou, Fanny, Suyou, Lylia, Harith\nResult: BLUE Side Victory (team liquid id won)\nKey Observation: team liquid id won on BLUE side executing the draft [Hilda, Alpha, Pharsa, Beatrix, Chip].\n\n\nPlease provide structured coaching advice comprising:\n1. Direct Answer\n2. Tactical Reasoning & Laning/Draft Mechanics\n3. Recommended In-Game Actions\n4. Supporting Evidence References\n5. Strategic Caveats"
+      },
+      {
+        "role": "assistant",
+        "content": "[GROUNDED COACHING TARGET]\nEvidence Attribution: match_ev_match-mpl-id-s14-r4m1-g7; match_ev_match-mpl-id-s14-r3m2-g2; match_ev_match-mpl-id-s14-r4m1-g1\nTarget Patch: 1.9.20\nEvaluation Date: 2024-10-27\nStrategic Recommendation: Adhere strictly to Patch 1.9.20 meta dynamics as evidenced in retrieved documents."
+      }
+    ],
+    "metadata": {
+      "source": "mlbb_dynamic_dataset",
+      "evaluation_phase": "E07_Kaggle",
+      "num_evidence_documents": 3,
+      "split": "validation"
+    }
+  },
+  {
+    "id": "E06D-Q06-01",
+    "query": "Guinevere contest rate collapse and tier drop from Tier S to Tier C in Patch 2.1.88",
+    "category": "Meta Change Explanation",
+    "sub_experiment": "E06-D_Hard_Negative",
+    "target_patch": "2.1.88",
+    "query_date": "2026-08-20",
+    "instruction": "Provide actionable, patch-accurate MLBB coaching advice using only the supplied evidence context. Follow target patch and date constraints.",
+    "evidence_ids": [
+      "drift_h080_guinevere",
+      "drift_h075_kadita",
+      "drift_h019_minotaur"
+    ],
+    "context": [
+      {
+        "document_id": "drift_h080_guinevere",
+        "rank": 1,
+        "score": 0.97,
+        "source": "meta_drift.csv",
+        "date": "2026-08-20",
+        "patch": "2.1.88",
+        "source_type": "derived_drift_analytics",
+        "title": "Meta Drift Analysis: Guinevere (S -> C (-3))",
+        "text": "Meta Drift Report: Guinevere (Role: Fighter, Lane: nan)\nChronological Transition: Patch 1.8.44 -> Patch 2.1.88\nTier Evolution: S -> C (-3)\nContest Rate Shift: -80.00% (Pick Shift: -18.07%, Ban Shift: -61.93%)\nObserved Win Rate Shift: +0.00%\nDrift Magnitude Score: 50.0/100 | Classification: META_COLLAPSE\nCoaching Implication: Guinevere experienced a Meta Collapse. Priority in draft planning should be adjusted accordingly.\n"
+      },
+      {
+        "document_id": "drift_h075_kadita",
+        "rank": 2,
+        "score": 0.8522,
+        "source": "meta_drift.csv",
+        "date": "2026-08-20",
+        "patch": "2.1.88",
+        "source_type": "derived_drift_analytics",
+        "title": "Meta Drift Analysis: Kadita (S -> C (-3))",
+        "text": "Meta Drift Report: Kadita (Role: Assassin, Lane: Mid)\nChronological Transition: Patch 1.8.44 -> Patch 2.1.88\nTier Evolution: S -> C (-3)\nContest Rate Shift: +2.46% (Pick Shift: +1.23%, Ban Shift: +1.23%)\nObserved Win Rate Shift: +0.00%\nDrift Magnitude Score: 18.98/100 | Classification: META_COLLAPSE\nCoaching Implication: Kadita experienced a Meta Collapse. Priority in draft planning should be adjusted accordingly.\n"
+      },
+      {
+        "document_id": "drift_h019_minotaur",
+        "rank": 3,
+        "score": 0.8148,
+        "source": "meta_drift.csv",
+        "date": "2026-08-20",
+        "patch": "2.1.88",
+        "source_type": "derived_drift_analytics",
+        "title": "Meta Drift Analysis: Minotaur (S -> B (-2))",
+        "text": "Meta Drift Report: Minotaur (Role: Tank, Lane: Roam)\nChronological Transition: Patch 1.8.44 -> Patch 2.1.88\nTier Evolution: S -> B (-2)\nContest Rate Shift: -53.68% (Pick Shift: -11.05%, Ban Shift: -42.63%)\nObserved Win Rate Shift: +0.00%\nDrift Magnitude Score: 33.47/100 | Classification: META_COLLAPSE\nCoaching Implication: Minotaur experienced a Meta Collapse. Priority in draft planning should be adjusted accordingly.\n"
+      }
+    ],
+    "static_context": [
+      {
+        "document_id": "drift_h080_guinevere",
+        "rank": 1,
+        "score": 26.5113,
+        "source": "meta_drift.csv",
+        "date": "2026-08-20",
+        "patch": "2.1.88",
+        "source_type": "derived_drift_analytics",
+        "title": "Meta Drift Analysis: Guinevere (S -> C (-3))",
+        "text": "Meta Drift Report: Guinevere (Role: Fighter, Lane: nan)\nChronological Transition: Patch 1.8.44 -> Patch 2.1.88\nTier Evolution: S -> C (-3)\nContest Rate Shift: -80.00% (Pick Shift: -18.07%, Ban Shift: -61.93%)\nObserved Win Rate Shift: +0.00%\nDrift Magnitude Score: 50.0/100 | Classification: META_COLLAPSE\nCoaching Implication: Guinevere experienced a Meta Collapse. Priority in draft planning should be adjusted accordingly.\n"
+      },
+      {
+        "document_id": "drift_h075_kadita",
+        "rank": 2,
+        "score": 18.7572,
+        "source": "meta_drift.csv",
+        "date": "2026-08-20",
+        "patch": "2.1.88",
+        "source_type": "derived_drift_analytics",
+        "title": "Meta Drift Analysis: Kadita (S -> C (-3))",
+        "text": "Meta Drift Report: Kadita (Role: Assassin, Lane: Mid)\nChronological Transition: Patch 1.8.44 -> Patch 2.1.88\nTier Evolution: S -> C (-3)\nContest Rate Shift: +2.46% (Pick Shift: +1.23%, Ban Shift: +1.23%)\nObserved Win Rate Shift: +0.00%\nDrift Magnitude Score: 18.98/100 | Classification: META_COLLAPSE\nCoaching Implication: Kadita experienced a Meta Collapse. Priority in draft planning should be adjusted accordingly.\n"
+      },
+      {
+        "document_id": "patch_1.8.30_011_guinevere",
+        "rank": 3,
+        "score": 17.4914,
+        "source": "mlbb_api/patches/1.8.30",
+        "date": "2023-11-07",
+        "patch": "1.8.30",
+        "source_type": "official_patch_notes",
+        "title": "Patch 1.8.30 - Guinevere (ADJUSTMENT)",
+        "text": "Patch 1.8.30 Balance Adjustment for HERO: Guinevere\nRelease Date: 2023-11-07 | Season: 30\nAdjustment Type: ADJUSTMENT\nDeveloper Rationale / Summary: We'd like to make Guinevere's Skill 2 more \"reliable\" so that players can clearly see whether or not they've hit the target. We've noticed that in certain cases, the skill doesn't knock enemies airborne. We have also increased the control duration of her Ultimate to match its visual effects.\nStat & Skill Detail Changes: Skill 2 - Spatial Migration New Effect: The first strike now briefly stuns the target hit (to better ensure that the second strike hits and knocks the target airborne). Ultimate -\n"
+      }
+    ],
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are an expert Mobile Legends: Bang Bang (MLBB) AI Coaching Assistant.\nYour primary objective is to deliver accurate, strategic, and grounded gameplay advice strictly consistent with the designated patch version and decision date.\n\nMandatory Rules:\n1. Grounding: Answer using ONLY the supplied evidence documents. Never fabricate mechanics or statistics.\n2. Temporal Integrity: Respect the target query date. Never refer to future events, subsequent hero revamps, or post-date meta shifts.\n3. Patch Congruence: Adhere strictly to the designated target patch. Prioritize game attributes, skill scaling, and tournament drafting strategies relevant to that patch.\n4. Actionability: Provide clear, actionable recommendations for draft priority, lane matchups, itemization, or teamfight execution.\n5. Evidence Attribution: Reference supporting document IDs when justifying strategic decisions.\n6. Uncertainty: If the supplied evidence is insufficient or ambiguous, explicitly acknowledge the limitation."
+      },
+      {
+        "role": "user",
+        "content": "Target Patch: 2.1.88\nDecision Date: 2026-08-20\nQuery Category: Meta Change Explanation\n\nUser Query:\nGuinevere contest rate collapse and tier drop from Tier S to Tier C in Patch 2.1.88\n\nRetrieved Evidence Context:\n--- [DOCUMENT: drift_h080_guinevere | TITLE: Meta Drift Analysis: Guinevere (S -> C (-3))] ---\nMeta Drift Report: Guinevere (Role: Fighter, Lane: nan)\nChronological Transition: Patch 1.8.44 -> Patch 2.1.88\nTier Evolution: S -> C (-3)\nContest Rate Shift: -80.00% (Pick Shift: -18.07%, Ban Shift: -61.93%)\nObserved Win Rate Shift: +0.00%\nDrift Magnitude Score: 50.0/100 | Classification: META_COLLAPSE\nCoaching Implication: Guinevere experienced a Meta Collapse. Priority in draft planning should be adjusted accordingly.\n\n--- [DOCUMENT: drift_h075_kadita | TITLE: Meta Drift Analysis: Kadita (S -> C (-3))] ---\nMeta Drift Report: Kadita (Role: Assassin, Lane: Mid)\nChronological Transition: Patch 1.8.44 -> Patch 2.1.88\nTier Evolution: S -> C (-3)\nContest Rate Shift: +2.46% (Pick Shift: +1.23%, Ban Shift: +1.23%)\nObserved Win Rate Shift: +0.00%\nDrift Magnitude Score: 18.98/100 | Classification: META_COLLAPSE\nCoaching Implication: Kadita experienced a Meta Collapse. Priority in draft planning should be adjusted accordingly.\n\n--- [DOCUMENT: drift_h019_minotaur | TITLE: Meta Drift Analysis: Minotaur (S -> B (-2))] ---\nMeta Drift Report: Minotaur (Role: Tank, Lane: Roam)\nChronological Transition: Patch 1.8.44 -> Patch 2.1.88\nTier Evolution: S -> B (-2)\nContest Rate Shift: -53.68% (Pick Shift: -11.05%, Ban Shift: -42.63%)\nObserved Win Rate Shift: +0.00%\nDrift Magnitude Score: 33.47/100 | Classification: META_COLLAPSE\nCoaching Implication: Minotaur experienced a Meta Collapse. Priority in draft planning should be adjusted accordingly.\n\n\nPlease provide structured coaching advice comprising:\n1. Direct Answer\n2. Tactical Reasoning & Laning/Draft Mechanics\n3. Recommended In-Game Actions\n4. Supporting Evidence References\n5. Strategic Caveats"
+      },
+      {
+        "role": "assistant",
+        "content": "[GROUNDED COACHING TARGET]\nEvidence Attribution: drift_h080_guinevere; drift_h075_kadita; drift_h019_minotaur\nTarget Patch: 2.1.88\nEvaluation Date: 2026-08-20\nStrategic Recommendation: Adhere strictly to Patch 2.1.88 meta dynamics as evidenced in retrieved documents."
+      }
+    ],
+    "metadata": {
+      "source": "mlbb_dynamic_dataset",
+      "evaluation_phase": "E07_Kaggle",
+      "num_evidence_documents": 3,
+      "split": "validation"
+    }
+  }
+]

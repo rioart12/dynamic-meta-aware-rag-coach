@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "source": "meta_drift.csv",
+    "patch": "2.1.88",
+    "date": "2026-08-20",
+    "hero": "Martis",
+    "source_type": "derived_drift_analytics",
+    "document_type": "meta_drift",
+    "shift_category": "MODERATE_SHIFT",
+    "tier_step_delta": -1
+  },
+  "document_id": "drift_h058_martis",
+  "title": "Meta Drift Analysis: Martis (C -> D (-1))",
+  "text": "Meta Drift Report: Martis (Role: Fighter, Lane: Jungle)\nChronological Transition: Patch 1.8.44 -> Patch 2.1.88\nTier Evolution: C -> D (-1)\nContest Rate Shift: -9.82% (Pick Shift: -12.81%, Ban Shift: +2.98%)\nObserved Win Rate Shift: +0.00%\nDrift Magnitude Score: 9.93/100 | Classification: MODERATE_SHIFT\nCoaching Implication: Martis experienced a Moderate Shift. Priority in draft planning should be adjusted accordingly.\n"
+}

@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.8.44",
+    "date": "2023-12-09",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "BLUE",
+    "tournament": "M5 World Championship",
+    "match_id": "match-m5-ko-01-g3",
+    "season": "5",
+    "blue_team": "Devu",
+    "red_team": "Fire Flux Esports",
+    "blue_picks": "Dyrroth, Nolan, Faramis, Bruno, Kaja",
+    "red_picks": "Khaleed, Aamon, Valentina, Irithel, Hilda"
+  },
+  "document_id": "match_ev_match-m5-ko-01-g3",
+  "title": "Match Evidence: match-m5-ko-01-g3 (BLUE Win)",
+  "text": "Competitive Tournament Match Evidence: match-m5-ko-01-g3\nTournament: M5 World Championship (Knockout Stage) | Format: BO5 (Game 3)\nDate: 2023-12-09 | Patch: 1.8.44\nDuration: 11:06 (666 seconds)\nBlue Side Team: Devu\n  - Blue Picks: Dyrroth, Nolan, Faramis, Bruno, Kaja\n  - Blue Bans : Lylia, Joy, Terizla, Fanny, Ixia\nRed Side Team: Fire Flux Esports\n  - Red Picks : Khaleed, Aamon, Valentina, Irithel, Hilda\n  - Red Bans  : Diggie, Guinevere, Wanwan, Arlott, Tigreal\nResult: BLUE Side Victory (Devu won)\nKey Observation: Devu won on BLUE side executing the draft [Dyrroth, Nolan, Faramis, Bruno, Kaja].\n"
+}

@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.9.32",
+    "date": "2024-12-07",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "RED",
+    "tournament": "M6 World Championship",
+    "match_id": "match-m6-world-championship-r1m2-g2",
+    "season": "6",
+    "blue_team": "NIP Flash",
+    "red_team": "Falcon Esports",
+    "blue_picks": "Khaleed, Joy, Vexana, Moskov, Chou",
+    "red_picks": "Cici, Fredrinn, Luo Yi, Granger, Tigreal"
+  },
+  "document_id": "match_ev_match-m6-world-championship-r1m2-g2",
+  "title": "Match Evidence: match-m6-world-championship-r1m2-g2 (RED Win)",
+  "text": "Competitive Tournament Match Evidence: match-m6-world-championship-r1m2-g2\nTournament: M6 World Championship (Knockout Stage) | Format: BO3 (Game 2)\nDate: 2024-12-07 | Patch: 1.9.32\nDuration: 14:21 (861 seconds)\nBlue Side Team: NIP Flash\n  - Blue Picks: Khaleed, Joy, Vexana, Moskov, Chou\n  - Blue Bans : Phoveus, Hilda, Bruno, Suyou, Hayabusa\nRed Side Team: Falcon Esports\n  - Red Picks : Cici, Fredrinn, Luo Yi, Granger, Tigreal\n  - Red Bans  : Fanny, Zhuxin, Hylos, Valentina, Yve\nResult: RED Side Victory (Falcon Esports won)\nKey Observation: Falcon Esports won on RED side executing the draft [Cici, Fredrinn, Luo Yi, Granger, Tigreal].\n"
+}

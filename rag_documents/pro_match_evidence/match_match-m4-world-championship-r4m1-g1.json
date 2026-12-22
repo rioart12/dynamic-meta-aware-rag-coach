@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.7.44",
+    "date": "2023-01-12",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "BLUE",
+    "tournament": "M4 World Championship",
+    "match_id": "match-m4-world-championship-r4m1-g1",
+    "season": "4",
+    "blue_team": "ECHO",
+    "red_team": "Onic Esports",
+    "blue_picks": "Joy, Fredrinn, Xavier, Melissa, Kaja",
+    "red_picks": "Grock, Granger, Valentina, Lunox, Khufra"
+  },
+  "document_id": "match_ev_match-m4-world-championship-r4m1-g1",
+  "title": "Match Evidence: match-m4-world-championship-r4m1-g1 (BLUE Win)",
+  "text": "Competitive Tournament Match Evidence: match-m4-world-championship-r4m1-g1\nTournament: M4 World Championship (Knockout Stage) | Format: BO5 (Game 1)\nDate: 2023-01-12 | Patch: 1.7.44\nDuration: 23:06 (1386 seconds)\nBlue Side Team: ECHO\n  - Blue Picks: Joy, Fredrinn, Xavier, Melissa, Kaja\n  - Blue Bans : Kadita, Gloo, Fanny, Hayabusa, Ling\nRed Side Team: Onic Esports\n  - Red Picks : Grock, Granger, Valentina, Lunox, Khufra\n  - Red Bans  : Wanwan, Karrie, Yve, Beatrix, Harith\nResult: BLUE Side Victory (ECHO won)\nKey Observation: ECHO won on BLUE side executing the draft [Joy, Fredrinn, Xavier, Melissa, Kaja].\n"
+}

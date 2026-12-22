@@ -1,0 +1,14 @@
+{
+  "metadata": {
+    "source": "mlbb_api/patches/1.8.30",
+    "patch": "1.8.30",
+    "date": "2023-11-07",
+    "hero": "Moskov",
+    "source_type": "official_patch_notes",
+    "document_type": "patch_changes",
+    "change_type": "ADJUSTMENT"
+  },
+  "document_id": "patch_1.8.30_000_moskov",
+  "title": "Patch 1.8.30 - Moskov (ADJUSTMENT)",
+  "text": "Patch 1.8.30 Balance Adjustment for HERO: Moskov\nRelease Date: 2023-11-07 | Season: 30\nAdjustment Type: ADJUSTMENT\nDeveloper Rationale / Summary: Pursuer & Finisher\nStat & Skill Detail Changes: Attributes Physical Attack Growth: 15.5 → 12.5 Base HP: 2455 → 2255 Passive - {{ai|Moskov|Spear of Quiescence\n"
+}

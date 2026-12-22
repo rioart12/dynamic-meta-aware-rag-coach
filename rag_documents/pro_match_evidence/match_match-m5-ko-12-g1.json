@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.8.44",
+    "date": "2023-12-16",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "RED",
+    "tournament": "M5 World Championship",
+    "match_id": "match-m5-ko-12-g1",
+    "season": "5",
+    "blue_team": "Devu",
+    "red_team": "Blck",
+    "blue_picks": "Terizla, Baxia, Faramis, Brody, Angela",
+    "red_picks": "Paquito, Fredrinn, Valentina, Bruno, Tigreal"
+  },
+  "document_id": "match_ev_match-m5-ko-12-g1",
+  "title": "Match Evidence: match-m5-ko-12-g1 (RED Win)",
+  "text": "Competitive Tournament Match Evidence: match-m5-ko-12-g1\nTournament: M5 World Championship (Knockout Stage) | Format: BO5 (Game 1)\nDate: 2023-12-16 | Patch: 1.8.44\nDuration: 17:22 (1042 seconds)\nBlue Side Team: Devu\n  - Blue Picks: Terizla, Baxia, Faramis, Brody, Angela\n  - Blue Bans : Mathilda, Wanwan, Akai, Lapu-Lapu, Edith\nRed Side Team: Blck\n  - Red Picks : Paquito, Fredrinn, Valentina, Bruno, Tigreal\n  - Red Bans  : Nolan, Guinevere, Joy, Ixia, Minotaur\nResult: RED Side Victory (Blck won)\nKey Observation: Blck won on RED side executing the draft [Paquito, Fredrinn, Valentina, Bruno, Tigreal].\n"
+}

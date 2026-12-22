@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.9.32",
+    "date": "2024-12-14",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "RED",
+    "tournament": "M6 World Championship",
+    "match_id": "match-m6-world-championship-r4m2-g3",
+    "season": "6",
+    "blue_team": "Selangor Red Giants",
+    "red_team": "Team Liquid ID",
+    "blue_picks": "Edith, Fredrinn, Aurora, Bruno, Mathilda",
+    "red_picks": "Hilda, Suyou, Yve, Natan, Khaleed"
+  },
+  "document_id": "match_ev_match-m6-world-championship-r4m2-g3",
+  "title": "Match Evidence: match-m6-world-championship-r4m2-g3 (RED Win)",
+  "text": "Competitive Tournament Match Evidence: match-m6-world-championship-r4m2-g3\nTournament: M6 World Championship (Knockout Stage) | Format: BO5 (Game 3)\nDate: 2024-12-14 | Patch: 1.9.32\nDuration: 10:45 (645 seconds)\nBlue Side Team: Selangor Red Giants\n  - Blue Picks: Edith, Fredrinn, Aurora, Bruno, Mathilda\n  - Blue Bans : Chou, Luo Yi, Granger, Chip, Moskov\nRed Side Team: Team Liquid ID\n  - Red Picks : Hilda, Suyou, Yve, Natan, Khaleed\n  - Red Bans  : Fanny, Joy, Zhuxin, Cici, Benedetta\nResult: RED Side Victory (Team Liquid ID won)\nKey Observation: Team Liquid ID won on RED side executing the draft [Hilda, Suyou, Yve, Natan, Khaleed].\n"
+}

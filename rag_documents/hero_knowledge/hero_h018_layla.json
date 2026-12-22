@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "source": "hero_meta.csv",
+    "patch": "2.1.88",
+    "date": "2026-08-20",
+    "hero": "Layla",
+    "source_type": "structured_feature_store",
+    "document_type": "hero_knowledge",
+    "role": "Marksman",
+    "tier": "C"
+  },
+  "document_id": "hero_kb_h018",
+  "title": "Hero Knowledge Profile: Layla",
+  "text": "Hero: Layla (ID: h018)\nPrimary Role: Marksman | Secondary: None\nRecommended Lane: Gold\nDamage Type: physical | Resource: mana\nSpecialties: Damage, Burst\nBase Attributes (Lvl 1): HP=2250 (+152.0/lvl), Phys Atk=133 (+8.5/lvl), Phys Def=15, Magic Def=15, Move Speed=240\nCurrent Meta Tier: Tier C\nPro Tournament Stats: Win Rate=nan, Contest Rate=nan, Category=nan\nKey Counters: No hard counters recorded\nKey Synergies: No established synergies recorded\n"
+}

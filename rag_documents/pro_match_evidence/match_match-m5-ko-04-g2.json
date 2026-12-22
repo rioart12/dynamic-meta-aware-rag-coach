@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.8.44",
+    "date": "2023-12-10",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "RED",
+    "tournament": "M5 World Championship",
+    "match_id": "match-m5-ko-04-g2",
+    "season": "5",
+    "blue_team": "Geek Fam Id\n\t|Substitutes={{Playersubstitutions\n\t\t\t|{{Substitution|In={{Opponentplayer|Caderaa",
+    "red_team": "Burmese Ghouls",
+    "blue_picks": "Lapu-Lapu, Akai, Valentina, Bruno, Arlott",
+    "red_picks": "Gloo, Guinevere, Lylia, Claude, Ruby"
+  },
+  "document_id": "match_ev_match-m5-ko-04-g2",
+  "title": "Match Evidence: match-m5-ko-04-g2 (RED Win)",
+  "text": "Competitive Tournament Match Evidence: match-m5-ko-04-g2\nTournament: M5 World Championship (Knockout Stage) | Format: BO5 (Game 2)\nDate: 2023-12-10 | Patch: 1.8.44\nDuration: 23:05 (1385 seconds)\nBlue Side Team: Geek Fam Id\n\t|Substitutes={{Playersubstitutions\n\t\t\t|{{Substitution|In={{Opponentplayer|Caderaa\n  - Blue Picks: Lapu-Lapu, Akai, Valentina, Bruno, Arlott\n  - Blue Bans : Nolan, Uranus, Wanwan, Ixia, Minotaur\nRed Side Team: Burmese Ghouls\n  - Red Picks : Gloo, Guinevere, Lylia, Claude, Ruby\n  - Red Bans  : Khaleed, Mathilda, Joy, Diggie, Angela\nResult: RED Side Victory (Burmese Ghouls won)\nKey Observation: Burmese Ghouls won on RED side executing the draft [Gloo, Guinevere, Lylia, Claude, Ruby].\n"
+}

@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.9.32",
+    "date": "2024-12-08",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "BLUE",
+    "tournament": "M6 World Championship",
+    "match_id": "match-m6-world-championship-r2m2-g5",
+    "season": "6",
+    "blue_team": "Team Liquid ID",
+    "red_team": "RRQ Hoshi",
+    "blue_picks": "Hylos, Suyou, Lylia, Granger, Chou",
+    "red_picks": "Gloo, Ling, Yve, Irithel, Belerick"
+  },
+  "document_id": "match_ev_match-m6-world-championship-r2m2-g5",
+  "title": "Match Evidence: match-m6-world-championship-r2m2-g5 (BLUE Win)",
+  "text": "Competitive Tournament Match Evidence: match-m6-world-championship-r2m2-g5\nTournament: M6 World Championship (Knockout Stage) | Format: BO5 (Game 5)\nDate: 2024-12-08 | Patch: 1.9.32\nDuration: 24:11 (1451 seconds)\nBlue Side Team: Team Liquid ID\n  - Blue Picks: Hylos, Suyou, Lylia, Granger, Chou\n  - Blue Bans : Bruno, Wanwan, Phoveus, Ruby, Franco\nRed Side Team: RRQ Hoshi\n  - Red Picks : Gloo, Ling, Yve, Irithel, Belerick\n  - Red Bans  : Fanny, Hilda, Mathilda, Khaleed, Luo Yi\nResult: BLUE Side Victory (Team Liquid ID won)\nKey Observation: Team Liquid ID won on BLUE side executing the draft [Hylos, Suyou, Lylia, Granger, Chou].\n"
+}

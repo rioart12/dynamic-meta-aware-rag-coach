@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "source": "hero_meta.csv",
+    "patch": "2.1.88",
+    "date": "2026-08-20",
+    "hero": "Thamuz",
+    "source_type": "structured_feature_store",
+    "document_type": "hero_knowledge",
+    "role": "Fighter",
+    "tier": "C"
+  },
+  "document_id": "hero_kb_h072",
+  "title": "Hero Knowledge Profile: Thamuz",
+  "text": "Hero: Thamuz (ID: h072)\nPrimary Role: Fighter | Secondary: None\nRecommended Lane: nan\nDamage Type: physical | Resource: none\nSpecialties: Chase, Damage\nBase Attributes (Lvl 1): HP=2758 (+213.0/lvl), Phys Atk=107 (+8.21/lvl), Phys Def=17, Magic Def=15, Move Speed=250\nCurrent Meta Tier: Tier C\nPro Tournament Stats: Win Rate=0.5, Contest Rate=0.0877, Category=LOW_CONTEST\nKey Counters: Faramis (100.0%); Nolan (100.0%); Beatrix (100.0%); Phoveus (100.0%)\nKey Synergies: Novaria (50.0%); Wanwan (50.0%); Fredrinn (100.0%); Brody (100.0%)\n"
+}

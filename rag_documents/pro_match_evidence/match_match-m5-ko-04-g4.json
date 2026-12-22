@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.8.44",
+    "date": "2023-12-10",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "BLUE",
+    "tournament": "M5 World Championship",
+    "match_id": "match-m5-ko-04-g4",
+    "season": "5",
+    "blue_team": "Geek Fam Id\n\t|Substitutes={{Playersubstitutions\n\t\t\t|{{Substitution|In={{Opponentplayer|Caderaa",
+    "red_team": "Burmese Ghouls",
+    "blue_picks": "Dyrroth, Guinevere, Yve, Bruno, Grock",
+    "red_picks": "Uranus, Baxia, Faramis, Claude, Angela"
+  },
+  "document_id": "match_ev_match-m5-ko-04-g4",
+  "title": "Match Evidence: match-m5-ko-04-g4 (BLUE Win)",
+  "text": "Competitive Tournament Match Evidence: match-m5-ko-04-g4\nTournament: M5 World Championship (Knockout Stage) | Format: BO5 (Game 4)\nDate: 2023-12-10 | Patch: 1.8.44\nDuration: 22:50 (1370 seconds)\nBlue Side Team: Geek Fam Id\n\t|Substitutes={{Playersubstitutions\n\t\t\t|{{Substitution|In={{Opponentplayer|Caderaa\n  - Blue Picks: Dyrroth, Guinevere, Yve, Bruno, Grock\n  - Blue Bans : Nolan, Wanwan, Joy, Ruby, Ixia\nRed Side Team: Burmese Ghouls\n  - Red Picks : Uranus, Baxia, Faramis, Claude, Angela\n  - Red Bans  : Khaleed, Lylia, Mathilda, Minotaur, Valentina\nResult: BLUE Side Victory (Geek Fam Id\n\t|Substitutes={{Playersubstitutions\n\t\t\t|{{Substitution|In={{Opponentplayer|Caderaa won)\nKey Observation: Geek Fam Id\n\t|Substitutes={{Playersubstitutions\n\t\t\t|{{Substitution|In={{Opponentplayer|Caderaa won on BLUE side executing the draft [Dyrroth, Guinevere, Yve, Bruno, Grock].\n"
+}

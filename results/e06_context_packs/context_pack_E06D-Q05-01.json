@@ -1,0 +1,44 @@
+{
+  "query_id": "E06D-Q05-01",
+  "sub_experiment": "E06-D_Hard_Negative",
+  "query_type": "Patch Adaptation",
+  "query_date": "2023-11-10",
+  "target_patch": "1.8.30",
+  "query_text": "Joy dash crowd control immunity and Masha HP bar balance adjustments in Patch 1.8.30",
+  "retrieval_method": "dynamic_meta_aware",
+  "evidence": [
+    {
+      "document_id": "patch_1.8.30_001_masha",
+      "rank": 1,
+      "score": 0.9728,
+      "source": "mlbb_api/patches/1.8.30",
+      "date": "2023-11-07",
+      "patch": "1.8.30",
+      "source_type": "official_patch_notes",
+      "title": "Patch 1.8.30 - Masha (ADJUSTMENT)",
+      "text": "Patch 1.8.30 Balance Adjustment for HERO: Masha\nRelease Date: 2023-11-07 | Season: 30\nAdjustment Type: ADJUSTMENT\nDeveloper Rationale / Summary: As the only hero with 3 HP bars, Masha lacks the appropriate skills and strength when facing other heroes. We're making her more aggressive by differentiating her 3 HP bars and making each skill cast count, while allowing her to enter and exit the fight at will under certain conditions. In the meantime, players will have to be more careful with the timing of each skill cast (especially with only one HP bar left) as she has lost some of her durability advantages. We're also adding the Jungle as her secondary position and changing her default Battle Setup. (Masha needs equipment to provide extra Attack Speed and HP Regen rather than Defense.)\nStat & Skill Detail Changes: Attributes Basic Attack Speed: 1.05 → 0.96 Attack Speed Growth/Level: 1% → 3.5% Base Hybrid Defense: 10 → 15 Passive - Ancient Strength Removed Effect: Attack Speed increases with\n"
+    },
+    {
+      "document_id": "patch_1.8.30_003_joy",
+      "rank": 2,
+      "score": 0.8157,
+      "source": "mlbb_api/patches/1.8.30",
+      "date": "2023-11-07",
+      "patch": "1.8.30",
+      "source_type": "official_patch_notes",
+      "title": "Patch 1.8.30 - Joy (ADJUSTMENT)",
+      "text": "Patch 1.8.30 Balance Adjustment for HERO: Joy\nRelease Date: 2023-11-07 | Season: 30\nAdjustment Type: ADJUSTMENT\nDeveloper Rationale / Summary: Experimental adjustments: We wanted to make it easier for Joy's opponents to deal with her, while at the same time making her less difficult to play. Joy's enemy can now interrupt her Skill 2 with CCs. Joy should now look for the right time to enter the fight. But she still has options if her Skill 2 is interrupted.\nStat & Skill Detail Changes: Skill 2 - Meow, Rhythm of Joy! Removed Effect: Immune to control effects during \"Beat Time!\" Cooldown: 12-9s → 8s at all levels Ultimate - Ha, Electrifying Beats! Her Ulti\n"
+    },
+    {
+      "document_id": "patch_1.8.30_002_argus",
+      "rank": 3,
+      "score": 0.7869,
+      "source": "mlbb_api/patches/1.8.30",
+      "date": "2023-11-07",
+      "patch": "1.8.30",
+      "source_type": "official_patch_notes",
+      "title": "Patch 1.8.30 - Argus (ADJUSTMENT)",
+      "text": "Patch 1.8.30 Balance Adjustment for HERO: Argus\nRelease Date: 2023-11-07 | Season: 30\nAdjustment Type: ADJUSTMENT\nDeveloper Rationale / Summary: Experimental Adjustments: Argus's current gameplay is a bit too bland. His Ultimate seems to be both offensive and defensive, but in fact, it's difficult to achieve the desired effect. The Curse Damage of Meteoric Sword constitutes a lot of his strength, but it doesn't match his style of spamming Basic Attack. So we decided to redesign Argus's skill set and combat experience. As well as his early to mid game laning ability.\nStat & Skill Detail Changes: Passive - Warmonger HP Regen: 65 + 40% Total Physical Attack → 200 + 10% Total Physical Attack Extra Physical Damage: 155 + 100% Total Physical Attack → 200 + 100% Total Physical Attac\n"
+    }
+  ]
+}

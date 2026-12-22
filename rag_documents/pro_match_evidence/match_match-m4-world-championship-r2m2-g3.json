@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.7.44",
+    "date": "2023-01-07",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "BLUE",
+    "tournament": "M4 World Championship",
+    "match_id": "match-m4-world-championship-r2m2-g3",
+    "season": "4",
+    "blue_team": "team haq",
+    "red_team": "ECHO",
+    "blue_picks": "Lapu-Lapu, Joy, Kadita, Claude, Hilda",
+    "red_picks": "Yz, Valentina, Akai, Beatrix, Natalia"
+  },
+  "document_id": "match_ev_match-m4-world-championship-r2m2-g3",
+  "title": "Match Evidence: match-m4-world-championship-r2m2-g3 (BLUE Win)",
+  "text": "Competitive Tournament Match Evidence: match-m4-world-championship-r2m2-g3\nTournament: M4 World Championship (Knockout Stage) | Format: BO5 (Game 3)\nDate: 2023-01-07 | Patch: 1.7.44\nDuration: 16:05 (965 seconds)\nBlue Side Team: team haq\n  - Blue Picks: Lapu-Lapu, Joy, Kadita, Claude, Hilda\n  - Blue Bans : Yve, Kaja, Chou, Grock, Khufra\nRed Side Team: ECHO\n  - Red Picks : Yz, Valentina, Akai, Beatrix, Natalia\n  - Red Bans  : Wanwan, Gloo, Karrie, Harith, Ling\nResult: BLUE Side Victory (team haq won)\nKey Observation: team haq won on BLUE side executing the draft [Lapu-Lapu, Joy, Kadita, Claude, Hilda].\n"
+}

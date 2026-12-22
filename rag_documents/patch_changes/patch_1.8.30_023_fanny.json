@@ -1,0 +1,14 @@
+{
+  "metadata": {
+    "source": "mlbb_api/patches/1.8.30",
+    "patch": "1.8.30",
+    "date": "2023-11-07",
+    "hero": "Fanny",
+    "source_type": "official_patch_notes",
+    "document_type": "patch_changes",
+    "change_type": "ADJUSTMENT"
+  },
+  "document_id": "patch_1.8.30_023_fanny",
+  "title": "Patch 1.8.30 - Fanny (ADJUSTMENT)",
+  "text": "Patch 1.8.30 Balance Adjustment for HERO: Fanny\nRelease Date: 2023-11-07 | Season: 30\nAdjustment Type: ADJUSTMENT\nDeveloper Rationale / Summary: The recent changes to the Jungling mechanics and equipment were a buff to Fanny, so we're nerfing her Passive to not make her too strong in the new meta.\nStat & Skill Detail Changes: Passive - Air Superiority Energy Restored Per Stack: 8 → 7\n"
+}

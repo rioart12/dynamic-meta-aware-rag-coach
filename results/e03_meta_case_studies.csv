@@ -1,0 +1,11 @@
+hero_name,patch_before,patch_after,previous_tier,current_tier,previous_pick_rate,current_pick_rate,previous_ban_rate,current_ban_rate,previous_contest_rate,current_contest_rate,contest_delta,patch_change_type,transition_status
+Guinevere,1.8.20,1.8.44,D,S,0.0,0.2807,0.0,0.7193,0.0,1.0,1.0,adjustment,SURGING
+Phoveus,1.8.84,1.9.20,D,S,0.0,0.4286,0.0,0.5714,0.0,1.0,1.0,indirect_meta_shift,SURGING
+Nolan,1.8.20,1.8.44,D,S,0.0,0.1228,0.0,0.8772,0.0,1.0,1.0,indirect_meta_shift,SURGING
+Suyou,1.8.84,1.9.20,D,S,0.0,0.2857,0.0,0.7143,0.0,1.0,1.0,indirect_meta_shift,SURGING
+Moskov,1.8.44,1.8.84,D,S,0.0,0.2059,0.0,0.7941,0.0,1.0,1.0,indirect_meta_shift,SURGING
+Gloo,1.7.44,1.8.20,S,D,0.4267,0.0,0.56,0.0,0.9867,0.0,-0.9867,indirect_meta_shift,COLLAPSING
+Angela,1.7.44,1.8.20,C,S,0.0,0.3611,0.0133,0.6389,0.0133,1.0,0.9867,indirect_meta_shift,SURGING
+Harith,1.8.44,1.8.84,C,S,0.0175,0.0882,0.0,0.9118,0.0175,1.0,0.9825,indirect_meta_shift,SURGING
+Joy,1.8.44,1.8.84,S,D,0.0702,0.0,0.9123,0.0,0.9825,0.0,-0.9825,indirect_meta_shift,COLLAPSING
+Wanwan,1.7.44,1.8.20,S,C,0.0533,0.0278,0.9467,0.0,1.0,0.0278,-0.9722,indirect_meta_shift,COLLAPSING

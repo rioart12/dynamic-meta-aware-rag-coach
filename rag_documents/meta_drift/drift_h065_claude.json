@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "source": "meta_drift.csv",
+    "patch": "2.1.88",
+    "date": "2026-08-20",
+    "hero": "Claude",
+    "source_type": "derived_drift_analytics",
+    "document_type": "meta_drift",
+    "shift_category": "MODERATE_SHIFT",
+    "tier_step_delta": 1
+  },
+  "document_id": "drift_h065_claude",
+  "title": "Meta Drift Analysis: Claude (B -> A (+1))",
+  "text": "Meta Drift Report: Claude (Role: Marksman, Lane: Gold)\nChronological Transition: Patch 1.8.44 -> Patch 2.1.88\nTier Evolution: B -> A (+1)\nContest Rate Shift: -9.98% (Pick Shift: -3.18%, Ban Shift: -6.80%)\nObserved Win Rate Shift: +18.12%\nDrift Magnitude Score: 15.43/100 | Classification: MODERATE_SHIFT\nCoaching Implication: Claude experienced a Moderate Shift. Priority in draft planning should be adjusted accordingly.\n"
+}

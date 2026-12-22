@@ -1,0 +1,14 @@
+{
+  "metadata": {
+    "source": "mlbb_api/patches/1.8.30",
+    "patch": "1.8.30",
+    "date": "2023-11-07",
+    "hero": "Nolan",
+    "source_type": "official_patch_notes",
+    "document_type": "patch_changes",
+    "change_type": "ADJUSTMENT"
+  },
+  "document_id": "patch_1.8.30_018_nolan",
+  "title": "Patch 1.8.30 - Nolan (ADJUSTMENT)",
+  "text": "Patch 1.8.30 Balance Adjustment for HERO: Nolan\nRelease Date: 2023-11-07 | Season: 30\nAdjustment Type: ADJUSTMENT\nDeveloper Rationale / Summary: Slightly nerfed Nolan's combos in early and mid game.\nStat & Skill Detail Changes: Ultimate - Fracture Cooldown: 20-16s → 35-25s Base Damage: 130-210 → 120-180\n"
+}

@@ -1,0 +1,44 @@
+{
+  "query_id": "E06A-Q03-01",
+  "sub_experiment": "E06-A_Patch_Shift",
+  "query_type": "Lane Matchup",
+  "query_date": "2023-10-15",
+  "target_patch": "1.8.20",
+  "query_text": "Analisis duel EXP Lane antara Terizla vs Yu Zhong pada wave level 1-4 di MPL ID S12 patch 1.8.20",
+  "retrieval_method": "dynamic_meta_aware",
+  "evidence": [
+    {
+      "document_id": "match_ev_match-mpl-id-s12-r1m1-g1",
+      "rank": 1,
+      "score": 1.0,
+      "source": "matches_extended.csv",
+      "date": "2023-10-15",
+      "patch": "1.8.20",
+      "source_type": "esports_match_record",
+      "title": "Match Evidence: match-mpl-id-s12-r1m1-g1 (RED Win)",
+      "text": "Competitive Tournament Match Evidence: match-mpl-id-s12-r1m1-g1\nTournament: MPL Indonesia Season 12 (Playoffs) | Format: BO5 (Game 1)\nDate: 2023-10-15 | Patch: 1.8.20\nDuration: 18:19 (1099 seconds)\nBlue Side Team: dewa\n  - Blue Picks: Terizla, Lancelot, Novaria, Brody, Mathilda\n  - Blue Bans : Fanny, Joy, Bruno, Ling, Leomord\nRed Side Team: geek fam id\n  - Red Picks : Yu Zhong, Akai, Valentina, Irithel, Angela\n  - Red Bans  : Baxia, Fredrinn, Kaja, Claude, Karrie\nResult: RED Side Victory (geek fam id won)\nKey Observation: geek fam id won on RED side executing the draft [Yu Zhong, Akai, Valentina, Irithel, Angela].\n"
+    },
+    {
+      "document_id": "match_ev_match-mpl-id-s12-r2m1-g5",
+      "rank": 2,
+      "score": 1.0,
+      "source": "matches_extended.csv",
+      "date": "2023-10-15",
+      "patch": "1.8.20",
+      "source_type": "esports_match_record",
+      "title": "Match Evidence: match-mpl-id-s12-r2m1-g5 (RED Win)",
+      "text": "Competitive Tournament Match Evidence: match-mpl-id-s12-r2m1-g5\nTournament: MPL Indonesia Season 12 (Playoffs) | Format: BO3 (Game 5)\nDate: 2023-10-15 | Patch: 1.8.20\nDuration: 25:52 (1552 seconds)\nBlue Side Team: rrq\n  - Blue Picks: Terizla, Martis, Edith, Bruno, Diggie\n  - Blue Bans : Mathilda, Valentina, Rafaela, Paquito, X.Borg\nRed Side Team: Geek Fam ID\n  - Red Picks : Yu Zhong, Akai, Faramis, Irithel, Ruby\n  - Red Bans  : Baxia, Fredrinn, Angela, Claude, Ixia\nResult: RED Side Victory (Geek Fam ID won)\nKey Observation: Geek Fam ID won on RED side executing the draft [Yu Zhong, Akai, Faramis, Irithel, Ruby].\n"
+    },
+    {
+      "document_id": "match_ev_match-mpl-id-s12-r2m1-g2",
+      "rank": 3,
+      "score": 0.995,
+      "source": "matches_extended.csv",
+      "date": "2023-10-15",
+      "patch": "1.8.20",
+      "source_type": "esports_match_record",
+      "title": "Match Evidence: match-mpl-id-s12-r2m1-g2 (RED Win)",
+      "text": "Competitive Tournament Match Evidence: match-mpl-id-s12-r2m1-g2\nTournament: MPL Indonesia Season 12 (Playoffs) | Format: BO3 (Game 2)\nDate: 2023-10-15 | Patch: 1.8.20\nDuration: 22:35 (1355 seconds)\nBlue Side Team: Geek Fam ID\n  - Blue Picks: Lapu-Lapu, Martis, Angela, Bruno, Minotaur\n  - Blue Bans : Baxia, Fredrinn, Edith, Novaria, Rafaela\nRed Side Team: rrq\n  - Red Picks : Yu Zhong, Akai, Cecilion, Irithel, Kaja\n  - Red Bans  : Valentina, Mathilda, Faramis, Ruby, Terizla\nResult: RED Side Victory (rrq won)\nKey Observation: rrq won on RED side executing the draft [Yu Zhong, Akai, Cecilion, Irithel, Kaja].\n"
+    }
+  ]
+}

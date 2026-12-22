@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.7.44",
+    "date": "2023-01-12",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "BLUE",
+    "tournament": "M4 World Championship",
+    "match_id": "match-m4-world-championship-r3m2-g2",
+    "season": "4",
+    "blue_team": "RRQ Akira",
+    "red_team": "The Valley",
+    "blue_picks": "Grock, Akai, Pharsa, Karrie, Chou",
+    "red_picks": "Yz, Granger, Yve, Harith, Khufra"
+  },
+  "document_id": "match_ev_match-m4-world-championship-r3m2-g2",
+  "title": "Match Evidence: match-m4-world-championship-r3m2-g2 (BLUE Win)",
+  "text": "Competitive Tournament Match Evidence: match-m4-world-championship-r3m2-g2\nTournament: M4 World Championship (Knockout Stage) | Format: BO5 (Game 2)\nDate: 2023-01-12 | Patch: 1.7.44\nDuration: 20:05 (1205 seconds)\nBlue Side Team: RRQ Akira\n  - Blue Picks: Grock, Akai, Pharsa, Karrie, Chou\n  - Blue Bans : Gloo, Lolita, Joy, Barats, Beatrix\nRed Side Team: The Valley\n  - Red Picks : Yz, Granger, Yve, Harith, Khufra\n  - Red Bans  : Wanwan, Benedetta, Kaja, Ling, Lapu-Lapu\nResult: BLUE Side Victory (RRQ Akira won)\nKey Observation: RRQ Akira won on BLUE side executing the draft [Grock, Akai, Pharsa, Karrie, Chou].\n"
+}

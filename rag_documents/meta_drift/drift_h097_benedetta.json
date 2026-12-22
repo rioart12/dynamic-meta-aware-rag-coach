@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "source": "meta_drift.csv",
+    "patch": "2.1.88",
+    "date": "2026-08-20",
+    "hero": "Benedetta",
+    "source_type": "derived_drift_analytics",
+    "document_type": "meta_drift",
+    "shift_category": "META_COLLAPSE",
+    "tier_step_delta": -3
+  },
+  "document_id": "drift_h097_benedetta",
+  "title": "Meta Drift Analysis: Benedetta (A -> D (-3))",
+  "text": "Meta Drift Report: Benedetta (Role: Fighter, Lane: nan)\nChronological Transition: Patch 1.8.44 -> Patch 2.1.88\nTier Evolution: A -> D (-3)\nContest Rate Shift: +12.98% (Pick Shift: +6.49%, Ban Shift: +6.49%)\nObserved Win Rate Shift: +0.00%\nDrift Magnitude Score: 23.19/100 | Classification: META_COLLAPSE\nCoaching Implication: Benedetta experienced a Meta Collapse. Priority in draft planning should be adjusted accordingly.\n"
+}

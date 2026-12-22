@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.7.44",
+    "date": "2023-01-13",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "BLUE",
+    "tournament": "M4 World Championship",
+    "match_id": "match-m4-world-championship-r4m4-g2",
+    "season": "4",
+    "blue_team": "ONIC",
+    "red_team": "The Valley",
+    "blue_picks": "Grock, Karina, Yve, Moskov, Chou",
+    "red_picks": "Gloo, Barats, Lylia, Karrie, Khufra"
+  },
+  "document_id": "match_ev_match-m4-world-championship-r4m4-g2",
+  "title": "Match Evidence: match-m4-world-championship-r4m4-g2 (BLUE Win)",
+  "text": "Competitive Tournament Match Evidence: match-m4-world-championship-r4m4-g2\nTournament: M4 World Championship (Knockout Stage) | Format: BO5 (Game 2)\nDate: 2023-01-13 | Patch: 1.7.44\nDuration: 21:25 (1285 seconds)\nBlue Side Team: ONIC\n  - Blue Picks: Grock, Karina, Yve, Moskov, Chou\n  - Blue Bans : Lolita, Fredrinn, Joy, Mathilda, Valentina\nRed Side Team: The Valley\n  - Red Picks : Gloo, Barats, Lylia, Karrie, Khufra\n  - Red Bans  : Fanny, Wanwan, Hayabusa, Kaja, Lesley\nResult: BLUE Side Victory (ONIC won)\nKey Observation: ONIC won on BLUE side executing the draft [Grock, Karina, Yve, Moskov, Chou].\n"
+}

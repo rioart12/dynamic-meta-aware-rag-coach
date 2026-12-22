@@ -1,0 +1,14 @@
+{
+  "metadata": {
+    "source": "mlbb_api/patches/1.8.30",
+    "patch": "1.8.30",
+    "date": "2023-11-07",
+    "hero": "EQUIPMENT",
+    "source_type": "official_patch_notes",
+    "document_type": "patch_changes",
+    "change_type": "ADJUSTMENT"
+  },
+  "document_id": "patch_1.8.30_034_weakness_finder",
+  "title": "Patch 1.8.30 - Weakness Finder (ADJUSTMENT)",
+  "text": "Patch 1.8.30 Balance Adjustment for EQUIPMENT: Weakness Finder\nRelease Date: 2023-11-07 | Season: 30\nAdjustment Type: ADJUSTMENT\nDeveloper Rationale / Summary: nan\nStat & Skill Detail Changes: Basic Attacks slow enemies' Movement Speed by 90% and Attack Speed by 50% for 0.5s Cooldown: 10s. Every Basic Attack reduces it by 1s, down to 3s\n"
+}

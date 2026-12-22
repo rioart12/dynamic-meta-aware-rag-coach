@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.8.44",
+    "date": "2023-12-11",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "RED",
+    "tournament": "M5 World Championship",
+    "match_id": "match-m5-ko-09-g2",
+    "season": "5",
+    "blue_team": "Burmese Ghouls",
+    "red_team": "See You Soon",
+    "blue_picks": "Lapu-Lapu, Baxia, Lylia, Bruno, Mathilda",
+    "red_picks": "Arlott, Martis, Valentina, Claude, Minotaur"
+  },
+  "document_id": "match_ev_match-m5-ko-09-g2",
+  "title": "Match Evidence: match-m5-ko-09-g2 (RED Win)",
+  "text": "Competitive Tournament Match Evidence: match-m5-ko-09-g2\nTournament: M5 World Championship (Knockout Stage) | Format: BO5 (Game 2)\nDate: 2023-12-11 | Patch: 1.8.44\nDuration: 15:13 (913 seconds)\nBlue Side Team: Burmese Ghouls\n  - Blue Picks: Lapu-Lapu, Baxia, Lylia, Bruno, Mathilda\n  - Blue Bans : Kaja, Faramis, Joy, Lancelot, Tigreal\nRed Side Team: See You Soon\n  - Red Picks : Arlott, Martis, Valentina, Claude, Minotaur\n  - Red Bans  : Wanwan, Nolan, Guinevere, Angela, Diggie\nResult: RED Side Victory (See You Soon won)\nKey Observation: See You Soon won on RED side executing the draft [Arlott, Martis, Valentina, Claude, Minotaur].\n"
+}

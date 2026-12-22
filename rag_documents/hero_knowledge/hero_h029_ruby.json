@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "source": "hero_meta.csv",
+    "patch": "2.1.88",
+    "date": "2026-08-20",
+    "hero": "Ruby",
+    "source_type": "structured_feature_store",
+    "document_type": "hero_knowledge",
+    "role": "Fighter",
+    "tier": "B"
+  },
+  "document_id": "hero_kb_h029",
+  "title": "Hero Knowledge Profile: Ruby",
+  "text": "Hero: Ruby (ID: h029)\nPrimary Role: Fighter | Secondary: None\nRecommended Lane: nan\nDamage Type: physical | Resource: mana\nSpecialties: Crowd Control, Regen\nBase Attributes (Lvl 1): HP=2331 (+185.0/lvl), Phys Atk=129 (+6.93/lvl), Phys Def=18, Magic Def=10, Move Speed=260\nCurrent Meta Tier: Tier B\nPro Tournament Stats: Win Rate=0.75, Contest Rate=0.2105, Category=LOW_CONTEST\nKey Counters: Phoveus (100.0%); Yu Zhong (100.0%)\nKey Synergies: Claude (100.0%); Lylia (66.7%); Terizla (66.7%); Guinevere (100.0%)\n"
+}

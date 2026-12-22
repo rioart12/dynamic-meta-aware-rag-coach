@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "source": "meta_drift.csv",
+    "patch": "2.1.88",
+    "date": "2026-08-20",
+    "hero": "Gord",
+    "source_type": "derived_drift_analytics",
+    "document_type": "meta_drift",
+    "shift_category": "META_COLLAPSE",
+    "tier_step_delta": -4
+  },
+  "document_id": "drift_h023_gord",
+  "title": "Meta Drift Analysis: Gord (SS -> C (-4))",
+  "text": "Meta Drift Report: Gord (Role: Mage, Lane: Mid)\nChronological Transition: Patch 1.8.44 -> Patch 2.1.88\nTier Evolution: SS -> C (-4)\nContest Rate Shift: +7.72% (Pick Shift: +1.23%, Ban Shift: +6.49%)\nObserved Win Rate Shift: +0.00%\nDrift Magnitude Score: 27.09/100 | Classification: META_COLLAPSE\nCoaching Implication: Gord experienced a Meta Collapse. Priority in draft planning should be adjusted accordingly.\n"
+}

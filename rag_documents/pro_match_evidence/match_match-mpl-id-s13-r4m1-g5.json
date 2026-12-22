@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.8.84",
+    "date": "2024-06-09",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "BLUE",
+    "tournament": "MPL Indonesia Season 13",
+    "match_id": "match-mpl-id-s13-r4m1-g5",
+    "season": "13",
+    "blue_team": "evos",
+    "red_team": "onic",
+    "blue_picks": "X.Borg, Fredrinn, Faramis, Beatrix, Franco",
+    "red_picks": "Uranus, Nolan, Valentina, Roger, Grock"
+  },
+  "document_id": "match_ev_match-mpl-id-s13-r4m1-g5",
+  "title": "Match Evidence: match-mpl-id-s13-r4m1-g5 (BLUE Win)",
+  "text": "Competitive Tournament Match Evidence: match-mpl-id-s13-r4m1-g5\nTournament: MPL Indonesia Season 13 (Playoffs) | Format: BO7 (Game 5)\nDate: 2024-06-09 | Patch: 1.8.84\nDuration: 21:55 (1315 seconds)\nBlue Side Team: evos\n  - Blue Picks: X.Borg, Fredrinn, Faramis, Beatrix, Franco\n  - Blue Bans : Kadita, Luo Yi, Angela, Julian, Fanny\nRed Side Team: onic\n  - Red Picks : Uranus, Nolan, Valentina, Roger, Grock\n  - Red Bans  : Harith, Moskov, Chip, Karrie, Natan\nResult: BLUE Side Victory (evos won)\nKey Observation: evos won on BLUE side executing the draft [X.Borg, Fredrinn, Faramis, Beatrix, Franco].\n"
+}

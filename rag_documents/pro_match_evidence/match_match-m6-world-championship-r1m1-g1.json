@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.9.32",
+    "date": "2024-12-07",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "BLUE",
+    "tournament": "M6 World Championship",
+    "match_id": "match-m6-world-championship-r1m1-g1",
+    "season": "6",
+    "blue_team": "Fnatic ONIC PH",
+    "red_team": "Selangor Red Giants",
+    "blue_picks": "Edith, Suyou, Pharsa, Bruno, Khaleed",
+    "red_picks": "Terizla, Julian, Luo Yi, Moskov, Chou"
+  },
+  "document_id": "match_ev_match-m6-world-championship-r1m1-g1",
+  "title": "Match Evidence: match-m6-world-championship-r1m1-g1 (BLUE Win)",
+  "text": "Competitive Tournament Match Evidence: match-m6-world-championship-r1m1-g1\nTournament: M6 World Championship (Knockout Stage) | Format: BO3 (Game 1)\nDate: 2024-12-07 | Patch: 1.9.32\nDuration: 19:57 (1197 seconds)\nBlue Side Team: Fnatic ONIC PH\n  - Blue Picks: Edith, Suyou, Pharsa, Bruno, Khaleed\n  - Blue Bans : Hylos, Alpha, Hilda, Fredrinn, Nolan\nRed Side Team: Selangor Red Giants\n  - Red Picks : Terizla, Julian, Luo Yi, Moskov, Chou\n  - Red Bans  : Fanny, Zhuxin, Joy, Cecilion, Gatotkaca\nResult: BLUE Side Victory (Fnatic ONIC PH won)\nKey Observation: Fnatic ONIC PH won on BLUE side executing the draft [Edith, Suyou, Pharsa, Bruno, Khaleed].\n"
+}

@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.9.20",
+    "date": "2024-10-27",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "BLUE",
+    "tournament": "MPL Indonesia Season 14",
+    "match_id": "match-mpl-id-s14-r4m1-g4",
+    "season": "14",
+    "blue_team": "team liquid id",
+    "red_team": "rrq",
+    "blue_picks": "Hylos, Suyou, Zhuxin, Beatrix, Khaleed",
+    "red_picks": "Hilda, Bane, Aurora, Natan, Mathilda"
+  },
+  "document_id": "match_ev_match-mpl-id-s14-r4m1-g4",
+  "title": "Match Evidence: match-mpl-id-s14-r4m1-g4 (BLUE Win)",
+  "text": "Competitive Tournament Match Evidence: match-mpl-id-s14-r4m1-g4\nTournament: MPL Indonesia Season 14 (Playoffs) | Format: BO7 (Game 4)\nDate: 2024-10-27 | Patch: 1.9.20\nDuration: 13:24 (804 seconds)\nBlue Side Team: team liquid id\n  - Blue Picks: Hylos, Suyou, Zhuxin, Beatrix, Khaleed\n  - Blue Bans : Phoveus, Alpha, Chip, Faramis, Irithel\nRed Side Team: rrq\n  - Red Picks : Hilda, Bane, Aurora, Natan, Mathilda\n  - Red Bans  : Fanny, Chou, Yve, Akai, Benedetta\nResult: BLUE Side Victory (team liquid id won)\nKey Observation: team liquid id won on BLUE side executing the draft [Hylos, Suyou, Zhuxin, Beatrix, Khaleed].\n"
+}

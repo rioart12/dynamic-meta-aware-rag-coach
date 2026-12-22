@@ -1,0 +1,120 @@
+{
+  "query_id": "RAG-Q05-01",
+  "query_type": "Patch Adaptation",
+  "decision_date": "2023-11-10",
+  "decision_patch": "1.8.30",
+  "query_text": "Dampak penyesuaian balance Patch 1.8.30 terhadap mekanik dash Joy dan atribut HP Masha",
+  "retrieval_method": "dynamic_meta_aware",
+  "evidence": [
+    {
+      "document_id": "patch_1.8.30_001_masha",
+      "rank": 1,
+      "source": "mlbb_api/patches/1.8.30",
+      "date": "2023-11-07",
+      "patch": "1.8.30",
+      "source_type": "official_patch_notes",
+      "document_type": "patch_changes",
+      "title": "Patch 1.8.30 - Masha (ADJUSTMENT)",
+      "text": "Patch 1.8.30 Balance Adjustment for HERO: Masha\nRelease Date: 2023-11-07 | Season: 30\nAdjustment Type: ADJUSTMENT\nDeveloper Rationale / Summary: As the only hero with 3 HP bars, Masha lacks the appropriate skills and strength when facing other heroes. We're making her more aggressive by differentiating her 3 HP bars and making each skill cast count, while allowing her to enter and exit the fight at will under certain conditions. In the meantime, players will have to be more careful with the timing of each skill cast (especially with only one HP bar left) as she has lost some of her durability advantages. We're also adding the Jungle as her secondary position and changing her default Battle Setup. (Masha needs equipment to provide extra Attack Speed and HP Regen rather than Defense.)\nStat & Skill Detail Changes: Attributes Basic Attack Speed: 1.05 → 0.96 Attack Speed Growth/Level: 1% → 3.5% Base Hybrid Defense: 10 → 15 Passive - Ancient Strength Removed Effect: Attack Speed increases with\n"
+    },
+    {
+      "document_id": "patch_1.8.30_005_khaleed",
+      "rank": 2,
+      "source": "mlbb_api/patches/1.8.30",
+      "date": "2023-11-07",
+      "patch": "1.8.30",
+      "source_type": "official_patch_notes",
+      "document_type": "patch_changes",
+      "title": "Patch 1.8.30 - Khaleed (ADJUSTMENT)",
+      "text": "Patch 1.8.30 Balance Adjustment for HERO: Khaleed\nRelease Date: 2023-11-07 | Season: 30\nAdjustment Type: ADJUSTMENT\nDeveloper Rationale / Summary: We're making Khaleed's skills easier to use.\nStat & Skill Detail Changes: Skill 1 - Desert Tornado The skill will now cast 3 times with or without hitting a target. Slightly increased the dash speed. Base Damage: 180-480 + 125% Physical Attack → 200-525 +\n"
+    },
+    {
+      "document_id": "patch_1.8.30_003_joy",
+      "rank": 3,
+      "source": "mlbb_api/patches/1.8.30",
+      "date": "2023-11-07",
+      "patch": "1.8.30",
+      "source_type": "official_patch_notes",
+      "document_type": "patch_changes",
+      "title": "Patch 1.8.30 - Joy (ADJUSTMENT)",
+      "text": "Patch 1.8.30 Balance Adjustment for HERO: Joy\nRelease Date: 2023-11-07 | Season: 30\nAdjustment Type: ADJUSTMENT\nDeveloper Rationale / Summary: Experimental adjustments: We wanted to make it easier for Joy's opponents to deal with her, while at the same time making her less difficult to play. Joy's enemy can now interrupt her Skill 2 with CCs. Joy should now look for the right time to enter the fight. But she still has options if her Skill 2 is interrupted.\nStat & Skill Detail Changes: Skill 2 - Meow, Rhythm of Joy! Removed Effect: Immune to control effects during \"Beat Time!\" Cooldown: 12-9s → 8s at all levels Ultimate - Ha, Electrifying Beats! Her Ulti\n"
+    },
+    {
+      "document_id": "patch_1.8.30_000_moskov",
+      "rank": 4,
+      "source": "mlbb_api/patches/1.8.30",
+      "date": "2023-11-07",
+      "patch": "1.8.30",
+      "source_type": "official_patch_notes",
+      "document_type": "patch_changes",
+      "title": "Patch 1.8.30 - Moskov (ADJUSTMENT)",
+      "text": "Patch 1.8.30 Balance Adjustment for HERO: Moskov\nRelease Date: 2023-11-07 | Season: 30\nAdjustment Type: ADJUSTMENT\nDeveloper Rationale / Summary: Pursuer & Finisher\nStat & Skill Detail Changes: Attributes Physical Attack Growth: 15.5 → 12.5 Base HP: 2455 → 2255 Passive - {{ai|Moskov|Spear of Quiescence\n"
+    },
+    {
+      "document_id": "patch_1.8.30_033_favor",
+      "rank": 5,
+      "source": "mlbb_api/patches/1.8.30",
+      "date": "2023-11-07",
+      "patch": "1.8.30",
+      "source_type": "official_patch_notes",
+      "document_type": "patch_changes",
+      "title": "Patch 1.8.30 - Favor (ADJUSTMENT)",
+      "text": "Patch 1.8.30 Balance Adjustment for EQUIPMENT: Favor\nRelease Date: 2023-11-07 | Season: 30\nAdjustment Type: ADJUSTMENT\nDeveloper Rationale / Summary: When combined, the new Support Emblem, Flask of the Oasis and the Favor blessing can give non-healer Support heroes an overpowered single healing ability, so we're slightly reducing the amount of HP restored with Favor.\nStat & Skill Detail Changes: Regen: 300-750 → 240-600\n"
+    },
+    {
+      "document_id": "patch_1.8.30_040_impure_rage",
+      "rank": 6,
+      "source": "mlbb_api/patches/1.8.30",
+      "date": "2023-11-07",
+      "patch": "1.8.30",
+      "source_type": "official_patch_notes",
+      "document_type": "patch_changes",
+      "title": "Patch 1.8.30 - Impure Rage (ADJUSTMENT)",
+      "text": "Patch 1.8.30 Balance Adjustment for EQUIPMENT: Impure Rage\nRelease Date: 2023-11-07 | Season: 30\nAdjustment Type: ADJUSTMENT\nDeveloper Rationale / Summary: nan\nStat & Skill Detail Changes: Damage: 50-260 → 44-240\n"
+    },
+    {
+      "document_id": "patch_1.8.30_035_assassin_emblem",
+      "rank": 7,
+      "source": "mlbb_api/patches/1.8.30",
+      "date": "2023-11-07",
+      "patch": "1.8.30",
+      "source_type": "official_patch_notes",
+      "document_type": "patch_changes",
+      "title": "Patch 1.8.30 - Assassin Emblem (ADJUSTMENT)",
+      "text": "Patch 1.8.30 Balance Adjustment for EQUIPMENT: Assassin Emblem\nRelease Date: 2023-11-07 | Season: 30\nAdjustment Type: ADJUSTMENT\nDeveloper Rationale / Summary: nan\nStat & Skill Detail Changes: Adaptive Penetration 16 → 14\n"
+    },
+    {
+      "document_id": "patch_1.8.30_037_master_assassin",
+      "rank": 8,
+      "source": "mlbb_api/patches/1.8.30",
+      "date": "2023-11-07",
+      "patch": "1.8.30",
+      "source_type": "official_patch_notes",
+      "document_type": "patch_changes",
+      "title": "Patch 1.8.30 - Master Assassin (ADJUSTMENT)",
+      "text": "Patch 1.8.30 Balance Adjustment for EQUIPMENT: Master Assassin\nRelease Date: 2023-11-07 | Season: 30\nAdjustment Type: ADJUSTMENT\nDeveloper Rationale / Summary: nan\nStat & Skill Detail Changes: Damage Increase 5% → 7%\n"
+    },
+    {
+      "document_id": "patch_1.8.30_036_wilderness_blessing",
+      "rank": 9,
+      "source": "mlbb_api/patches/1.8.30",
+      "date": "2023-11-07",
+      "patch": "1.8.30",
+      "source_type": "official_patch_notes",
+      "document_type": "patch_changes",
+      "title": "Patch 1.8.30 - Wilderness Blessing (ADJUSTMENT)",
+      "text": "Patch 1.8.30 Balance Adjustment for EQUIPMENT: Wilderness Blessing\nRelease Date: 2023-11-07 | Season: 30\nAdjustment Type: ADJUSTMENT\nDeveloper Rationale / Summary: nan\nStat & Skill Detail Changes: Movement Speed Boost 15% → 10%\n"
+    },
+    {
+      "document_id": "patch_1.8.30_038_killing_spree",
+      "rank": 10,
+      "source": "mlbb_api/patches/1.8.30",
+      "date": "2023-11-07",
+      "patch": "1.8.30",
+      "source_type": "official_patch_notes",
+      "document_type": "patch_changes",
+      "title": "Patch 1.8.30 - Killing Spree (ADJUSTMENT)",
+      "text": "Patch 1.8.30 Balance Adjustment for EQUIPMENT: Killing Spree\nRelease Date: 2023-11-07 | Season: 30\nAdjustment Type: ADJUSTMENT\nDeveloper Rationale / Summary: nan\nStat & Skill Detail Changes: Movement Speed Boost 15% → 20%\n"
+    }
+  ]
+}

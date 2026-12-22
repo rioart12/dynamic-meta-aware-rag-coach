@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "source": "hero_meta.csv",
+    "patch": "2.1.88",
+    "date": "2026-08-20",
+    "hero": "Roger",
+    "source_type": "structured_feature_store",
+    "document_type": "hero_knowledge",
+    "role": "Fighter",
+    "tier": "D"
+  },
+  "document_id": "hero_kb_h039",
+  "title": "Hero Knowledge Profile: Roger",
+  "text": "Hero: Roger (ID: h039)\nPrimary Role: Fighter | Secondary: Marksman\nRecommended Lane: Jungle\nDamage Type: physical | Resource: mana\nSpecialties: Finisher, Burst\nBase Attributes (Lvl 1): HP=2530 (+168.5/lvl), Phys Atk=128 (+13.5/lvl), Phys Def=22, Magic Def=15, Move Speed=240\nCurrent Meta Tier: Tier D\nPro Tournament Stats: Win Rate=nan, Contest Rate=nan, Category=nan\nKey Counters: No hard counters recorded\nKey Synergies: No established synergies recorded\n"
+}

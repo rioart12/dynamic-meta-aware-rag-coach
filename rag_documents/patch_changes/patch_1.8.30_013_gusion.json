@@ -1,0 +1,14 @@
+{
+  "metadata": {
+    "source": "mlbb_api/patches/1.8.30",
+    "patch": "1.8.30",
+    "date": "2023-11-07",
+    "hero": "Gusion",
+    "source_type": "official_patch_notes",
+    "document_type": "patch_changes",
+    "change_type": "ADJUSTMENT"
+  },
+  "document_id": "patch_1.8.30_013_gusion",
+  "title": "Patch 1.8.30 - Gusion (ADJUSTMENT)",
+  "text": "Patch 1.8.30 Balance Adjustment for HERO: Gusion\nRelease Date: 2023-11-07 | Season: 30\nAdjustment Type: ADJUSTMENT\nDeveloper Rationale / Summary: Most of Gusion's combos rely on him recalling his daggers, and we don't want Gusion players to go through a series of complicated maneuvers only to have the final step interrupted by factors beyond their control, making it all go to waste!\nStat & Skill Detail Changes: Skill 1 - Sword Spike Gusion is immune to control effects when he moves behind the marked target.\n"
+}

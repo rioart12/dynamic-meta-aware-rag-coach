@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.9.32",
+    "date": "2024-12-08",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "BLUE",
+    "tournament": "M6 World Championship",
+    "match_id": "match-m6-world-championship-r2m2-g1",
+    "season": "6",
+    "blue_team": "Team Liquid ID",
+    "red_team": "RRQ Hoshi",
+    "blue_picks": "Hilda, Suyou, Zhuxin, Harith, Chip",
+    "red_picks": "Gatotkaca, Joy, Valentina, Claude, Chou"
+  },
+  "document_id": "match_ev_match-m6-world-championship-r2m2-g1",
+  "title": "Match Evidence: match-m6-world-championship-r2m2-g1 (BLUE Win)",
+  "text": "Competitive Tournament Match Evidence: match-m6-world-championship-r2m2-g1\nTournament: M6 World Championship (Knockout Stage) | Format: BO5 (Game 1)\nDate: 2024-12-08 | Patch: 1.9.32\nDuration: 14:02 (842 seconds)\nBlue Side Team: Team Liquid ID\n  - Blue Picks: Hilda, Suyou, Zhuxin, Harith, Chip\n  - Blue Bans : Bruno, Wanwan, Yve, Phoveus, Granger\nRed Side Team: RRQ Hoshi\n  - Red Picks : Gatotkaca, Joy, Valentina, Claude, Chou\n  - Red Bans  : Fanny, Gloo, Mathilda, Belerick, Khaleed\nResult: BLUE Side Victory (Team Liquid ID won)\nKey Observation: Team Liquid ID won on BLUE side executing the draft [Hilda, Suyou, Zhuxin, Harith, Chip].\n"
+}

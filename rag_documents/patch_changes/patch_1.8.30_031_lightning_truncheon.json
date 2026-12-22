@@ -1,0 +1,14 @@
+{
+  "metadata": {
+    "source": "mlbb_api/patches/1.8.30",
+    "patch": "1.8.30",
+    "date": "2023-11-07",
+    "hero": "EQUIPMENT",
+    "source_type": "official_patch_notes",
+    "document_type": "patch_changes",
+    "change_type": "ADJUSTMENT"
+  },
+  "document_id": "patch_1.8.30_031_lightning_truncheon",
+  "title": "Patch 1.8.30 - Lightning Truncheon (ADJUSTMENT)",
+  "text": "Patch 1.8.30 Balance Adjustment for EQUIPMENT: Lightning Truncheon\nRelease Date: 2023-11-07 | Season: 30\nAdjustment Type: ADJUSTMENT\nDeveloper Rationale / Summary: We want to give some Mages good mobility by enhancing this equipment, and remove the strong binding between this equipment and the Clock of Destiny.\nStat & Skill Detail Changes: Unique Passive - Resonate New Effect: When triggering the damage, increase Movement Speed by 30% for 2s. Damage: 35% Mana - 450 → 120% Magic Power\n"
+}

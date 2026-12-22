@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.7.44",
+    "date": "2023-01-08",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "RED",
+    "tournament": "M4 World Championship",
+    "match_id": "match-m4-world-championship-r2m3-g2",
+    "season": "4",
+    "blue_team": "Todak",
+    "red_team": "RRQ Hoshi",
+    "blue_picks": "Yz, Ling, Kadita, Claude, Chou",
+    "red_picks": "Grock, Hayabusa, Yve, Harith, Hilda"
+  },
+  "document_id": "match_ev_match-m4-world-championship-r2m3-g2",
+  "title": "Match Evidence: match-m4-world-championship-r2m3-g2 (RED Win)",
+  "text": "Competitive Tournament Match Evidence: match-m4-world-championship-r2m3-g2\nTournament: M4 World Championship (Knockout Stage) | Format: BO5 (Game 2)\nDate: 2023-01-08 | Patch: 1.7.44\nDuration: 26:42 (1602 seconds)\nBlue Side Team: Todak\n  - Blue Picks: Yz, Ling, Kadita, Claude, Chou\n  - Blue Bans : Fanny, Joy, Gloo, Beatrix, Brody\nRed Side Team: RRQ Hoshi\n  - Red Picks : Grock, Hayabusa, Yve, Harith, Hilda\n  - Red Bans  : Kaja, Wanwan, Karrie, Valentina, Martis\nResult: RED Side Victory (RRQ Hoshi won)\nKey Observation: RRQ Hoshi won on RED side executing the draft [Grock, Hayabusa, Yve, Harith, Hilda].\n"
+}

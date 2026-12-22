@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "source": "hero_meta.csv",
+    "patch": "2.1.88",
+    "date": "2026-08-20",
+    "hero": "Lylia",
+    "source_type": "structured_feature_store",
+    "document_type": "hero_knowledge",
+    "role": "Mage",
+    "tier": "B"
+  },
+  "document_id": "hero_kb_h086",
+  "title": "Hero Knowledge Profile: Lylia",
+  "text": "Hero: Lylia (ID: h086)\nPrimary Role: Mage | Secondary: None\nRecommended Lane: Mid\nDamage Type: magic | Resource: mana\nSpecialties: Push, Damage\nBase Attributes (Lvl 1): HP=2501 (+134.5/lvl), Phys Atk=113 (+6.71/lvl), Phys Def=17, Magic Def=15, Move Speed=245\nCurrent Meta Tier: Tier B\nPro Tournament Stats: Win Rate=0.2857, Contest Rate=0.6667, Category=MEDIUM_CONTEST\nKey Counters: Valentina (63.6%); Khaleed (85.7%); Wanwan (80.0%); Mathilda (60.0%)\nKey Synergies: Gloo (100.0%); Khaleed (50.0%); Ixia (50.0%); Nolan (100.0%)\n"
+}

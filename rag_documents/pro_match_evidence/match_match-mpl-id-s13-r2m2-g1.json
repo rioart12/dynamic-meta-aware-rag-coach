@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.8.84",
+    "date": "2024-06-09",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "BLUE",
+    "tournament": "MPL Indonesia Season 13",
+    "match_id": "match-mpl-id-s13-r2m2-g1",
+    "season": "13",
+    "blue_team": "evos",
+    "red_team": "btr",
+    "blue_picks": "Yu Zhong, Baxia, Novaria, Harith, Minotaur",
+    "red_picks": "Cici, Fredrinn, Valentina, Natan, Franco"
+  },
+  "document_id": "match_ev_match-mpl-id-s13-r2m2-g1",
+  "title": "Match Evidence: match-mpl-id-s13-r2m2-g1 (BLUE Win)",
+  "text": "Competitive Tournament Match Evidence: match-mpl-id-s13-r2m2-g1\nTournament: MPL Indonesia Season 13 (Playoffs) | Format: BO5 (Game 1)\nDate: 2024-06-09 | Patch: 1.8.84\nDuration: 14:51 (891 seconds)\nBlue Side Team: evos\n  - Blue Picks: Yu Zhong, Baxia, Novaria, Harith, Minotaur\n  - Blue Bans : Mathilda, Angela, Chip, Kaja, Paquito\nRed Side Team: btr\n  - Red Picks : Cici, Fredrinn, Valentina, Natan, Franco\n  - Red Bans  : X.Borg, Luo Yi, Moskov, Alpha, Nolan\nResult: BLUE Side Victory (evos won)\nKey Observation: evos won on BLUE side executing the draft [Yu Zhong, Baxia, Novaria, Harith, Minotaur].\n"
+}

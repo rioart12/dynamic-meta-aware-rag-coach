@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "source": "hero_meta.csv",
+    "patch": "2.1.88",
+    "date": "2026-08-20",
+    "hero": "Gatotkaca",
+    "source_type": "structured_feature_store",
+    "document_type": "hero_knowledge",
+    "role": "Tank",
+    "tier": "B"
+  },
+  "document_id": "hero_kb_h041",
+  "title": "Hero Knowledge Profile: Gatotkaca",
+  "text": "Hero: Gatotkaca (ID: h041)\nPrimary Role: Tank | Secondary: Fighter\nRecommended Lane: Roam\nDamage Type: magic | Resource: none\nSpecialties: Crowd Control, Burst\nBase Attributes (Lvl 1): HP=2629 (+210.0/lvl), Phys Atk=128 (+7.14/lvl), Phys Def=10, Magic Def=15, Move Speed=260\nCurrent Meta Tier: Tier B\nPro Tournament Stats: Win Rate=nan, Contest Rate=nan, Category=nan\nKey Counters: No hard counters recorded\nKey Synergies: No established synergies recorded\n"
+}

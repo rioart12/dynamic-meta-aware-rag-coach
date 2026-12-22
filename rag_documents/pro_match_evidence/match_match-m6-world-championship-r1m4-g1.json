@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.9.32",
+    "date": "2024-12-07",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "RED",
+    "tournament": "M6 World Championship",
+    "match_id": "match-m6-world-championship-r1m4-g1",
+    "season": "6",
+    "blue_team": "Team Spirit",
+    "red_team": "Team Liquid ID",
+    "blue_picks": "Arlott, Suyou, Luo Yi, Granger, Hylos",
+    "red_picks": "Gloo, Alpha, Yve, Bruno, Khaleed"
+  },
+  "document_id": "match_ev_match-m6-world-championship-r1m4-g1",
+  "title": "Match Evidence: match-m6-world-championship-r1m4-g1 (RED Win)",
+  "text": "Competitive Tournament Match Evidence: match-m6-world-championship-r1m4-g1\nTournament: M6 World Championship (Knockout Stage) | Format: BO3 (Game 1)\nDate: 2024-12-07 | Patch: 1.9.32\nDuration: 14:08 (848 seconds)\nBlue Side Team: Team Spirit\n  - Blue Picks: Arlott, Suyou, Luo Yi, Granger, Hylos\n  - Blue Bans : Angela, Hilda, Zhuxin, Chou, Gatotkaca\nRed Side Team: Team Liquid ID\n  - Red Picks : Gloo, Alpha, Yve, Bruno, Khaleed\n  - Red Bans  : Fanny, Mathilda, Joy, Cecilion, Vexana\nResult: RED Side Victory (Team Liquid ID won)\nKey Observation: Team Liquid ID won on RED side executing the draft [Gloo, Alpha, Yve, Bruno, Khaleed].\n"
+}

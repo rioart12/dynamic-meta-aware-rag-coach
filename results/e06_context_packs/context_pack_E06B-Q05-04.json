@@ -1,0 +1,44 @@
+{
+  "query_id": "E06B-Q05-04",
+  "sub_experiment": "E06-B_Temporal_Conflict",
+  "query_type": "Patch Adaptation",
+  "query_date": "2026-08-20",
+  "target_patch": "2.1.95",
+  "query_text": "Analisis dampak perubahan balance Patch 2.1.95 terhadap jarak poke dan vision Novaria per 20 Agustus 2026",
+  "retrieval_method": "dynamic_meta_aware",
+  "evidence": [
+    {
+      "document_id": "patch_2.1.95_147_novaria",
+      "rank": 1,
+      "score": 0.9265,
+      "source": "mlbb_api/patches/2.1.95",
+      "date": "2026-08-04",
+      "patch": "2.1.95",
+      "source_type": "official_patch_notes",
+      "title": "Patch 2.1.95 - Novaria (BUFF)",
+      "text": "Patch 2.1.95 Balance Adjustment for HERO: Novaria\nRelease Date: 2026-08-04 | Season: 35\nAdjustment Type: BUFF\nDeveloper Rationale / Summary: We've noticed that Novaria's Skill 2 had too large a gap between average and high-level performance. To address this, we've made it easier to use effectively without lowering its high-end potential.\nStat & Skill Detail Changes: Skill 2 - Astral Recall {{TextID|buff\n"
+    },
+    {
+      "document_id": "patch_2.1.95_146_gord",
+      "rank": 2,
+      "score": 0.7912,
+      "source": "mlbb_api/patches/2.1.95",
+      "date": "2026-08-04",
+      "patch": "2.1.95",
+      "source_type": "official_patch_notes",
+      "title": "Patch 2.1.95 - Gord (NERF)",
+      "text": "Patch 2.1.95 Balance Adjustment for HERO: Gord\nRelease Date: 2026-08-04 | Season: 35\nAdjustment Type: NERF\nDeveloper Rationale / Summary: Slightly reduced his early-to-mid-game damage output.\nStat & Skill Detail Changes: Passive - Mystic Favor {{TextID|nerf\n"
+    },
+    {
+      "document_id": "patch_2.1.95_145_kaja",
+      "rank": 3,
+      "score": 0.7744,
+      "source": "mlbb_api/patches/2.1.95",
+      "date": "2026-08-04",
+      "patch": "2.1.95",
+      "source_type": "official_patch_notes",
+      "title": "Patch 2.1.95 - Kaja (REVAMP)",
+      "text": "Patch 2.1.95 Balance Adjustment for HERO: Kaja\nRelease Date: 2026-08-04 | Season: 35\nAdjustment Type: REVAMP\nDeveloper Rationale / Summary: Hero Feature: A highly mobile control Support who masters Primal Lightning to soar freely across the battlefield.\nStat & Skill Detail Changes: Passive - {{ai|Kaja|Wings of Lightning\n"
+    }
+  ]
+}

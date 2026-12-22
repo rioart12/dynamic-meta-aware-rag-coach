@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.9.20",
+    "date": "2024-10-23",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "RED",
+    "tournament": "MPL Indonesia Season 14",
+    "match_id": "match-mpl-id-s14-r1m2-g3",
+    "season": "14",
+    "blue_team": "fnatic onic",
+    "red_team": "geek fam id",
+    "blue_picks": "Hylos, Suyou, Vexana, Beatrix, Franco",
+    "red_picks": "Phoveus, Alpha, Yve, Natan, Tigreal"
+  },
+  "document_id": "match_ev_match-mpl-id-s14-r1m2-g3",
+  "title": "Match Evidence: match-mpl-id-s14-r1m2-g3 (RED Win)",
+  "text": "Competitive Tournament Match Evidence: match-mpl-id-s14-r1m2-g3\nTournament: MPL Indonesia Season 14 (Playoffs) | Format: BO5 (Game 3)\nDate: 2024-10-23 | Patch: 1.9.20\nDuration: 28:21 (1701 seconds)\nBlue Side Team: fnatic onic\n  - Blue Picks: Hylos, Suyou, Vexana, Beatrix, Franco\n  - Blue Bans : Helcurt, Zhuxin, Chip, Mathilda, Gatotkaca\nRed Side Team: geek fam id\n  - Red Picks : Phoveus, Alpha, Yve, Natan, Tigreal\n  - Red Bans  : Fanny, Wanwan, Luo Yi, Kaja, Edith\nResult: RED Side Victory (geek fam id won)\nKey Observation: geek fam id won on RED side executing the draft [Phoveus, Alpha, Yve, Natan, Tigreal].\n"
+}

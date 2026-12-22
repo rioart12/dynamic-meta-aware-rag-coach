@@ -1,0 +1,79 @@
+{
+  "dataset_version": "EXP-BASE-v1.0",
+  "manifest_timestamp": "2026-09-04T02:28:17.709480+00:00",
+  "status": "IMMUTABLE_LOCKED",
+  "governance_rule": "READ_ONLY_REFERENCE \u2014 NO MODEL TRAINING AUTHORIZED",
+  "total_files": 7,
+  "files": [
+    {
+      "file": "matches_extended.csv",
+      "path": "mlbb_dynamic_dataset/processed/matches_extended.csv",
+      "sha256": "sha256:c9b3ae848884b04332a815769bd2cf586632304d1e8211568b4c1b0e6208667a",
+      "row_count": 286,
+      "column_count": 39,
+      "min_date": "December 1",
+      "max_date": "October 27",
+      "patch_count": 6
+    },
+    {
+      "file": "drafts_extended.csv",
+      "path": "mlbb_dynamic_dataset/processed/drafts_extended.csv",
+      "sha256": "sha256:0395616f26317fb0e66003eff7f13b18e14c15f7040ba3239c20c781f105dba1",
+      "row_count": 5719,
+      "column_count": 10,
+      "min_date": "N/A",
+      "max_date": "N/A",
+      "patch_count": 6
+    },
+    {
+      "file": "hero_meta.csv",
+      "path": "mlbb_dynamic_dataset/processed/hero_meta.csv",
+      "sha256": "sha256:b462b49c7978cb539f7a2ebf05252fc0428f4117fc3b32f2f0458e5f0e6eb049",
+      "row_count": 133,
+      "column_count": 32,
+      "min_date": "N/A",
+      "max_date": "N/A",
+      "patch_count": 0
+    },
+    {
+      "file": "patch_changes.csv",
+      "path": "mlbb_dynamic_dataset/processed/patch_changes.csv",
+      "sha256": "sha256:6f3771be3fb1f4c19e68dfec286ef263f771d608296c1c1a5522e2edfdac2d21",
+      "row_count": 148,
+      "column_count": 10,
+      "min_date": "2023-11-07",
+      "max_date": "2026-08-04",
+      "patch_count": 3
+    },
+    {
+      "file": "meta_snapshots.csv",
+      "path": "mlbb_dynamic_dataset/processed/meta_snapshots.csv",
+      "sha256": "sha256:24587a1a5bada3ead79f66d0a3b78326791a3febc1feb77ed78419e4eb37a853",
+      "row_count": 196,
+      "column_count": 16,
+      "min_date": "2023-12-17",
+      "max_date": "2026-09-02",
+      "patch_count": 3
+    },
+    {
+      "file": "ranked_meta_extended.csv",
+      "path": "mlbb_dynamic_dataset/processed/ranked_meta_extended.csv",
+      "sha256": "sha256:092f633b1f2fe497edbb1606a6062abce5fd2125dbcd2c0e542a28c8a3ce1c58",
+      "row_count": 134,
+      "column_count": 15,
+      "min_date": "2026-08-20",
+      "max_date": "2026-09-02",
+      "patch_count": 2
+    },
+    {
+      "file": "candidate_features.csv",
+      "path": "mlbb_dynamic_dataset/processed/candidate_features.csv",
+      "sha256": "sha256:8aed3f7817eb2a699f7ace27ef52e6ad81ee1d19ae0173c2cc60154f47b647a8",
+      "row_count": 286,
+      "column_count": 55,
+      "min_date": "N/A",
+      "max_date": "N/A",
+      "patch_count": 6
+    }
+  ]
+}

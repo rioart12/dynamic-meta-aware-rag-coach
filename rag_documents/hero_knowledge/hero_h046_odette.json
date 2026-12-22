@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "source": "hero_meta.csv",
+    "patch": "2.1.88",
+    "date": "2026-08-20",
+    "hero": "Odette",
+    "source_type": "structured_feature_store",
+    "document_type": "hero_knowledge",
+    "role": "Mage",
+    "tier": "D"
+  },
+  "document_id": "hero_kb_h046",
+  "title": "Hero Knowledge Profile: Odette",
+  "text": "Hero: Odette (ID: h046)\nPrimary Role: Mage | Secondary: None\nRecommended Lane: Mid\nDamage Type: magic | Resource: mana\nSpecialties: Burst, Poke\nBase Attributes (Lvl 1): HP=2440 (+175.0/lvl), Phys Atk=105 (+5.21/lvl), Phys Def=18, Magic Def=15, Move Speed=250\nCurrent Meta Tier: Tier D\nPro Tournament Stats: Win Rate=0.5, Contest Rate=0.0351, Category=LOW_CONTEST\nKey Counters: Nolan (100.0%); Novaria (100.0%)\nKey Synergies: Benedetta (100.0%); Nolan (100.0%)\n"
+}

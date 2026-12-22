@@ -1,0 +1,44 @@
+{
+  "query_id": "E06A-Q05-03",
+  "sub_experiment": "E06-A_Patch_Shift",
+  "query_type": "Patch Adaptation",
+  "query_date": "2026-08-20",
+  "target_patch": "2.1.95",
+  "query_text": "Dampak penyesuaian balance Patch 2.1.95 terhadap efektivitas Kaja dan Gord",
+  "retrieval_method": "dynamic_meta_aware",
+  "evidence": [
+    {
+      "document_id": "patch_2.1.95_146_gord",
+      "rank": 1,
+      "score": 0.9265,
+      "source": "mlbb_api/patches/2.1.95",
+      "date": "2026-08-04",
+      "patch": "2.1.95",
+      "source_type": "official_patch_notes",
+      "title": "Patch 2.1.95 - Gord (NERF)",
+      "text": "Patch 2.1.95 Balance Adjustment for HERO: Gord\nRelease Date: 2026-08-04 | Season: 35\nAdjustment Type: NERF\nDeveloper Rationale / Summary: Slightly reduced his early-to-mid-game damage output.\nStat & Skill Detail Changes: Passive - Mystic Favor {{TextID|nerf\n"
+    },
+    {
+      "document_id": "patch_2.1.95_145_kaja",
+      "rank": 2,
+      "score": 0.8031,
+      "source": "mlbb_api/patches/2.1.95",
+      "date": "2026-08-04",
+      "patch": "2.1.95",
+      "source_type": "official_patch_notes",
+      "title": "Patch 2.1.95 - Kaja (REVAMP)",
+      "text": "Patch 2.1.95 Balance Adjustment for HERO: Kaja\nRelease Date: 2026-08-04 | Season: 35\nAdjustment Type: REVAMP\nDeveloper Rationale / Summary: Hero Feature: A highly mobile control Support who masters Primal Lightning to soar freely across the battlefield.\nStat & Skill Detail Changes: Passive - {{ai|Kaja|Wings of Lightning\n"
+    },
+    {
+      "document_id": "drift_h023_gord",
+      "rank": 3,
+      "score": 0.7102,
+      "source": "meta_drift.csv",
+      "date": "2026-08-20",
+      "patch": "2.1.88",
+      "source_type": "derived_drift_analytics",
+      "title": "Meta Drift Analysis: Gord (SS -> C (-4))",
+      "text": "Meta Drift Report: Gord (Role: Mage, Lane: Mid)\nChronological Transition: Patch 1.8.44 -> Patch 2.1.88\nTier Evolution: SS -> C (-4)\nContest Rate Shift: +7.72% (Pick Shift: +1.23%, Ban Shift: +6.49%)\nObserved Win Rate Shift: +0.00%\nDrift Magnitude Score: 27.09/100 | Classification: META_COLLAPSE\nCoaching Implication: Gord experienced a Meta Collapse. Priority in draft planning should be adjusted accordingly.\n"
+    }
+  ]
+}

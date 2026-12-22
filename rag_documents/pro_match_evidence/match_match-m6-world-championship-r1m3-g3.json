@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.9.32",
+    "date": "2024-12-07",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "RED",
+    "tournament": "M6 World Championship",
+    "match_id": "match-m6-world-championship-r1m3-g3",
+    "season": "6",
+    "blue_team": "Team Vamos",
+    "red_team": "RRQ Hoshi",
+    "blue_picks": "Hylos, Suyou, Valentina, Karrie, Jawhead",
+    "red_picks": "Gatotkaca, Joy, Yve, Wanwan, Franco"
+  },
+  "document_id": "match_ev_match-m6-world-championship-r1m3-g3",
+  "title": "Match Evidence: match-m6-world-championship-r1m3-g3 (RED Win)",
+  "text": "Competitive Tournament Match Evidence: match-m6-world-championship-r1m3-g3\nTournament: M6 World Championship (Knockout Stage) | Format: BO3 (Game 3)\nDate: 2024-12-07 | Patch: 1.9.32\nDuration: 14:56 (896 seconds)\nBlue Side Team: Team Vamos\n  - Blue Picks: Hylos, Suyou, Valentina, Karrie, Jawhead\n  - Blue Bans : Fanny, Bruno, Hilda, Ling, Mathilda\nRed Side Team: RRQ Hoshi\n  - Red Picks : Gatotkaca, Joy, Yve, Wanwan, Franco\n  - Red Bans  : Gloo, Hayabusa, Zhuxin, Irithel, Akai\nResult: RED Side Victory (RRQ Hoshi won)\nKey Observation: RRQ Hoshi won on RED side executing the draft [Gatotkaca, Joy, Yve, Wanwan, Franco].\n"
+}

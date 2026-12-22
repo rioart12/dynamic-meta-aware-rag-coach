@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.7.44",
+    "date": "2023-01-08",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "RED",
+    "tournament": "M4 World Championship",
+    "match_id": "match-m4-world-championship-r2m4-g3",
+    "season": "4",
+    "blue_team": "Blacklist International",
+    "red_team": "RRQ Akira",
+    "blue_picks": "Benedetta, Valentina, Faramis, Beatrix, Estes",
+    "red_picks": "Lapu-Lapu, Baxia, Xavier, Claude, Chou"
+  },
+  "document_id": "match_ev_match-m4-world-championship-r2m4-g3",
+  "title": "Match Evidence: match-m4-world-championship-r2m4-g3 (RED Win)",
+  "text": "Competitive Tournament Match Evidence: match-m4-world-championship-r2m4-g3\nTournament: M4 World Championship (Knockout Stage) | Format: BO5 (Game 3)\nDate: 2023-01-08 | Patch: 1.7.44\nDuration: 13:32 (812 seconds)\nBlue Side Team: Blacklist International\n  - Blue Picks: Benedetta, Valentina, Faramis, Beatrix, Estes\n  - Blue Bans : Joy, Franco, Yve, Ling, Pharsa\nRed Side Team: RRQ Akira\n  - Red Picks : Lapu-Lapu, Baxia, Xavier, Claude, Chou\n  - Red Bans  : Wanwan, Gloo, Karrie, Barats, Harith\nResult: RED Side Victory (RRQ Akira won)\nKey Observation: RRQ Akira won on RED side executing the draft [Lapu-Lapu, Baxia, Xavier, Claude, Chou].\n"
+}

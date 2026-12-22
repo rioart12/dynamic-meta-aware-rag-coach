@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "source": "meta_drift.csv",
+    "patch": "2.1.88",
+    "date": "2026-08-20",
+    "hero": "Terizla",
+    "source_type": "derived_drift_analytics",
+    "document_type": "meta_drift",
+    "shift_category": "META_COLLAPSE",
+    "tier_step_delta": -2
+  },
+  "document_id": "drift_h082_terizla",
+  "title": "Meta Drift Analysis: Terizla (B -> D (-2))",
+  "text": "Meta Drift Report: Terizla (Role: Tank, Lane: nan)\nChronological Transition: Patch 1.8.44 -> Patch 2.1.88\nTier Evolution: B -> D (-2)\nContest Rate Shift: -41.40% (Pick Shift: -39.12%, Ban Shift: -2.28%)\nObserved Win Rate Shift: +0.00%\nDrift Magnitude Score: 28.56/100 | Classification: META_COLLAPSE\nCoaching Implication: Terizla experienced a Meta Collapse. Priority in draft planning should be adjusted accordingly.\n"
+}

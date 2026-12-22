@@ -1,0 +1,44 @@
+{
+  "query_id": "E06A-Q01-01",
+  "sub_experiment": "E06-A_Patch_Shift",
+  "query_type": "Draft Recommendation",
+  "query_date": "2023-12-15",
+  "target_patch": "1.8.44",
+  "query_text": "Rekomendasi roamer tier-S untuk melawan Nolan jungle pada fase kedua draft M5 patch 1.8.44",
+  "retrieval_method": "dynamic_meta_aware",
+  "evidence": [
+    {
+      "document_id": "match_ev_match-m5-ko-11-g5",
+      "rank": 1,
+      "score": 1.0,
+      "source": "matches_extended.csv",
+      "date": "2023-12-15",
+      "patch": "1.8.44",
+      "source_type": "esports_match_record",
+      "title": "Match Evidence: match-m5-ko-11-g5 (BLUE Win)",
+      "text": "Competitive Tournament Match Evidence: match-m5-ko-11-g5\nTournament: M5 World Championship (Knockout Stage) | Format: BO5 (Game 5)\nDate: 2023-12-15 | Patch: 1.8.44\nDuration: 10:37 (637 seconds)\nBlue Side Team: Devu\n  - Blue Picks: Terizla, Baxia, Valentina, Ixia, Diggie\n  - Blue Bans : Joy, Wanwan, Angela, Lapu-Lapu, Lancelot\nRed Side Team: See You Soon\n  - Red Picks : Dyrroth, Hayabusa, Kadita, Bruno, Kaja\n  - Red Bans  : Guinevere, Nolan, Faramis, Brody, Beatrix\nResult: BLUE Side Victory (Devu won)\nKey Observation: Devu won on BLUE side executing the draft [Terizla, Baxia, Valentina, Ixia, Diggie].\n"
+    },
+    {
+      "document_id": "match_ev_match-m5-ko-11-g3",
+      "rank": 2,
+      "score": 0.9979,
+      "source": "matches_extended.csv",
+      "date": "2023-12-15",
+      "patch": "1.8.44",
+      "source_type": "esports_match_record",
+      "title": "Match Evidence: match-m5-ko-11-g3 (BLUE Win)",
+      "text": "Competitive Tournament Match Evidence: match-m5-ko-11-g3\nTournament: M5 World Championship (Knockout Stage) | Format: BO5 (Game 3)\nDate: 2023-12-15 | Patch: 1.8.44\nDuration: 31:56 (1916 seconds)\nBlue Side Team: Devu\n  - Blue Picks: Terizla, Baxia, Lylia, Bruno, Angela\n  - Blue Bans : Lancelot, Joy, Guinevere, Kaja, Minotaur\nRed Side Team: See You Soon\n  - Red Picks : Yu Zhong, Martis, Valentina, Wanwan, Chou\n  - Red Bans  : Faramis, Diggie, Nolan, Phoveus, Uranus\nResult: BLUE Side Victory (Devu won)\nKey Observation: Devu won on BLUE side executing the draft [Terizla, Baxia, Lylia, Bruno, Angela].\n"
+    },
+    {
+      "document_id": "match_ev_match-m5-ko-10-g1",
+      "rank": 3,
+      "score": 0.9916,
+      "source": "matches_extended.csv",
+      "date": "2023-12-15",
+      "patch": "1.8.44",
+      "source_type": "esports_match_record",
+      "title": "Match Evidence: match-m5-ko-10-g1 (RED Win)",
+      "text": "Competitive Tournament Match Evidence: match-m5-ko-10-g1\nTournament: M5 World Championship (Knockout Stage) | Format: BO5 (Game 1)\nDate: 2023-12-15 | Patch: 1.8.44\nDuration: 14:55 (895 seconds)\nBlue Side Team: Blck\n  - Blue Picks: Arlott, Fredrinn, Novaria, Wanwan, Angela\n  - Blue Bans : Fanny, Joy, Nolan, Khaleed, Phoveus\nRed Side Team: Geek Fam Id\n  - Red Picks : Lapu-Lapu, Baxia, Valentina, Claude, Ruby\n  - Red Bans  : Guinevere, Lylia, Bruno, Edith, Faramis\nResult: RED Side Victory (Geek Fam Id won)\nKey Observation: Geek Fam Id won on RED side executing the draft [Lapu-Lapu, Baxia, Valentina, Claude, Ruby].\n"
+    }
+  ]
+}

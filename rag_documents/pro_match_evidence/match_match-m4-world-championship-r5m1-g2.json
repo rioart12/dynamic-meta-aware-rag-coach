@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.7.44",
+    "date": "2023-01-14",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "RED",
+    "tournament": "M4 World Championship",
+    "match_id": "match-m4-world-championship-r5m1-g2",
+    "season": "4",
+    "blue_team": "onic esports",
+    "red_team": "rrq hoshi",
+    "blue_picks": "Grock, Fanny, Faramis, Beatrix, Jawhead",
+    "red_picks": "Terizla, Baxia, Valentina, Karrie, Hilda"
+  },
+  "document_id": "match_ev_match-m4-world-championship-r5m1-g2",
+  "title": "Match Evidence: match-m4-world-championship-r5m1-g2 (RED Win)",
+  "text": "Competitive Tournament Match Evidence: match-m4-world-championship-r5m1-g2\nTournament: M4 World Championship (Knockout Stage) | Format: BO5 (Game 2)\nDate: 2023-01-14 | Patch: 1.7.44\nDuration: 14:23 (863 seconds)\nBlue Side Team: onic esports\n  - Blue Picks: Grock, Fanny, Faramis, Beatrix, Jawhead\n  - Blue Bans : Joy, Gloo, Yve, Hayabusa, Yz\nRed Side Team: rrq hoshi\n  - Red Picks : Terizla, Baxia, Valentina, Karrie, Hilda\n  - Red Bans  : Wanwan, Fredrinn, Kaja, Chou, Lolita\nResult: RED Side Victory (rrq hoshi won)\nKey Observation: rrq hoshi won on RED side executing the draft [Terizla, Baxia, Valentina, Karrie, Hilda].\n"
+}

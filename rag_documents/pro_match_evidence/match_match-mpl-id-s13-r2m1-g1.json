@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.8.84",
+    "date": "2024-06-09",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "BLUE",
+    "tournament": "MPL Indonesia Season 13",
+    "match_id": "match-mpl-id-s13-r2m1-g1",
+    "season": "13",
+    "blue_team": "onic",
+    "red_team": "geek fam id",
+    "blue_picks": "Cici, Baxia, Kadita, Moskov, Chip",
+    "red_picks": "X.Borg, Fredrinn, Luo Yi, Natan, Ruby"
+  },
+  "document_id": "match_ev_match-mpl-id-s13-r2m1-g1",
+  "title": "Match Evidence: match-mpl-id-s13-r2m1-g1 (BLUE Win)",
+  "text": "Competitive Tournament Match Evidence: match-mpl-id-s13-r2m1-g1\nTournament: MPL Indonesia Season 13 (Playoffs) | Format: BO5 (Game 1)\nDate: 2024-06-09 | Patch: 1.8.84\nDuration: 17:41 (1061 seconds)\nBlue Side Team: onic\n  - Blue Picks: Cici, Baxia, Kadita, Moskov, Chip\n  - Blue Bans : Faramis, Helcurt, Floryn, Mathilda, Yu Zhong\nRed Side Team: geek fam id\n  - Red Picks : X.Borg, Fredrinn, Luo Yi, Natan, Ruby\n  - Red Bans  : Ling, Harith, Akai, Pharsa, Paquito\nResult: BLUE Side Victory (onic won)\nKey Observation: onic won on BLUE side executing the draft [Cici, Baxia, Kadita, Moskov, Chip].\n"
+}

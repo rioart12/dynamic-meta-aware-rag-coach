@@ -1,0 +1,83 @@
+{
+  "total_examples": 96,
+  "splits": {
+    "train": {
+      "count": 68,
+      "categories": {
+        "Team Composition": 14,
+        "Meta Change Explanation": 12,
+        "Patch Adaptation": 11,
+        "Draft Recommendation": 11,
+        "Counter Recommendation": 10,
+        "Lane Matchup": 10
+      },
+      "patches": {
+        "2.1.88": 15,
+        "1.7.44": 14,
+        "1.8.44": 14,
+        "1.8.20": 6,
+        "1.8.84": 6,
+        "2.1.95": 5,
+        "1.8.30": 4,
+        "1.9.20": 4
+      },
+      "sub_experiments": {
+        "E06-A_Patch_Shift": 17,
+        "E06-B_Temporal_Conflict": 17,
+        "E06-C_Terminology_Drift": 17,
+        "E06-D_Hard_Negative": 17
+      }
+    },
+    "validation": {
+      "count": 16,
+      "categories": {
+        "Counter Recommendation": 5,
+        "Lane Matchup": 4,
+        "Patch Adaptation": 3,
+        "Meta Change Explanation": 2,
+        "Team Composition": 1,
+        "Draft Recommendation": 1
+      },
+      "patches": {
+        "1.8.20": 4,
+        "2.1.88": 3,
+        "1.8.44": 2,
+        "2.1.95": 2,
+        "1.7.44": 2,
+        "1.9.20": 2,
+        "1.8.84": 1
+      },
+      "sub_experiments": {
+        "E06-A_Patch_Shift": 4,
+        "E06-B_Temporal_Conflict": 4,
+        "E06-C_Terminology_Drift": 4,
+        "E06-D_Hard_Negative": 4
+      }
+    },
+    "test": {
+      "count": 12,
+      "categories": {
+        "Draft Recommendation": 4,
+        "Meta Change Explanation": 2,
+        "Lane Matchup": 2,
+        "Patch Adaptation": 2,
+        "Team Composition": 1,
+        "Counter Recommendation": 1
+      },
+      "patches": {
+        "1.8.44": 4,
+        "2.1.88": 2,
+        "1.8.20": 2,
+        "1.9.20": 2,
+        "2.1.95": 1,
+        "1.8.84": 1
+      },
+      "sub_experiments": {
+        "E06-A_Patch_Shift": 3,
+        "E06-B_Temporal_Conflict": 3,
+        "E06-C_Terminology_Drift": 3,
+        "E06-D_Hard_Negative": 3
+      }
+    }
+  }
+}

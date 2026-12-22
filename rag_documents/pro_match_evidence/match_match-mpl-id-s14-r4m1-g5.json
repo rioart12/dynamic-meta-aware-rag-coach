@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.9.20",
+    "date": "2024-10-27",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "BLUE",
+    "tournament": "MPL Indonesia Season 14",
+    "match_id": "match-mpl-id-s14-r4m1-g5",
+    "season": "14",
+    "blue_team": "rrq",
+    "red_team": "team liquid id",
+    "blue_picks": "Phoveus, Bane, Zhuxin, Beatrix, Jawhead",
+    "red_picks": "Khaleed, Alpha, Yve, Natan, Tigreal"
+  },
+  "document_id": "match_ev_match-mpl-id-s14-r4m1-g5",
+  "title": "Match Evidence: match-mpl-id-s14-r4m1-g5 (BLUE Win)",
+  "text": "Competitive Tournament Match Evidence: match-mpl-id-s14-r4m1-g5\nTournament: MPL Indonesia Season 14 (Playoffs) | Format: BO7 (Game 5)\nDate: 2024-10-27 | Patch: 1.9.20\nDuration: 14:35 (875 seconds)\nBlue Side Team: rrq\n  - Blue Picks: Phoveus, Bane, Zhuxin, Beatrix, Jawhead\n  - Blue Bans : Fanny, Chou, Hilda, Hylos, Terizla\nRed Side Team: team liquid id\n  - Red Picks : Khaleed, Alpha, Yve, Natan, Tigreal\n  - Red Bans  : Chip, Suyou, Mathilda, Irithel, Franco\nResult: BLUE Side Victory (rrq won)\nKey Observation: rrq won on BLUE side executing the draft [Phoveus, Bane, Zhuxin, Beatrix, Jawhead].\n"
+}

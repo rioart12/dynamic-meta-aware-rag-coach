@@ -1,0 +1,120 @@
+{
+  "query_id": "RAG-Q01-04",
+  "query_type": "Draft Recommendation",
+  "decision_date": "2026-08-20",
+  "decision_patch": "2.1.88",
+  "query_text": "Rekomendasi roamer pick dengan spesialisasi inisiasi single-target crowd control pada patch 2.1.88",
+  "retrieval_method": "dynamic_meta_aware",
+  "evidence": [
+    {
+      "document_id": "drift_h010_franco",
+      "rank": 1,
+      "source": "meta_drift.csv",
+      "date": "2026-08-20",
+      "patch": "2.1.88",
+      "source_type": "derived_drift_analytics",
+      "document_type": "meta_drift",
+      "title": "Meta Drift Analysis: Franco (D -> C (+1))",
+      "text": "Meta Drift Report: Franco (Role: Tank, Lane: Roam)\nChronological Transition: Patch 1.8.44 -> Patch 2.1.88\nTier Evolution: D -> C (+1)\nContest Rate Shift: +18.25% (Pick Shift: +8.25%, Ban Shift: +10.00%)\nObserved Win Rate Shift: +0.00%\nDrift Magnitude Score: 13.3/100 | Classification: MODERATE_SHIFT\nCoaching Implication: Franco experienced a Moderate Shift. Priority in draft planning should be adjusted accordingly.\n"
+    },
+    {
+      "document_id": "drift_h026_chou",
+      "rank": 2,
+      "source": "meta_drift.csv",
+      "date": "2026-08-20",
+      "patch": "2.1.88",
+      "source_type": "derived_drift_analytics",
+      "document_type": "meta_drift",
+      "title": "Meta Drift Analysis: Chou (C (Unchanged))",
+      "text": "Meta Drift Report: Chou (Role: Fighter, Lane: Roam)\nChronological Transition: Patch 1.8.44 -> Patch 2.1.88\nTier Evolution: C (Unchanged)\nContest Rate Shift: +9.47% (Pick Shift: +1.23%, Ban Shift: +8.25%)\nObserved Win Rate Shift: +0.00%\nDrift Magnitude Score: 3.79/100 | Classification: STABLE\nCoaching Implication: Chou experienced a Stable. Priority in draft planning should be adjusted accordingly.\n"
+    },
+    {
+      "document_id": "drift_h062_kaja",
+      "rank": 3,
+      "source": "meta_drift.csv",
+      "date": "2026-08-20",
+      "patch": "2.1.88",
+      "source_type": "derived_drift_analytics",
+      "document_type": "meta_drift",
+      "title": "Meta Drift Analysis: Kaja (C -> B (+1))",
+      "text": "Meta Drift Report: Kaja (Role: Fighter, Lane: Roam)\nChronological Transition: Patch 1.8.44 -> Patch 2.1.88\nTier Evolution: C -> B (+1)\nContest Rate Shift: -29.12% (Pick Shift: -9.30%, Ban Shift: -19.82%)\nObserved Win Rate Shift: +0.00%\nDrift Magnitude Score: 17.65/100 | Classification: META_COLLAPSE\nCoaching Implication: Kaja experienced a Meta Collapse. Priority in draft planning should be adjusted accordingly.\n"
+    },
+    {
+      "document_id": "hero_kb_h010",
+      "rank": 4,
+      "source": "hero_meta.csv",
+      "date": "2026-08-20",
+      "patch": "2.1.88",
+      "source_type": "structured_feature_store",
+      "document_type": "hero_knowledge",
+      "title": "Hero Knowledge Profile: Franco",
+      "text": "Hero: Franco (ID: h010)\nPrimary Role: Tank | Secondary: None\nRecommended Lane: Roam\nDamage Type: physical | Resource: mana\nSpecialties: Initiator, Control\nBase Attributes (Lvl 1): HP=2600 (+281.0/lvl), Phys Atk=116 (+7.21/lvl), Phys Def=25, Magic Def=15, Move Speed=260\nCurrent Meta Tier: Tier C\nPro Tournament Stats: Win Rate=0.0, Contest Rate=0.0175, Category=LOW_CONTEST\nKey Counters: Yu Zhong (100.0%); Lancelot (100.0%); Valentina (100.0%); Claude (100.0%)\nKey Synergies: No established synergies recorded\n"
+    },
+    {
+      "document_id": "hero_kb_h020",
+      "rank": 5,
+      "source": "hero_meta.csv",
+      "date": "2026-08-20",
+      "patch": "2.1.88",
+      "source_type": "structured_feature_store",
+      "document_type": "hero_knowledge",
+      "title": "Hero Knowledge Profile: Lolita",
+      "text": "Hero: Lolita (ID: h020)\nPrimary Role: Tank | Secondary: Support\nRecommended Lane: Roam\nDamage Type: physical | Resource: mana\nSpecialties: Guard, Crowd Control\nBase Attributes (Lvl 1): HP=2451 (+168.0/lvl), Phys Atk=115 (+6.86/lvl), Phys Def=20, Magic Def=15, Move Speed=260\nCurrent Meta Tier: Tier D\nPro Tournament Stats: Win Rate=nan, Contest Rate=nan, Category=nan\nKey Counters: No hard counters recorded\nKey Synergies: No established synergies recorded\n"
+    },
+    {
+      "document_id": "hero_kb_h032",
+      "rank": 6,
+      "source": "hero_meta.csv",
+      "date": "2026-08-20",
+      "patch": "2.1.88",
+      "source_type": "structured_feature_store",
+      "document_type": "hero_knowledge",
+      "title": "Hero Knowledge Profile: Johnson",
+      "text": "Hero: Johnson (ID: h032)\nPrimary Role: Tank | Secondary: Support\nRecommended Lane: Roam\nDamage Type: magic | Resource: none\nSpecialties: Support, Crowd Control\nBase Attributes (Lvl 1): HP=2809 (+235.0/lvl), Phys Atk=120 (+6.36/lvl), Phys Def=27, Magic Def=15, Move Speed=255\nCurrent Meta Tier: Tier C\nPro Tournament Stats: Win Rate=nan, Contest Rate=nan, Category=nan\nKey Counters: No hard counters recorded\nKey Synergies: No established synergies recorded\n"
+    },
+    {
+      "document_id": "hero_kb_h036",
+      "rank": 7,
+      "source": "hero_meta.csv",
+      "date": "2026-08-20",
+      "patch": "2.1.88",
+      "source_type": "structured_feature_store",
+      "document_type": "hero_knowledge",
+      "title": "Hero Knowledge Profile: Aurora",
+      "text": "Hero: Aurora (ID: h036)\nPrimary Role: Mage | Secondary: None\nRecommended Lane: Mid\nDamage Type: magic | Resource: mana\nSpecialties: Crowd Control, Poke\nBase Attributes (Lvl 1): HP=2380 (+151.14/lvl), Phys Atk=110 (+8.21/lvl), Phys Def=17, Magic Def=15, Move Speed=250\nCurrent Meta Tier: Tier C\nPro Tournament Stats: Win Rate=nan, Contest Rate=nan, Category=nan\nKey Counters: No hard counters recorded\nKey Synergies: No established synergies recorded\n"
+    },
+    {
+      "document_id": "hero_kb_h041",
+      "rank": 8,
+      "source": "hero_meta.csv",
+      "date": "2026-08-20",
+      "patch": "2.1.88",
+      "source_type": "structured_feature_store",
+      "document_type": "hero_knowledge",
+      "title": "Hero Knowledge Profile: Gatotkaca",
+      "text": "Hero: Gatotkaca (ID: h041)\nPrimary Role: Tank | Secondary: Fighter\nRecommended Lane: Roam\nDamage Type: magic | Resource: none\nSpecialties: Crowd Control, Burst\nBase Attributes (Lvl 1): HP=2629 (+210.0/lvl), Phys Atk=128 (+7.14/lvl), Phys Def=10, Magic Def=15, Move Speed=260\nCurrent Meta Tier: Tier B\nPro Tournament Stats: Win Rate=nan, Contest Rate=nan, Category=nan\nKey Counters: No hard counters recorded\nKey Synergies: No established synergies recorded\n"
+    },
+    {
+      "document_id": "hero_kb_h066",
+      "rank": 9,
+      "source": "hero_meta.csv",
+      "date": "2026-08-20",
+      "patch": "2.1.88",
+      "source_type": "structured_feature_store",
+      "document_type": "hero_knowledge",
+      "title": "Hero Knowledge Profile: Vale",
+      "text": "Hero: Vale (ID: h066)\nPrimary Role: Mage | Secondary: None\nRecommended Lane: Mid\nDamage Type: magic | Resource: mana\nSpecialties: Burst, Crowd Control\nBase Attributes (Lvl 1): HP=2280 (+141.64/lvl), Phys Atk=115 (+7.14/lvl), Phys Def=15, Magic Def=15, Move Speed=250\nCurrent Meta Tier: Tier D\nPro Tournament Stats: Win Rate=nan, Contest Rate=nan, Category=nan\nKey Counters: No hard counters recorded\nKey Synergies: No established synergies recorded\n"
+    },
+    {
+      "document_id": "hero_kb_h070",
+      "rank": 10,
+      "source": "hero_meta.csv",
+      "date": "2026-08-20",
+      "patch": "2.1.88",
+      "source_type": "structured_feature_store",
+      "document_type": "hero_knowledge",
+      "title": "Hero Knowledge Profile: Belerick",
+      "text": "Hero: Belerick (ID: h070)\nPrimary Role: Tank | Secondary: None\nRecommended Lane: Roam\nDamage Type: magic | Resource: mana\nSpecialties: Crowd Control, Regen\nBase Attributes (Lvl 1): HP=2569 (+225.0/lvl), Phys Atk=110 (+7.0/lvl), Phys Def=15, Magic Def=15, Move Speed=250\nCurrent Meta Tier: Tier S\nPro Tournament Stats: Win Rate=nan, Contest Rate=nan, Category=nan\nKey Counters: No hard counters recorded\nKey Synergies: No established synergies recorded\n"
+    }
+  ]
+}

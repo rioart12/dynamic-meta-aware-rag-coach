@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "source": "hero_meta.csv",
+    "patch": "2.1.88",
+    "date": "2026-08-20",
+    "hero": "Irithel",
+    "source_type": "structured_feature_store",
+    "document_type": "hero_knowledge",
+    "role": "Marksman",
+    "tier": "D"
+  },
+  "document_id": "hero_kb_h043",
+  "title": "Hero Knowledge Profile: Irithel",
+  "text": "Hero: Irithel (ID: h043)\nPrimary Role: Marksman | Secondary: None\nRecommended Lane: Gold\nDamage Type: physical | Resource: none\nSpecialties: Finisher, Burst\nBase Attributes (Lvl 1): HP=2300 (+160.0/lvl), Phys Atk=125 (+8.5/lvl), Phys Def=17, Magic Def=15, Move Speed=260\nCurrent Meta Tier: Tier D\nPro Tournament Stats: Win Rate=0.0, Contest Rate=0.0702, Category=LOW_CONTEST\nKey Counters: Nolan (100.0%); Faramis (100.0%); Uranus (100.0%); Diggie (100.0%)\nKey Synergies: No established synergies recorded\n"
+}

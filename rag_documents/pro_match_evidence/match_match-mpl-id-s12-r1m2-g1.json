@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.8.20",
+    "date": "2023-10-15",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "RED",
+    "tournament": "MPL Indonesia Season 12",
+    "match_id": "match-mpl-id-s12-r1m2-g1",
+    "season": "12",
+    "blue_team": "rebellion zion",
+    "red_team": "btr",
+    "blue_picks": "Uranus, Martis, Angela, Beatrix, Edith",
+    "red_picks": "Grock, Baxia, Novaria, Bruno, Diggie"
+  },
+  "document_id": "match_ev_match-mpl-id-s12-r1m2-g1",
+  "title": "Match Evidence: match-mpl-id-s12-r1m2-g1 (RED Win)",
+  "text": "Competitive Tournament Match Evidence: match-mpl-id-s12-r1m2-g1\nTournament: MPL Indonesia Season 12 (Playoffs) | Format: BO3 (Game 1)\nDate: 2023-10-15 | Patch: 1.8.20\nDuration: 16:48 (1008 seconds)\nBlue Side Team: rebellion zion\n  - Blue Picks: Uranus, Martis, Angela, Beatrix, Edith\n  - Blue Bans : Joy, Valentina, Mathilda, Atlas, X.Borg\nRed Side Team: btr\n  - Red Picks : Grock, Baxia, Novaria, Bruno, Diggie\n  - Red Bans  : Kaja, Irithel, Paquito, Fredrinn, Akai\nResult: RED Side Victory (btr won)\nKey Observation: btr won on RED side executing the draft [Grock, Baxia, Novaria, Bruno, Diggie].\n"
+}

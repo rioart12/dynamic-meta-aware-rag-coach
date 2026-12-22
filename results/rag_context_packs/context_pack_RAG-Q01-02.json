@@ -1,0 +1,120 @@
+{
+  "query_id": "RAG-Q01-02",
+  "query_type": "Draft Recommendation",
+  "decision_date": "2023-01-14",
+  "decision_patch": "1.7.44",
+  "query_text": "Prioritas first pick Valentina dan strategi counter ban pada babak knockout M4",
+  "retrieval_method": "dynamic_meta_aware",
+  "evidence": [
+    {
+      "document_id": "match_ev_match-m4-world-championship-r5m1-g2",
+      "rank": 1,
+      "source": "matches_extended.csv",
+      "date": "2023-01-14",
+      "patch": "1.7.44",
+      "source_type": "esports_match_record",
+      "document_type": "pro_match_evidence",
+      "title": "Match Evidence: match-m4-world-championship-r5m1-g2 (RED Win)",
+      "text": "Competitive Tournament Match Evidence: match-m4-world-championship-r5m1-g2\nTournament: M4 World Championship (Knockout Stage) | Format: BO5 (Game 2)\nDate: 2023-01-14 | Patch: 1.7.44\nDuration: 14:23 (863 seconds)\nBlue Side Team: onic esports\n  - Blue Picks: Grock, Fanny, Faramis, Beatrix, Jawhead\n  - Blue Bans : Joy, Gloo, Yve, Hayabusa, Yz\nRed Side Team: rrq hoshi\n  - Red Picks : Terizla, Baxia, Valentina, Karrie, Hilda\n  - Red Bans  : Wanwan, Fredrinn, Kaja, Chou, Lolita\nResult: RED Side Victory (rrq hoshi won)\nKey Observation: rrq hoshi won on RED side executing the draft [Terizla, Baxia, Valentina, Karrie, Hilda].\n"
+    },
+    {
+      "document_id": "match_ev_match-m4-world-championship-r4m4-g1",
+      "rank": 2,
+      "source": "matches_extended.csv",
+      "date": "2023-01-13",
+      "patch": "1.7.44",
+      "source_type": "esports_match_record",
+      "document_type": "pro_match_evidence",
+      "title": "Match Evidence: match-m4-world-championship-r4m4-g1 (RED Win)",
+      "text": "Competitive Tournament Match Evidence: match-m4-world-championship-r4m4-g1\nTournament: M4 World Championship (Knockout Stage) | Format: BO5 (Game 1)\nDate: 2023-01-13 | Patch: 1.7.44\nDuration: 24:33 (1473 seconds)\nBlue Side Team: ONIC\n  - Blue Picks: Benedetta, Karina, Yve, Moskov, Grock\n  - Blue Bans : Lolita, Fredrinn, Joy, Mathilda, Lylia\nRed Side Team: The Valley\n  - Red Picks : Gloo, Barats, Valentina, Karrie, Khufra\n  - Red Bans  : Fanny, Hayabusa, Wanwan, Lesley, Kaja\nResult: RED Side Victory (The Valley won)\nKey Observation: The Valley won on RED side executing the draft [Gloo, Barats, Valentina, Karrie, Khufra].\n"
+    },
+    {
+      "document_id": "match_ev_match-m4-world-championship-r6m1-g4",
+      "rank": 3,
+      "source": "matches_extended.csv",
+      "date": "2023-01-13",
+      "patch": "1.7.44",
+      "source_type": "esports_match_record",
+      "document_type": "pro_match_evidence",
+      "title": "Match Evidence: match-m4-world-championship-r6m1-g4 (BLUE Win)",
+      "text": "Competitive Tournament Match Evidence: match-m4-world-championship-r6m1-g4\nTournament: M4 World Championship (Knockout Stage) | Format: BO5 (Game 4)\nDate: 2023-01-13 | Patch: 1.7.44\nDuration: 16:06 (966 seconds)\nBlue Side Team: Blacklist International\n  - Blue Picks: Lapu-Lapu, Barats, Valentina, Karrie, Lolita\n  - Blue Bans : Chou, Fredrinn, Kaja, Franco, Ruby\nRed Side Team: ECHO\n  - Red Picks : Yz, Ling, Yve, Harith, Grock\n  - Red Bans  : Wanwan, Benedetta, Pharsa, Gloo, Joy\nResult: BLUE Side Victory (Blacklist International won)\nKey Observation: Blacklist International won on BLUE side executing the draft [Lapu-Lapu, Barats, Valentina, Karrie, Lolita].\n"
+    },
+    {
+      "document_id": "match_ev_match-m4-world-championship-r4m3-g3",
+      "rank": 4,
+      "source": "matches_extended.csv",
+      "date": "2023-01-13",
+      "patch": "1.7.44",
+      "source_type": "esports_match_record",
+      "document_type": "pro_match_evidence",
+      "title": "Match Evidence: match-m4-world-championship-r4m3-g3 (RED Win)",
+      "text": "Competitive Tournament Match Evidence: match-m4-world-championship-r4m3-g3\nTournament: M4 World Championship (Knockout Stage) | Format: BO5 (Game 3)\nDate: 2023-01-13 | Patch: 1.7.44\nDuration: 18:32 (1112 seconds)\nBlue Side Team: RRQ Hoshi\n  - Blue Picks: Joy, Fredrinn, Lunox, Claude, Khufra\n  - Blue Bans : Faramis, Kadita, Kaja, Harith, Hayabusa\nRed Side Team: Falcon Esports\n  - Red Picks : Gloo, Martis, Valentina, Beatrix, Franco\n  - Red Bans  : Wanwan, Karrie, Grock, Hilda, Melissa\nResult: RED Side Victory (Falcon Esports won)\nKey Observation: Falcon Esports won on RED side executing the draft [Gloo, Martis, Valentina, Beatrix, Franco].\n"
+    },
+    {
+      "document_id": "match_ev_match-m4-world-championship-r4m3-g4",
+      "rank": 5,
+      "source": "matches_extended.csv",
+      "date": "2023-01-13",
+      "patch": "1.7.44",
+      "source_type": "esports_match_record",
+      "document_type": "pro_match_evidence",
+      "title": "Match Evidence: match-m4-world-championship-r4m3-g4 (RED Win)",
+      "text": "Competitive Tournament Match Evidence: match-m4-world-championship-r4m3-g4\nTournament: M4 World Championship (Knockout Stage) | Format: BO5 (Game 4)\nDate: 2023-01-13 | Patch: 1.7.44\nDuration: 18:15 (1095 seconds)\nBlue Side Team: RRQ Hoshi\n  - Blue Picks: Joy, Fredrinn, Lunox, Claude, Khufra\n  - Blue Bans : Faramis, Kadita, Kaja, Harith, Hayabusa\nRed Side Team: Falcon Esports\n  - Red Picks : Gloo, Martis, Valentina, Beatrix, Franco\n  - Red Bans  : Wanwan, Grock, Karrie, Hilda, Melissa\nResult: RED Side Victory (Falcon Esports won)\nKey Observation: Falcon Esports won on RED side executing the draft [Gloo, Martis, Valentina, Beatrix, Franco].\n"
+    },
+    {
+      "document_id": "match_ev_match-m4-world-championship-r3m1-g5",
+      "rank": 6,
+      "source": "matches_extended.csv",
+      "date": "2023-01-11",
+      "patch": "1.7.44",
+      "source_type": "esports_match_record",
+      "document_type": "pro_match_evidence",
+      "title": "Match Evidence: match-m4-world-championship-r3m1-g5 (RED Win)",
+      "text": "Competitive Tournament Match Evidence: match-m4-world-championship-r3m1-g5\nTournament: M4 World Championship (Knockout Stage) | Format: BO5 (Game 5)\nDate: 2023-01-11 | Patch: 1.7.44\nDuration: 16:35 (995 seconds)\nBlue Side Team: Incendio Supremacy\n  - Blue Picks: Joy, Hayabusa, Lylia, Clint, Gloo\n  - Blue Bans : Faramis, Harith, Karrie, Martis, Atlas\nRed Side Team: Falcon Esports\n  - Red Picks : Lapu-Lapu, Ling, Valentina, Lunox, Chou\n  - Red Bans  : Pharsa, Wanwan, Kaja, Estes, Beatrix\nResult: RED Side Victory (Falcon Esports won)\nKey Observation: Falcon Esports won on RED side executing the draft [Lapu-Lapu, Ling, Valentina, Lunox, Chou].\n"
+    },
+    {
+      "document_id": "match_ev_match-m4-world-championship-r4m2-g3",
+      "rank": 7,
+      "source": "matches_extended.csv",
+      "date": "2023-01-11",
+      "patch": "1.7.44",
+      "source_type": "esports_match_record",
+      "document_type": "pro_match_evidence",
+      "title": "Match Evidence: match-m4-world-championship-r4m2-g3 (RED Win)",
+      "text": "Competitive Tournament Match Evidence: match-m4-world-championship-r4m2-g3\nTournament: M4 World Championship (Knockout Stage) | Format: BO5 (Game 3)\nDate: 2023-01-11 | Patch: 1.7.44\nDuration: 22:58 (1378 seconds)\nBlue Side Team: RRQ Hoshi\n  - Blue Picks: Grock, Fanny, Yve, Lunox, Khufra\n  - Blue Bans : Benedetta, Pharsa, Karrie, Barats, Mathilda\nRed Side Team: Blacklist International\n  - Red Picks : Gloo, Fredrinn, Valentina, Claude, Lolita\n  - Red Bans  : Wanwan, Franco, Joy, Harith, Kaja\nResult: RED Side Victory (Blacklist International won)\nKey Observation: Blacklist International won on RED side executing the draft [Gloo, Fredrinn, Valentina, Claude, Lolita].\n"
+    },
+    {
+      "document_id": "match_ev_match-m4-world-championship-r2m7-g1",
+      "rank": 8,
+      "source": "matches_extended.csv",
+      "date": "2023-01-10",
+      "patch": "1.7.44",
+      "source_type": "esports_match_record",
+      "document_type": "pro_match_evidence",
+      "title": "Match Evidence: match-m4-world-championship-r2m7-g1 (RED Win)",
+      "text": "Competitive Tournament Match Evidence: match-m4-world-championship-r2m7-g1\nTournament: M4 World Championship (Knockout Stage) | Format: BO3 (Game 1)\nDate: 2023-01-10 | Patch: 1.7.44\nDuration: 15:48 (948 seconds)\nBlue Side Team: Todak\n  - Blue Picks: Lapu-Lapu, Hayabusa, Faramis, Karrie, Ruby\n  - Blue Bans : Gloo, Yve, Lolita, Claude, Mathilda\nRed Side Team: The Valley\n  - Red Picks : Joy, Fredrinn, Valentina, Brody, Khufra\n  - Red Bans  : Fanny, Wanwan, Kaja, Hilda, Kadita\nResult: RED Side Victory (The Valley won)\nKey Observation: The Valley won on RED side executing the draft [Joy, Fredrinn, Valentina, Brody, Khufra].\n"
+    },
+    {
+      "document_id": "match_ev_match-m4-world-championship-r2m5-g1",
+      "rank": 9,
+      "source": "matches_extended.csv",
+      "date": "2023-01-10",
+      "patch": "1.7.44",
+      "source_type": "esports_match_record",
+      "document_type": "pro_match_evidence",
+      "title": "Match Evidence: match-m4-world-championship-r2m5-g1 (BLUE Win)",
+      "text": "Competitive Tournament Match Evidence: match-m4-world-championship-r2m5-g1\nTournament: M4 World Championship (Knockout Stage) | Format: BO3 (Game 1)\nDate: 2023-01-10 | Patch: 1.7.44\nDuration: 15:41 (941 seconds)\nBlue Side Team: Falcon Esports\n  - Blue Picks: Fredrinn, Fanny, Valentina, Beatrix, Kaja\n  - Blue Bans : Yve, Karrie, Joy, Kadita, Brody\nRed Side Team: s11 gaming\n  - Red Picks : Benedetta, Martis, Lunox, Irithel, Chou\n  - Red Bans  : Faramis, Wanwan, Gloo, Harith, Lapu-Lapu\nResult: BLUE Side Victory (Falcon Esports won)\nKey Observation: Falcon Esports won on BLUE side executing the draft [Fredrinn, Fanny, Valentina, Beatrix, Kaja].\n"
+    },
+    {
+      "document_id": "match_ev_match-m4-world-championship-r2m5-g2",
+      "rank": 10,
+      "source": "matches_extended.csv",
+      "date": "2023-01-10",
+      "patch": "1.7.44",
+      "source_type": "esports_match_record",
+      "document_type": "pro_match_evidence",
+      "title": "Match Evidence: match-m4-world-championship-r2m5-g2 (RED Win)",
+      "text": "Competitive Tournament Match Evidence: match-m4-world-championship-r2m5-g2\nTournament: M4 World Championship (Knockout Stage) | Format: BO3 (Game 2)\nDate: 2023-01-10 | Patch: 1.7.44\nDuration: 11:28 (688 seconds)\nBlue Side Team: s11 gaming\n  - Blue Picks: Yz, Paquito, Selena, Karrie, Kadita\n  - Blue Bans : Faramis, Gloo, Fanny, Lapu-Lapu, Hayabusa\nRed Side Team: Falcon Esports\n  - Red Picks : Martis, Ling, Valentina, Harith, Kaja\n  - Red Bans  : Wanwan, Joy, Yve, Chou, Khufra\nResult: RED Side Victory (Falcon Esports won)\nKey Observation: Falcon Esports won on RED side executing the draft [Martis, Ling, Valentina, Harith, Kaja].\n"
+    }
+  ]
+}

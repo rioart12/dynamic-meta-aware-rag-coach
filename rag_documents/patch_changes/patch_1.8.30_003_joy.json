@@ -1,0 +1,14 @@
+{
+  "metadata": {
+    "source": "mlbb_api/patches/1.8.30",
+    "patch": "1.8.30",
+    "date": "2023-11-07",
+    "hero": "Joy",
+    "source_type": "official_patch_notes",
+    "document_type": "patch_changes",
+    "change_type": "ADJUSTMENT"
+  },
+  "document_id": "patch_1.8.30_003_joy",
+  "title": "Patch 1.8.30 - Joy (ADJUSTMENT)",
+  "text": "Patch 1.8.30 Balance Adjustment for HERO: Joy\nRelease Date: 2023-11-07 | Season: 30\nAdjustment Type: ADJUSTMENT\nDeveloper Rationale / Summary: Experimental adjustments: We wanted to make it easier for Joy's opponents to deal with her, while at the same time making her less difficult to play. Joy's enemy can now interrupt her Skill 2 with CCs. Joy should now look for the right time to enter the fight. But she still has options if her Skill 2 is interrupted.\nStat & Skill Detail Changes: Skill 2 - Meow, Rhythm of Joy! Removed Effect: Immune to control effects during \"Beat Time!\" Cooldown: 12-9s → 8s at all levels Ultimate - Ha, Electrifying Beats! Her Ulti\n"
+}

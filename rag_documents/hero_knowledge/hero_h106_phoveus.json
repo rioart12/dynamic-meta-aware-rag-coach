@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "source": "hero_meta.csv",
+    "patch": "2.1.88",
+    "date": "2026-08-20",
+    "hero": "Phoveus",
+    "source_type": "structured_feature_store",
+    "document_type": "hero_knowledge",
+    "role": "Fighter",
+    "tier": "C"
+  },
+  "document_id": "hero_kb_h106",
+  "title": "Hero Knowledge Profile: Phoveus",
+  "text": "Hero: Phoveus (ID: h106)\nPrimary Role: Fighter | Secondary: None\nRecommended Lane: nan\nDamage Type: physical | Resource: none\nSpecialties: Regen, Damage\nBase Attributes (Lvl 1): HP=2828 (+205.0/lvl), Phys Atk=132 (+7.71/lvl), Phys Def=25, Magic Def=15, Move Speed=252\nCurrent Meta Tier: Tier C\nPro Tournament Stats: Win Rate=0.6667, Contest Rate=0.2632, Category=LOW_CONTEST\nKey Counters: Nolan (100.0%)\nKey Synergies: Fredrinn (100.0%)\n"
+}

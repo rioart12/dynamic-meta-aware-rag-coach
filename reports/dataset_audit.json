@@ -1,0 +1,1108 @@
+{
+  "audit_timestamp": "2026-09-03T07:32:50.764874+00:00",
+  "datasets": {
+    "matches.csv": {
+      "status": "LOADED",
+      "rows": 57,
+      "columns": 41,
+      "memory_kb": 151.86,
+      "duplicate_rows": 0,
+      "columns_profile": {
+        "match_id": {
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 57,
+          "sample_categories": []
+        },
+        "series_id": {
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 14,
+          "sample_categories": []
+        },
+        "series_format": {
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 2,
+          "sample_categories": [
+            "BO5",
+            "BO7"
+          ]
+        },
+        "series_score": {
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 6,
+          "sample_categories": [
+            "1-3",
+            "3-2",
+            "3-1",
+            "0-3",
+            "3-0",
+            "3-4"
+          ]
+        },
+        "tournament_id": {
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 1,
+          "sample_categories": [
+            "m5-world-championship"
+          ]
+        },
+        "tournament_name": {
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 1,
+          "sample_categories": [
+            "M5 World Championship"
+          ]
+        },
+        "stage": {
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 1,
+          "sample_categories": [
+            "Knockout Stage"
+          ]
+        },
+        "game_number": {
+          "dtype": "int64",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 7,
+          "sample_categories": []
+        },
+        "date": {
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 14,
+          "sample_categories": []
+        },
+        "date_iso": {
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 14,
+          "sample_categories": []
+        },
+        "patch_version": {
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 1,
+          "sample_categories": [
+            "1.8.44"
+          ]
+        },
+        "duration_seconds": {
+          "dtype": "int64",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 56,
+          "sample_categories": []
+        },
+        "duration_str": {
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 56,
+          "sample_categories": []
+        },
+        "blue_team_id": {
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 10,
+          "sample_categories": [
+            "team-fire-flux-esports",
+            "team-devu",
+            "team-blck",
+            "team-ap.bren",
+            "team-see-you-soon",
+            "team-burmese-ghouls",
+            "team-geek-fam-id\n\t|substitutes={{playersubstitutions\n\t\t\t|{{substitution|in={{opponentplayer|caderaa",
+            "team-onic",
+            "team-geek-fam-id\n\t\t|substitutes={{playersubstitutions\n\t\t\t|{{substitution|in={{opponentplayer|caderaa",
+            "team-geek-fam-id"
+          ]
+        },
+        "blue_team_name": {
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 10,
+          "sample_categories": [
+            "Fire Flux Esports",
+            "Devu",
+            "Blck",
+            "Ap.Bren",
+            "See You Soon",
+            "Burmese Ghouls",
+            "Geek Fam Id\n\t|Substitutes={{Playersubstitutions\n\t\t\t|{{Substitution|In={{Opponentplayer|Caderaa",
+            "Onic",
+            "Geek Fam Id\n\t\t|Substitutes={{Playersubstitutions\n\t\t\t|{{Substitution|In={{Opponentplayer|Caderaa",
+            "Geek Fam Id"
+          ]
+        },
+        "red_team_id": {
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 9,
+          "sample_categories": [
+            "team-devu",
+            "team-fire-flux-esports",
+            "team-onic",
+            "team-see-you-soon",
+            "team-ap.bren",
+            "team-geek-fam-id\n\t|substitutes={{playersubstitutions\n\t\t\t|{{substitution|in={{opponentplayer|caderaa",
+            "team-burmese-ghouls",
+            "team-blck",
+            "team-geek-fam-id"
+          ]
+        },
+        "red_team_name": {
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 9,
+          "sample_categories": [
+            "Devu",
+            "Fire Flux Esports",
+            "Onic",
+            "See You Soon",
+            "Ap.Bren",
+            "Geek Fam Id\n\t|Substitutes={{Playersubstitutions\n\t\t\t|{{Substitution|In={{Opponentplayer|Caderaa",
+            "Burmese Ghouls",
+            "Blck",
+            "Geek Fam Id"
+          ]
+        },
+        "winner_team_id": {
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 10,
+          "sample_categories": [
+            "team-devu",
+            "team-fire-flux-esports",
+            "team-blck",
+            "team-onic",
+            "team-ap.bren",
+            "team-see-you-soon",
+            "team-geek-fam-id\n\t|substitutes={{playersubstitutions\n\t\t\t|{{substitution|in={{opponentplayer|caderaa",
+            "team-burmese-ghouls",
+            "team-geek-fam-id\n\t\t|substitutes={{playersubstitutions\n\t\t\t|{{substitution|in={{opponentplayer|caderaa",
+            "team-geek-fam-id"
+          ]
+        },
+        "winner_team_name": {
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 10,
+          "sample_categories": [
+            "Devu",
+            "Fire Flux Esports",
+            "Blck",
+            "Onic",
+            "Ap.Bren",
+            "See You Soon",
+            "Geek Fam Id\n\t|Substitutes={{Playersubstitutions\n\t\t\t|{{Substitution|In={{Opponentplayer|Caderaa",
+            "Burmese Ghouls",
+            "Geek Fam Id\n\t\t|Substitutes={{Playersubstitutions\n\t\t\t|{{Substitution|In={{Opponentplayer|Caderaa",
+            "Geek Fam Id"
+          ]
+        },
+        "winner_side": {
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 2,
+          "sample_categories": [
+            "red",
+            "blue"
+          ]
+        },
+        "is_blue_win": {
+          "dtype": "int64",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 2,
+          "sample_categories": []
+        },
+        "blue_pick_1": {
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 14,
+          "sample_categories": []
+        },
+        "blue_pick_2": {
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 13,
+          "sample_categories": []
+        },
+        "blue_pick_3": {
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 9,
+          "sample_categories": [
+            "Lylia",
+            "Faramis",
+            "Novaria",
+            "Valentina",
+            "Odette",
+            "Yve",
+            "Gusion",
+            "Angela",
+            "Gord"
+          ]
+        },
+        "blue_pick_4": {
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 9,
+          "sample_categories": [
+            "Beatrix",
+            "Bruno",
+            "Irithel",
+            "Claude",
+            "Ixia",
+            "Karrie",
+            "Harith",
+            "Wanwan",
+            "Brody"
+          ]
+        },
+        "blue_pick_5": {
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 15,
+          "sample_categories": []
+        },
+        "red_pick_1": {
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 11,
+          "sample_categories": []
+        },
+        "red_pick_2": {
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 13,
+          "sample_categories": []
+        },
+        "red_pick_3": {
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 11,
+          "sample_categories": []
+        },
+        "red_pick_4": {
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 9,
+          "sample_categories": [
+            "Brody",
+            "Bruno",
+            "Irithel",
+            "Beatrix",
+            "Claude",
+            "Wanwan",
+            "Karrie",
+            "Clint",
+            "Ixia"
+          ]
+        },
+        "red_pick_5": {
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 18,
+          "sample_categories": []
+        },
+        "blue_picks": {
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 56,
+          "sample_categories": []
+        },
+        "red_picks": {
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 57,
+          "sample_categories": []
+        },
+        "blue_picks_ids": {
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 56,
+          "sample_categories": []
+        },
+        "red_picks_ids": {
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 57,
+          "sample_categories": []
+        },
+        "blue_bans": {
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 56,
+          "sample_categories": []
+        },
+        "red_bans": {
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 55,
+          "sample_categories": []
+        },
+        "blue_bans_ids": {
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 56,
+          "sample_categories": []
+        },
+        "red_bans_ids": {
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 55,
+          "sample_categories": []
+        },
+        "draft_complete": {
+          "dtype": "bool",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 1,
+          "sample_categories": []
+        },
+        "vod_url": {
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 57,
+          "sample_categories": []
+        }
+      }
+    },
+    "drafts.csv": {
+      "status": "LOADED",
+      "rows": 1139,
+      "columns": 13,
+      "memory_kb": 776.36,
+      "duplicate_rows": 0,
+      "columns_profile": {
+        "match_id": {
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 57,
+          "sample_categories": []
+        },
+        "action_order": {
+          "dtype": "int64",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 20,
+          "sample_categories": []
+        },
+        "phase": {
+          "dtype": "int64",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 2,
+          "sample_categories": []
+        },
+        "action_type": {
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 2,
+          "sample_categories": [
+            "ban",
+            "pick"
+          ]
+        },
+        "team_side": {
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 2,
+          "sample_categories": [
+            "blue",
+            "red"
+          ]
+        },
+        "team_id": {
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 10,
+          "sample_categories": [
+            "team-fire-flux-esports",
+            "team-devu",
+            "team-onic",
+            "team-blck",
+            "team-ap.bren",
+            "team-see-you-soon",
+            "team-geek-fam-id\n\t|substitutes={{playersubstitutions\n\t\t\t|{{substitution|in={{opponentplayer|caderaa",
+            "team-burmese-ghouls",
+            "team-geek-fam-id\n\t\t|substitutes={{playersubstitutions\n\t\t\t|{{substitution|in={{opponentplayer|caderaa",
+            "team-geek-fam-id"
+          ]
+        },
+        "team_name": {
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 10,
+          "sample_categories": [
+            "Fire Flux Esports",
+            "Devu",
+            "Onic",
+            "Blck",
+            "Ap.Bren",
+            "See You Soon",
+            "Geek Fam Id\n\t|Substitutes={{Playersubstitutions\n\t\t\t|{{Substitution|In={{Opponentplayer|Caderaa",
+            "Burmese Ghouls",
+            "Geek Fam Id\n\t\t|Substitutes={{Playersubstitutions\n\t\t\t|{{Substitution|In={{Opponentplayer|Caderaa",
+            "Geek Fam Id"
+          ]
+        },
+        "hero_id": {
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 62,
+          "sample_categories": []
+        },
+        "hero_name": {
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 62,
+          "sample_categories": []
+        },
+        "hero_role": {
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 16,
+          "sample_categories": []
+        },
+        "is_team_winner": {
+          "dtype": "int64",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 2,
+          "sample_categories": []
+        },
+        "patch_version": {
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 1,
+          "sample_categories": [
+            "1.8.44"
+          ]
+        },
+        "tournament_name": {
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 1,
+          "sample_categories": [
+            "M5 World Championship"
+          ]
+        }
+      }
+    },
+    "hero_meta.csv": {
+      "status": "LOADED",
+      "rows": 133,
+      "columns": 32,
+      "memory_kb": 113.36,
+      "duplicate_rows": 0,
+      "columns_profile": {
+        "hero_id": {
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 133,
+          "sample_categories": []
+        },
+        "hero_name": {
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 133,
+          "sample_categories": []
+        },
+        "role_primary": {
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 6,
+          "sample_categories": [
+            "Assassin",
+            "Tank",
+            "Fighter",
+            "Support",
+            "Mage",
+            "Marksman"
+          ]
+        },
+        "role_secondary": {
+          "dtype": "object",
+          "null_count": 97,
+          "null_pct": 72.93,
+          "unique_count": 5,
+          "sample_categories": [
+            "Mage",
+            "Assassin",
+            "Fighter",
+            "Support",
+            "Marksman"
+          ]
+        },
+        "lane_primary": {
+          "dtype": "object",
+          "null_count": 20,
+          "null_pct": 15.04,
+          "unique_count": 4,
+          "sample_categories": [
+            "Jungle",
+            "Roam",
+            "Mid",
+            "Gold"
+          ]
+        },
+        "specialties": {
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 64,
+          "sample_categories": []
+        },
+        "damage_type": {
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 2,
+          "sample_categories": [
+            "magic",
+            "physical"
+          ]
+        },
+        "resource_type": {
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 3,
+          "sample_categories": [
+            "mana",
+            "none",
+            "energy"
+          ]
+        },
+        "base_hp": {
+          "dtype": "int64",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 94,
+          "sample_categories": []
+        },
+        "hp_growth": {
+          "dtype": "float64",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 92,
+          "sample_categories": []
+        },
+        "base_mana": {
+          "dtype": "int64",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 4,
+          "sample_categories": []
+        },
+        "mana_growth": {
+          "dtype": "int64",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 3,
+          "sample_categories": []
+        },
+        "base_physical_attack": {
+          "dtype": "int64",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 34,
+          "sample_categories": []
+        },
+        "physical_attack_growth": {
+          "dtype": "float64",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 58,
+          "sample_categories": []
+        },
+        "base_magic_power": {
+          "dtype": "int64",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 1,
+          "sample_categories": []
+        },
+        "base_physical_defense": {
+          "dtype": "int64",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 17,
+          "sample_categories": []
+        },
+        "base_magic_defense": {
+          "dtype": "int64",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 3,
+          "sample_categories": []
+        },
+        "base_attack_speed": {
+          "dtype": "float64",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 27,
+          "sample_categories": []
+        },
+        "base_movement_speed": {
+          "dtype": "int64",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 14,
+          "sample_categories": []
+        },
+        "skills_count": {
+          "dtype": "int64",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 2,
+          "sample_categories": []
+        },
+        "meta_tier_current": {
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 5,
+          "sample_categories": [
+            "C",
+            "D",
+            "B",
+            "S",
+            "A"
+          ]
+        },
+        "pro_contest_rate": {
+          "dtype": "float64",
+          "null_count": 71,
+          "null_pct": 53.38,
+          "unique_count": 34,
+          "sample_categories": []
+        },
+        "pro_pick_rate": {
+          "dtype": "float64",
+          "null_count": 71,
+          "null_pct": 53.38,
+          "unique_count": 21,
+          "sample_categories": []
+        },
+        "pro_ban_rate": {
+          "dtype": "float64",
+          "null_count": 71,
+          "null_pct": 53.38,
+          "unique_count": 22,
+          "sample_categories": []
+        },
+        "pro_win_rate": {
+          "dtype": "float64",
+          "null_count": 71,
+          "null_pct": 53.38,
+          "unique_count": 27,
+          "sample_categories": []
+        },
+        "pro_category": {
+          "dtype": "object",
+          "null_count": 71,
+          "null_pct": 53.38,
+          "unique_count": 3,
+          "sample_categories": [
+            "LOW_CONTEST",
+            "MEDIUM_CONTEST",
+            "HIGH_CONTEST"
+          ]
+        },
+        "pro_sample_size": {
+          "dtype": "int64",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 22,
+          "sample_categories": []
+        },
+        "advisor_win_rate": {
+          "dtype": "float64",
+          "null_count": 116,
+          "null_pct": 87.22,
+          "unique_count": 17,
+          "sample_categories": []
+        },
+        "advisor_pick_rate": {
+          "dtype": "float64",
+          "null_count": 116,
+          "null_pct": 87.22,
+          "unique_count": 17,
+          "sample_categories": []
+        },
+        "advisor_ban_rate": {
+          "dtype": "float64",
+          "null_count": 116,
+          "null_pct": 87.22,
+          "unique_count": 15,
+          "sample_categories": []
+        },
+        "top_counters": {
+          "dtype": "object",
+          "null_count": 81,
+          "null_pct": 60.9,
+          "unique_count": 47,
+          "sample_categories": []
+        },
+        "top_synergies": {
+          "dtype": "object",
+          "null_count": 84,
+          "null_pct": 63.16,
+          "unique_count": 47,
+          "sample_categories": []
+        }
+      }
+    },
+    "patch_changes.csv": {
+      "status": "LOADED",
+      "rows": 148,
+      "columns": 10,
+      "memory_kb": 106.8,
+      "duplicate_rows": 0,
+      "columns_profile": {
+        "patch_id": {
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 3,
+          "sample_categories": [
+            "patch-1.8.30",
+            "patch-1.8.44",
+            "patch-2.1.95"
+          ]
+        },
+        "patch_version": {
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 3,
+          "sample_categories": [
+            "1.8.30",
+            "1.8.44",
+            "2.1.95"
+          ]
+        },
+        "release_date": {
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 3,
+          "sample_categories": [
+            "2023-11-07",
+            "2023-12-20",
+            "2026-08-04"
+          ]
+        },
+        "season": {
+          "dtype": "int64",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 2,
+          "sample_categories": []
+        },
+        "target_type": {
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 2,
+          "sample_categories": [
+            "hero",
+            "equipment"
+          ]
+        },
+        "target_id": {
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 121,
+          "sample_categories": []
+        },
+        "target_name": {
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 121,
+          "sample_categories": []
+        },
+        "change_type": {
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 4,
+          "sample_categories": [
+            "adjustment",
+            "nerf",
+            "revamp",
+            "buff"
+          ]
+        },
+        "summary": {
+          "dtype": "object",
+          "null_count": 11,
+          "null_pct": 7.43,
+          "unique_count": 137,
+          "sample_categories": []
+        },
+        "details": {
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 48,
+          "sample_categories": []
+        }
+      }
+    },
+    "meta_snapshots.csv": {
+      "status": "LOADED",
+      "rows": 196,
+      "columns": 16,
+      "memory_kb": 163.35,
+      "duplicate_rows": 0,
+      "columns_profile": {
+        "snapshot_id": {
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 196,
+          "sample_categories": []
+        },
+        "source": {
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 3,
+          "sample_categories": [
+            "mlbb_api_pro_analytics",
+            "mlbb_meta_advisor",
+            "mlbb_lab_reports"
+          ]
+        },
+        "patch_version": {
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 3,
+          "sample_categories": [
+            "1.8.44",
+            "2.1.88",
+            "2.1.95"
+          ]
+        },
+        "snapshot_date": {
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 3,
+          "sample_categories": [
+            "2023-12-17",
+            "2026-08-20",
+            "2026-09-02"
+          ]
+        },
+        "hero_name": {
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 134,
+          "sample_categories": []
+        },
+        "hero_id": {
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 134,
+          "sample_categories": []
+        },
+        "role": {
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 26,
+          "sample_categories": []
+        },
+        "lane": {
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 16,
+          "sample_categories": []
+        },
+        "tier_grade": {
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 7,
+          "sample_categories": [
+            "B",
+            "S",
+            "D",
+            "C",
+            "A",
+            "SS",
+            "PRO_DATASET"
+          ]
+        },
+        "win_rate": {
+          "dtype": "float64",
+          "null_count": 117,
+          "null_pct": 59.69,
+          "unique_count": 44,
+          "sample_categories": []
+        },
+        "pick_rate": {
+          "dtype": "float64",
+          "null_count": 117,
+          "null_pct": 59.69,
+          "unique_count": 38,
+          "sample_categories": []
+        },
+        "ban_rate": {
+          "dtype": "float64",
+          "null_count": 117,
+          "null_pct": 59.69,
+          "unique_count": 37,
+          "sample_categories": []
+        },
+        "contest_rate": {
+          "dtype": "float64",
+          "null_count": 117,
+          "null_pct": 59.69,
+          "unique_count": 51,
+          "sample_categories": []
+        },
+        "sample_size": {
+          "dtype": "float64",
+          "null_count": 133,
+          "null_pct": 67.86,
+          "unique_count": 22,
+          "sample_categories": []
+        },
+        "category": {
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 9,
+          "sample_categories": [
+            "HIGH_CONTEST",
+            "MEDIUM_CONTEST",
+            "LOW_CONTEST",
+            "God Tier. First pick or perma-ban.",
+            "Top Tier. Extremely strong in the current meta.",
+            "Solid Meta. Reliable picks with great utility.",
+            "Situational. Niche or counter picks.",
+            "Off-Meta. Underperforming in the current patch.",
+            "MPL ID S18 Benchmark"
+          ]
+        },
+        "key_insights": {
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 68,
+          "sample_categories": []
+        }
+      }
+    }
+  },
+  "target_distribution": {
+    "target_column": "is_blue_win",
+    "total_samples": 57,
+    "blue_wins": 27,
+    "blue_win_pct": 47.37,
+    "red_wins": 30,
+    "red_win_pct": 52.63,
+    "class_balance": "WELL_BALANCED"
+  },
+  "cross_consistency": {
+    "total_canonical_heroes": 133,
+    "draft_heroes_count": 62,
+    "draft_heroes_unmatched": [],
+    "match_picks_bans_heroes_count": 62,
+    "match_heroes_unmatched": [],
+    "snapshot_heroes_unmatched": [],
+    "patch_versions_observed": {
+      "matches.csv": [
+        "1.8.44"
+      ],
+      "drafts.csv": [
+        "1.8.44"
+      ],
+      "patch_changes.csv": [
+        "patch-1.8.30",
+        "patch-1.8.44",
+        "patch-2.1.95"
+      ],
+      "meta_snapshots.csv": [
+        "1.8.44",
+        "2.1.88",
+        "2.1.95"
+      ]
+    },
+    "match_id_alignment": {
+      "matches_count": 57,
+      "drafts_count": 57,
+      "is_perfect_match": true
+    }
+  },
+  "anomalies_detected": [],
+  "overall_status": "PASSED"
+}

@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.9.32",
+    "date": "2024-12-14",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "RED",
+    "tournament": "M6 World Championship",
+    "match_id": "match-m6-world-championship-r4m2-g2",
+    "season": "6",
+    "blue_team": "Selangor Red Giants",
+    "red_team": "Team Liquid ID",
+    "blue_picks": "Gloo, Hayabusa, Vexana, Granger, Khufra",
+    "red_picks": "Chou, Suyou, Yve, Moskov, Chip"
+  },
+  "document_id": "match_ev_match-m6-world-championship-r4m2-g2",
+  "title": "Match Evidence: match-m6-world-championship-r4m2-g2 (RED Win)",
+  "text": "Competitive Tournament Match Evidence: match-m6-world-championship-r4m2-g2\nTournament: M6 World Championship (Knockout Stage) | Format: BO5 (Game 2)\nDate: 2024-12-14 | Patch: 1.9.32\nDuration: 18:15 (1095 seconds)\nBlue Side Team: Selangor Red Giants\n  - Blue Picks: Gloo, Hayabusa, Vexana, Granger, Khufra\n  - Blue Bans : Mathilda, Hilda, Bruno, Phoveus, Harith\nRed Side Team: Team Liquid ID\n  - Red Picks : Chou, Suyou, Yve, Moskov, Chip\n  - Red Bans  : Fanny, Joy, Zhuxin, Luo Yi, Jawhead\nResult: RED Side Victory (Team Liquid ID won)\nKey Observation: Team Liquid ID won on RED side executing the draft [Chou, Suyou, Yve, Moskov, Chip].\n"
+}

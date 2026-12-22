@@ -1,0 +1,14 @@
+{
+  "metadata": {
+    "source": "mlbb_api/patches/1.8.30",
+    "patch": "1.8.30",
+    "date": "2023-11-07",
+    "hero": "Esmeralda",
+    "source_type": "official_patch_notes",
+    "document_type": "patch_changes",
+    "change_type": "ADJUSTMENT"
+  },
+  "document_id": "patch_1.8.30_028_esmeralda",
+  "title": "Patch 1.8.30 - Esmeralda (ADJUSTMENT)",
+  "text": "Patch 1.8.30 Balance Adjustment for HERO: Esmeralda\nRelease Date: 2023-11-07 | Season: 30\nAdjustment Type: ADJUSTMENT\nDeveloper Rationale / Summary: Slightly increased Esmeralda's survivability in the early game.\nStat & Skill Detail Changes: Skill 1 - Frostmoon Shield Base Shield: 300-750 → 400-750\n"
+}

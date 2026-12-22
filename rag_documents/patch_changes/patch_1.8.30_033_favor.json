@@ -1,0 +1,14 @@
+{
+  "metadata": {
+    "source": "mlbb_api/patches/1.8.30",
+    "patch": "1.8.30",
+    "date": "2023-11-07",
+    "hero": "EQUIPMENT",
+    "source_type": "official_patch_notes",
+    "document_type": "patch_changes",
+    "change_type": "ADJUSTMENT"
+  },
+  "document_id": "patch_1.8.30_033_favor",
+  "title": "Patch 1.8.30 - Favor (ADJUSTMENT)",
+  "text": "Patch 1.8.30 Balance Adjustment for EQUIPMENT: Favor\nRelease Date: 2023-11-07 | Season: 30\nAdjustment Type: ADJUSTMENT\nDeveloper Rationale / Summary: When combined, the new Support Emblem, Flask of the Oasis and the Favor blessing can give non-healer Support heroes an overpowered single healing ability, so we're slightly reducing the amount of HP restored with Favor.\nStat & Skill Detail Changes: Regen: 300-750 → 240-600\n"
+}

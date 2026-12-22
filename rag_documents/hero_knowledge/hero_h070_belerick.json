@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "source": "hero_meta.csv",
+    "patch": "2.1.88",
+    "date": "2026-08-20",
+    "hero": "Belerick",
+    "source_type": "structured_feature_store",
+    "document_type": "hero_knowledge",
+    "role": "Tank",
+    "tier": "S"
+  },
+  "document_id": "hero_kb_h070",
+  "title": "Hero Knowledge Profile: Belerick",
+  "text": "Hero: Belerick (ID: h070)\nPrimary Role: Tank | Secondary: None\nRecommended Lane: Roam\nDamage Type: magic | Resource: mana\nSpecialties: Crowd Control, Regen\nBase Attributes (Lvl 1): HP=2569 (+225.0/lvl), Phys Atk=110 (+7.0/lvl), Phys Def=15, Magic Def=15, Move Speed=250\nCurrent Meta Tier: Tier S\nPro Tournament Stats: Win Rate=nan, Contest Rate=nan, Category=nan\nKey Counters: No hard counters recorded\nKey Synergies: No established synergies recorded\n"
+}

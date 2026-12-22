@@ -1,0 +1,14 @@
+{
+  "metadata": {
+    "source": "mlbb_api/patches/1.8.30",
+    "patch": "1.8.30",
+    "date": "2023-11-07",
+    "hero": "Rafaela",
+    "source_type": "official_patch_notes",
+    "document_type": "patch_changes",
+    "change_type": "ADJUSTMENT"
+  },
+  "document_id": "patch_1.8.30_026_rafaela",
+  "title": "Patch 1.8.30 - Rafaela (ADJUSTMENT)",
+  "text": "Patch 1.8.30 Balance Adjustment for HERO: Rafaela\nRelease Date: 2023-11-07 | Season: 30\nAdjustment Type: ADJUSTMENT\nDeveloper Rationale / Summary: We are making Rafaela less competitive for the Mid Lane position in higher play and tournament matches.\nStat & Skill Detail Changes: Skill 1 - Light of Retribution Removed the damage bonus against Minions and Creeps.\n"
+}

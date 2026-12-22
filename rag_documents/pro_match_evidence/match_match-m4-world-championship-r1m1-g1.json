@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.7.44",
+    "date": "2023-01-09",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "BLUE",
+    "tournament": "M4 World Championship",
+    "match_id": "match-m4-world-championship-r1m1-g1",
+    "season": "4",
+    "blue_team": "s11 gaming",
+    "red_team": "RSG Singapore",
+    "blue_picks": "Benedetta, Granger, Yve, Brody, Grock",
+    "red_picks": "Yu Zhong, Martis, Lylia, Beatrix, Chou"
+  },
+  "document_id": "match_ev_match-m4-world-championship-r1m1-g1",
+  "title": "Match Evidence: match-m4-world-championship-r1m1-g1 (BLUE Win)",
+  "text": "Competitive Tournament Match Evidence: match-m4-world-championship-r1m1-g1\nTournament: M4 World Championship (Knockout Stage) | Format: BO3 (Game 1)\nDate: 2023-01-09 | Patch: 1.7.44\nDuration: 17:13 (1033 seconds)\nBlue Side Team: s11 gaming\n  - Blue Picks: Benedetta, Granger, Yve, Brody, Grock\n  - Blue Bans : Valentina, Karrie, Lolita, Claude, Lapu-Lapu\nRed Side Team: RSG Singapore\n  - Red Picks : Yu Zhong, Martis, Lylia, Beatrix, Chou\n  - Red Bans  : Joy, Wanwan, Gloo, Lesley, Irithel\nResult: BLUE Side Victory (s11 gaming won)\nKey Observation: s11 gaming won on BLUE side executing the draft [Benedetta, Granger, Yve, Brody, Grock].\n"
+}

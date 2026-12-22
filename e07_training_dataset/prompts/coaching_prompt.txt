@@ -1,0 +1,16 @@
+Target Patch: {target_patch}
+Decision Date: {query_date}
+Query Category: {query_type}
+
+User Query:
+{query}
+
+Retrieved Evidence Context:
+{context_str}
+
+Please provide structured coaching advice comprising:
+1. Direct Answer
+2. Tactical Reasoning & Laning/Draft Mechanics
+3. Recommended In-Game Actions
+4. Supporting Evidence References
+5. Strategic Caveats

@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "source": "hero_meta.csv",
+    "patch": "2.1.88",
+    "date": "2026-08-20",
+    "hero": "Aamon",
+    "source_type": "structured_feature_store",
+    "document_type": "hero_knowledge",
+    "role": "Assassin",
+    "tier": "C"
+  },
+  "document_id": "hero_kb_h109",
+  "title": "Hero Knowledge Profile: Aamon",
+  "text": "Hero: Aamon (ID: h109)\nPrimary Role: Assassin | Secondary: None\nRecommended Lane: Jungle\nDamage Type: magic | Resource: mana\nSpecialties: Chase, Magic Damage\nBase Attributes (Lvl 1): HP=2614 (+152.0/lvl), Phys Atk=115 (+10.0/lvl), Phys Def=19, Magic Def=15, Move Speed=250\nCurrent Meta Tier: Tier C\nPro Tournament Stats: Win Rate=0.0, Contest Rate=0.0175, Category=LOW_CONTEST\nKey Counters: Nolan (100.0%)\nKey Synergies: No established synergies recorded\n"
+}

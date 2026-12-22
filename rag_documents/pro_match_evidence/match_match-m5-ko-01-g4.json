@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.8.44",
+    "date": "2023-12-09",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "RED",
+    "tournament": "M5 World Championship",
+    "match_id": "match-m5-ko-01-g4",
+    "season": "5",
+    "blue_team": "Fire Flux Esports",
+    "red_team": "Devu",
+    "blue_picks": "Thamuz, Guinevere, Novaria, Irithel, Tigreal",
+    "red_picks": "Uranus, Nolan, Faramis, Beatrix, Diggie"
+  },
+  "document_id": "match_ev_match-m5-ko-01-g4",
+  "title": "Match Evidence: match-m5-ko-01-g4 (RED Win)",
+  "text": "Competitive Tournament Match Evidence: match-m5-ko-01-g4\nTournament: M5 World Championship (Knockout Stage) | Format: BO5 (Game 4)\nDate: 2023-12-09 | Patch: 1.8.44\nDuration: 21:21 (1281 seconds)\nBlue Side Team: Fire Flux Esports\n  - Blue Picks: Thamuz, Guinevere, Novaria, Irithel, Tigreal\n  - Blue Bans : Wanwan, Arlott, Terizla, Bruno, Claude\nRed Side Team: Devu\n  - Red Picks : Uranus, Nolan, Faramis, Beatrix, Diggie\n  - Red Bans  : Lylia, Joy, Valentina, Ixia, Lapu-Lapu\nResult: RED Side Victory (Devu won)\nKey Observation: Devu won on RED side executing the draft [Uranus, Nolan, Faramis, Beatrix, Diggie].\n"
+}

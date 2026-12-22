@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.7.44",
+    "date": "2023-01-09",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "RED",
+    "tournament": "M4 World Championship",
+    "match_id": "match-m4-world-championship-r1m4-g2",
+    "season": "4",
+    "blue_team": "Malvinas Gaming",
+    "red_team": "Occupy Thrones",
+    "blue_picks": "Uranus, Fredrinn, Pharsa, Wanwan, Ruby",
+    "red_picks": "Gloo, Ling, Faramis, Lunox, Khufra"
+  },
+  "document_id": "match_ev_match-m4-world-championship-r1m4-g2",
+  "title": "Match Evidence: match-m4-world-championship-r1m4-g2 (RED Win)",
+  "text": "Competitive Tournament Match Evidence: match-m4-world-championship-r1m4-g2\nTournament: M4 World Championship (Knockout Stage) | Format: BO3 (Game 2)\nDate: 2023-01-09 | Patch: 1.7.44\nDuration: 21:15 (1275 seconds)\nBlue Side Team: Malvinas Gaming\n  - Blue Picks: Uranus, Fredrinn, Pharsa, Wanwan, Ruby\n  - Blue Bans : Fanny, Joy, Kaja, Karina, Hayabusa\nRed Side Team: Occupy Thrones\n  - Red Picks : Gloo, Ling, Faramis, Lunox, Khufra\n  - Red Bans  : Karrie, Luo Yi, Yve, Atlas, Grock\nResult: RED Side Victory (Occupy Thrones won)\nKey Observation: Occupy Thrones won on RED side executing the draft [Gloo, Ling, Faramis, Lunox, Khufra].\n"
+}

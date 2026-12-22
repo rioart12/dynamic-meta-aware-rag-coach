@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.7.44",
+    "date": "2023-01-08",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "RED",
+    "tournament": "M4 World Championship",
+    "match_id": "match-m4-world-championship-r2m4-g2",
+    "season": "4",
+    "blue_team": "RRQ Akira",
+    "red_team": "Blacklist International",
+    "blue_picks": "Gloo, Leomord, Lylia, Claude, Lolita",
+    "red_picks": "Paquito, Fredrinn, Yve, Karrie, Diggie"
+  },
+  "document_id": "match_ev_match-m4-world-championship-r2m4-g2",
+  "title": "Match Evidence: match-m4-world-championship-r2m4-g2 (RED Win)",
+  "text": "Competitive Tournament Match Evidence: match-m4-world-championship-r2m4-g2\nTournament: M4 World Championship (Knockout Stage) | Format: BO5 (Game 2)\nDate: 2023-01-08 | Patch: 1.7.44\nDuration: 18:34 (1114 seconds)\nBlue Side Team: RRQ Akira\n  - Blue Picks: Gloo, Leomord, Lylia, Claude, Lolita\n  - Blue Bans : Kadita, Valentina, Benedetta, Lapu-Lapu, Grock\nRed Side Team: Blacklist International\n  - Red Picks : Paquito, Fredrinn, Yve, Karrie, Diggie\n  - Red Bans  : Wanwan, Joy, Franco, Ling, Pharsa\nResult: RED Side Victory (Blacklist International won)\nKey Observation: Blacklist International won on RED side executing the draft [Paquito, Fredrinn, Yve, Karrie, Diggie].\n"
+}

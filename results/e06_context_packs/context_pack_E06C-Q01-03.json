@@ -1,0 +1,44 @@
+{
+  "query_id": "E06C-Q01-03",
+  "sub_experiment": "E06-C_Terminology_Drift",
+  "query_type": "Draft Recommendation",
+  "query_date": "2024-10-27",
+  "target_patch": "1.9.20",
+  "query_text": "Draft priority side lane marksman mage Roger vs Harith di playoff MPL S14",
+  "retrieval_method": "dynamic_meta_aware",
+  "evidence": [
+    {
+      "document_id": "match_ev_match-mpl-id-s14-r4m1-g7",
+      "rank": 1,
+      "score": 0.8123,
+      "source": "matches_extended.csv",
+      "date": "2024-10-27",
+      "patch": "1.9.20",
+      "source_type": "esports_match_record",
+      "title": "Match Evidence: match-mpl-id-s14-r4m1-g7 (RED Win)",
+      "text": "Competitive Tournament Match Evidence: match-mpl-id-s14-r4m1-g7\nTournament: MPL Indonesia Season 14 (Playoffs) | Format: BO7 (Game 7)\nDate: 2024-10-27 | Patch: 1.9.20\nDuration: 14:43 (883 seconds)\nBlue Side Team: rrq\n  - Blue Picks: Barats, Alpha, Faramis, Ixia, Mathilda\n  - Blue Bans : Fanny, Hilda, Khaleed, Ruby, Lunox\nRed Side Team: team liquid id\n  - Red Picks : Terizla, Ling, Angela, Harith, Chou\n  - Red Bans  : Chip, Suyou, Zhuxin, Phoveus, Bruno\nResult: RED Side Victory (team liquid id won)\nKey Observation: team liquid id won on RED side executing the draft [Terizla, Ling, Angela, Harith, Chou].\n"
+    },
+    {
+      "document_id": "match_ev_match-mpl-id-s14-r3m2-g2",
+      "rank": 2,
+      "score": 0.8082,
+      "source": "matches_extended.csv",
+      "date": "2024-10-26",
+      "patch": "1.9.20",
+      "source_type": "esports_match_record",
+      "title": "Match Evidence: match-mpl-id-s14-r3m2-g2 (RED Win)",
+      "text": "Competitive Tournament Match Evidence: match-mpl-id-s14-r3m2-g2\nTournament: MPL Indonesia Season 14 (Playoffs) | Format: BO5 (Game 2)\nDate: 2024-10-26 | Patch: 1.9.20\nDuration: 13:28 (808 seconds)\nBlue Side Team: btr\n  - Blue Picks: Khaleed, Nolan, Zhuxin, Natan, Mathilda\n  - Blue Bans : Fanny, Phoveus, Angela, Chou, Gatotkaca\nRed Side Team: team liquid id\n  - Red Picks : Hilda, Alpha, Yve, Harith, Rafaela\n  - Red Bans  : Wanwan, Suyou, Chip, X.Borg, Bane\nResult: RED Side Victory (team liquid id won)\nKey Observation: team liquid id won on RED side executing the draft [Hilda, Alpha, Yve, Harith, Rafaela].\n"
+    },
+    {
+      "document_id": "match_ev_match-mpl-id-s14-r4m1-g1",
+      "rank": 3,
+      "score": 0.7745,
+      "source": "matches_extended.csv",
+      "date": "2024-10-27",
+      "patch": "1.9.20",
+      "source_type": "esports_match_record",
+      "title": "Match Evidence: match-mpl-id-s14-r4m1-g1 (BLUE Win)",
+      "text": "Competitive Tournament Match Evidence: match-mpl-id-s14-r4m1-g1\nTournament: MPL Indonesia Season 14 (Playoffs) | Format: BO7 (Game 1)\nDate: 2024-10-27 | Patch: 1.9.20\nDuration: 13:23 (803 seconds)\nBlue Side Team: team liquid id\n  - Blue Picks: Hilda, Alpha, Pharsa, Beatrix, Chip\n  - Blue Bans : Edith, Phoveus, Mathilda, Carmilla, Khaleed\nRed Side Team: rrq\n  - Red Picks : Terizla, Bane, Yve, Natan, Tigreal\n  - Red Bans  : Chou, Fanny, Suyou, Lylia, Harith\nResult: BLUE Side Victory (team liquid id won)\nKey Observation: team liquid id won on BLUE side executing the draft [Hilda, Alpha, Pharsa, Beatrix, Chip].\n"
+    }
+  ]
+}

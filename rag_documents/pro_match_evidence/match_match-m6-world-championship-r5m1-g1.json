@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.9.32",
+    "date": "2024-12-15",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "BLUE",
+    "tournament": "M6 World Championship",
+    "match_id": "match-m6-world-championship-r5m1-g1",
+    "season": "6",
+    "blue_team": "Fnatic ONIC PH",
+    "red_team": "Team Liquid ID",
+    "blue_picks": "Edith, Suyou, Luo Yi, Bruno, Gatotkaca",
+    "red_picks": "Hylos, Hayabusa, Lylia, Granger, Chou"
+  },
+  "document_id": "match_ev_match-m6-world-championship-r5m1-g1",
+  "title": "Match Evidence: match-m6-world-championship-r5m1-g1 (BLUE Win)",
+  "text": "Competitive Tournament Match Evidence: match-m6-world-championship-r5m1-g1\nTournament: M6 World Championship (Knockout Stage) | Format: BO7 (Game 1)\nDate: 2024-12-15 | Patch: 1.9.32\nDuration: 14:03 (843 seconds)\nBlue Side Team: Fnatic ONIC PH\n  - Blue Picks: Edith, Suyou, Luo Yi, Bruno, Gatotkaca\n  - Blue Bans : Hilda, Alpha, Yve, Novaria, Gloo\nRed Side Team: Team Liquid ID\n  - Red Picks : Hylos, Hayabusa, Lylia, Granger, Chou\n  - Red Bans  : Fanny, Joy, Zhuxin, Tigreal, Phoveus\nResult: BLUE Side Victory (Fnatic ONIC PH won)\nKey Observation: Fnatic ONIC PH won on BLUE side executing the draft [Edith, Suyou, Luo Yi, Bruno, Gatotkaca].\n"
+}

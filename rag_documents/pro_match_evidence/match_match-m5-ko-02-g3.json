@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.8.44",
+    "date": "2023-12-09",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "RED",
+    "tournament": "M5 World Championship",
+    "match_id": "match-m5-ko-02-g3",
+    "season": "5",
+    "blue_team": "Blck",
+    "red_team": "Onic",
+    "blue_picks": "Paquito, Akai, Valentina, Claude, Floryn",
+    "red_picks": "Terizla, Lancelot, Kadita, Wanwan, Minotaur"
+  },
+  "document_id": "match_ev_match-m5-ko-02-g3",
+  "title": "Match Evidence: match-m5-ko-02-g3 (RED Win)",
+  "text": "Competitive Tournament Match Evidence: match-m5-ko-02-g3\nTournament: M5 World Championship (Knockout Stage) | Format: BO5 (Game 3)\nDate: 2023-12-09 | Patch: 1.8.44\nDuration: 21:37 (1297 seconds)\nBlue Side Team: Blck\n  - Blue Picks: Paquito, Akai, Valentina, Claude, Floryn\n  - Blue Bans : Fanny, Nolan, Joy, Khaleed, Arlott\nRed Side Team: Onic\n  - Red Picks : Terizla, Lancelot, Kadita, Wanwan, Minotaur\n  - Red Bans  : Guinevere, Fredrinn, Baxia, Diggie, Phoveus\nResult: RED Side Victory (Onic won)\nKey Observation: Onic won on RED side executing the draft [Terizla, Lancelot, Kadita, Wanwan, Minotaur].\n"
+}

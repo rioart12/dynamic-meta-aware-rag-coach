@@ -1,0 +1,14 @@
+{
+  "metadata": {
+    "source": "mlbb_api/patches/1.8.30",
+    "patch": "1.8.30",
+    "date": "2023-11-07",
+    "hero": "Lesley",
+    "source_type": "official_patch_notes",
+    "document_type": "patch_changes",
+    "change_type": "ADJUSTMENT"
+  },
+  "document_id": "patch_1.8.30_021_lesley",
+  "title": "Patch 1.8.30 - Lesley (ADJUSTMENT)",
+  "text": "Patch 1.8.30 Balance Adjustment for HERO: Lesley\nRelease Date: 2023-11-07 | Season: 30\nAdjustment Type: ADJUSTMENT\nDeveloper Rationale / Summary: The nerfs to Lesley and Berserker's Fury made Lesley too weak in late game. So we are buffing her early game abilities to bring forward her dominant phase.\nStat & Skill Detail Changes: Passive - Lethal Shot Base Damage: 75 → 100 Skill 1 - Master of Camouflage Cooldown: 4-2.5s → 3.5-2.5s\n"
+}

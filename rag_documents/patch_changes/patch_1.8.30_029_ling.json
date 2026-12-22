@@ -1,0 +1,14 @@
+{
+  "metadata": {
+    "source": "mlbb_api/patches/1.8.30",
+    "patch": "1.8.30",
+    "date": "2023-11-07",
+    "hero": "Ling",
+    "source_type": "official_patch_notes",
+    "document_type": "patch_changes",
+    "change_type": "ADJUSTMENT"
+  },
+  "document_id": "patch_1.8.30_029_ling",
+  "title": "Patch 1.8.30 - Ling (ADJUSTMENT)",
+  "text": "Patch 1.8.30 Balance Adjustment for HERO: Ling\nRelease Date: 2023-11-07 | Season: 30\nAdjustment Type: ADJUSTMENT\nDeveloper Rationale / Summary: Slightly increased Ling's Crit Damage.\nStat & Skill Detail Changes: Passive - Cloud Walker Crit Damage: 140% → 150%\n"
+}

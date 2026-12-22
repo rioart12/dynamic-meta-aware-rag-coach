@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "source": "meta_drift.csv",
+    "patch": "2.1.88",
+    "date": "2026-08-20",
+    "hero": "Natan",
+    "source_type": "derived_drift_analytics",
+    "document_type": "meta_drift",
+    "shift_category": "MODERATE_SHIFT",
+    "tier_step_delta": -1
+  },
+  "document_id": "drift_h107_natan",
+  "title": "Meta Drift Analysis: Natan (C -> D (-1))",
+  "text": "Meta Drift Report: Natan (Role: Marksman, Lane: Gold)\nChronological Transition: Patch 1.8.44 -> Patch 2.1.88\nTier Evolution: C -> D (-1)\nContest Rate Shift: +10.00% (Pick Shift: +5.00%, Ban Shift: +5.00%)\nObserved Win Rate Shift: +0.00%\nDrift Magnitude Score: 10.0/100 | Classification: MODERATE_SHIFT\nCoaching Implication: Natan experienced a Moderate Shift. Priority in draft planning should be adjusted accordingly.\n"
+}

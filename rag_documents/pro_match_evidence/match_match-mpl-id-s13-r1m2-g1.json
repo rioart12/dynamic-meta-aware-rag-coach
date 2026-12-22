@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.8.84",
+    "date": "2024-06-09",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "RED",
+    "tournament": "MPL Indonesia Season 13",
+    "match_id": "match-mpl-id-s13-r1m2-g1",
+    "season": "13",
+    "blue_team": "Liquid Aura",
+    "red_team": "evos",
+    "blue_picks": "Benedetta, Baxia, Novaria, Karrie, Grock",
+    "red_picks": "Yu Zhong, Akai, Luo Yi, Roger, Tigreal"
+  },
+  "document_id": "match_ev_match-mpl-id-s13-r1m2-g1",
+  "title": "Match Evidence: match-mpl-id-s13-r1m2-g1 (RED Win)",
+  "text": "Competitive Tournament Match Evidence: match-mpl-id-s13-r1m2-g1\nTournament: MPL Indonesia Season 13 (Playoffs) | Format: BO5 (Game 1)\nDate: 2024-06-09 | Patch: 1.8.84\nDuration: 32:24 (1944 seconds)\nBlue Side Team: Liquid Aura\n  - Blue Picks: Benedetta, Baxia, Novaria, Karrie, Grock\n  - Blue Bans : Ling, X.Borg, Alpha, Kaja, Franco\nRed Side Team: evos\n  - Red Picks : Yu Zhong, Akai, Luo Yi, Roger, Tigreal\n  - Red Bans  : Harith, Moskov, Fredrinn, Claude, Natan\nResult: RED Side Victory (evos won)\nKey Observation: evos won on RED side executing the draft [Yu Zhong, Akai, Luo Yi, Roger, Tigreal].\n"
+}

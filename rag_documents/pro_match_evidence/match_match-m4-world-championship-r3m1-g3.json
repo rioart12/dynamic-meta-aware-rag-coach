@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.7.44",
+    "date": "2023-01-11",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "RED",
+    "tournament": "M4 World Championship",
+    "match_id": "match-m4-world-championship-r3m1-g3",
+    "season": "4",
+    "blue_team": "Falcon Esports",
+    "red_team": "Incendio Supremacy",
+    "blue_picks": "Gloo, Ling, Yve, Beatrix, Franco",
+    "red_picks": "Grock, Leomord, Lunox, Karrie, Atlas"
+  },
+  "document_id": "match_ev_match-m4-world-championship-r3m1-g3",
+  "title": "Match Evidence: match-m4-world-championship-r3m1-g3 (RED Win)",
+  "text": "Competitive Tournament Match Evidence: match-m4-world-championship-r3m1-g3\nTournament: M4 World Championship (Knockout Stage) | Format: BO5 (Game 3)\nDate: 2023-01-11 | Patch: 1.7.44\nDuration: 21:43 (1303 seconds)\nBlue Side Team: Falcon Esports\n  - Blue Picks: Gloo, Ling, Yve, Beatrix, Franco\n  - Blue Bans : Pharsa, Estes, Kaja, Hayabusa, Lylia\nRed Side Team: Incendio Supremacy\n  - Red Picks : Grock, Leomord, Lunox, Karrie, Atlas\n  - Red Bans  : Faramis, Valentina, Wanwan, Harith, Martis\nResult: RED Side Victory (Incendio Supremacy won)\nKey Observation: Incendio Supremacy won on RED side executing the draft [Grock, Leomord, Lunox, Karrie, Atlas].\n"
+}

@@ -1,0 +1,14 @@
+{
+  "metadata": {
+    "source": "mlbb_api/patches/1.8.30",
+    "patch": "1.8.30",
+    "date": "2023-11-07",
+    "hero": "Roger",
+    "source_type": "official_patch_notes",
+    "document_type": "patch_changes",
+    "change_type": "ADJUSTMENT"
+  },
+  "document_id": "patch_1.8.30_004_roger",
+  "title": "Patch 1.8.30 - Roger (ADJUSTMENT)",
+  "text": "Patch 1.8.30 Balance Adjustment for HERO: Roger\nRelease Date: 2023-11-07 | Season: 30\nAdjustment Type: ADJUSTMENT\nDeveloper Rationale / Summary: We want to emphasize Roger's tactical significance and performance, as most of the time he just dominates the game in the wolf form when the team is leading in Gold. So, we've balanced the difference in damage output between his human and the wolf forms. Roger's human form is now stronger at lowering enemies' HP while his wolf form is stronger at finishing them off.\nStat & Skill Detail Changes: Passive - Full Moon Curse Revamped Passive: In human form, Roger's Basic Attack and skills deal additional damage equal to 5% of the target's current HP; in wolf form, Roger's Basic Att\n"
+}

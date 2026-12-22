@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "source": "hero_meta.csv",
+    "patch": "2.1.88",
+    "date": "2026-08-20",
+    "hero": "Kadita",
+    "source_type": "structured_feature_store",
+    "document_type": "hero_knowledge",
+    "role": "Assassin",
+    "tier": "C"
+  },
+  "document_id": "hero_kb_h075",
+  "title": "Hero Knowledge Profile: Kadita",
+  "text": "Hero: Kadita (ID: h075)\nPrimary Role: Assassin | Secondary: Mage\nRecommended Lane: Mid\nDamage Type: magic | Resource: mana\nSpecialties: Burst, Charge\nBase Attributes (Lvl 1): HP=2370 (+165.79/lvl), Phys Atk=105 (+5.21/lvl), Phys Def=18, Magic Def=15, Move Speed=255\nCurrent Meta Tier: Tier C\nPro Tournament Stats: Win Rate=0.6, Contest Rate=0.1754, Category=LOW_CONTEST\nKey Counters: Baxia (100.0%); Ixia (100.0%); Khaleed (100.0%); Fredrinn (100.0%)\nKey Synergies: Terizla (50.0%); Wanwan (100.0%); Dyrroth (50.0%); Fredrinn (100.0%)\n"
+}

@@ -1,0 +1,6 @@
+comparison,metric,r1_static_mean,r2_dynamic_mean,mean_difference,wilcoxon_stat,p_value,significant_at_alpha_0_05,cohens_d
+R2_Dynamic vs R1_Static,precision@3,0.1736,0.2326,0.059,326.5,0.006019867552789954,True,0.2815
+R2_Dynamic vs R1_Static,recall@3,0.1736,0.2326,0.059,326.5,0.006019867552789954,True,0.2815
+R2_Dynamic vs R1_Static,mrr,0.3177,0.3681,0.0503,191.0,0.016857043722104528,True,0.2022
+R2_Dynamic vs R1_Static,patch_accuracy,0.5521,0.9792,0.4271,861.0,7.611460981281523e-11,True,0.8634
+R2_Dynamic vs R1_Static,temporal_validity,0.75,1.0,0.25,946.0,2.6885431364526134e-09,True,0.7924

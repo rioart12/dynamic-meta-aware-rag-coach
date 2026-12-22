@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.9.32",
+    "date": "2024-12-07",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "RED",
+    "tournament": "M6 World Championship",
+    "match_id": "match-m6-world-championship-r1m4-g2",
+    "season": "6",
+    "blue_team": "Team Spirit",
+    "red_team": "Team Liquid ID",
+    "blue_picks": "Hilda, Suyou, Vexana, Beatrix, Gatotkaca",
+    "red_picks": "Gloo, Alpha, Yve, Granger, Carmilla"
+  },
+  "document_id": "match_ev_match-m6-world-championship-r1m4-g2",
+  "title": "Match Evidence: match-m6-world-championship-r1m4-g2 (RED Win)",
+  "text": "Competitive Tournament Match Evidence: match-m6-world-championship-r1m4-g2\nTournament: M6 World Championship (Knockout Stage) | Format: BO3 (Game 2)\nDate: 2024-12-07 | Patch: 1.9.32\nDuration: 12:41 (761 seconds)\nBlue Side Team: Team Spirit\n  - Blue Picks: Hilda, Suyou, Vexana, Beatrix, Gatotkaca\n  - Blue Bans : Angela, Bruno, Zhuxin, Chou, Hylos\nRed Side Team: Team Liquid ID\n  - Red Picks : Gloo, Alpha, Yve, Granger, Carmilla\n  - Red Bans  : Fanny, Mathilda, Joy, Cecilion, Wanwan\nResult: RED Side Victory (Team Liquid ID won)\nKey Observation: Team Liquid ID won on RED side executing the draft [Gloo, Alpha, Yve, Granger, Carmilla].\n"
+}

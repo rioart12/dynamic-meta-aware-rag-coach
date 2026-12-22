@@ -1,0 +1,14 @@
+{
+  "metadata": {
+    "source": "mlbb_api/patches/1.8.30",
+    "patch": "1.8.30",
+    "date": "2023-11-07",
+    "hero": "Julian",
+    "source_type": "official_patch_notes",
+    "document_type": "patch_changes",
+    "change_type": "ADJUSTMENT"
+  },
+  "document_id": "patch_1.8.30_014_julian",
+  "title": "Patch 1.8.30 - Julian (ADJUSTMENT)",
+  "text": "Patch 1.8.30 Balance Adjustment for HERO: Julian\nRelease Date: 2023-11-07 | Season: 30\nAdjustment Type: ADJUSTMENT\nDeveloper Rationale / Summary: Slightly increased the cast range to make the Skills 2-3-1 combo easier to use.\nStat & Skill Detail Changes: Skill 3 - Chain Slightly increased the cast range to match the range of his enhanced Skill 3.\n"
+}

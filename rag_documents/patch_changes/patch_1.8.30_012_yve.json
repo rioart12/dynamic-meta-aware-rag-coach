@@ -1,0 +1,14 @@
+{
+  "metadata": {
+    "source": "mlbb_api/patches/1.8.30",
+    "patch": "1.8.30",
+    "date": "2023-11-07",
+    "hero": "Yve",
+    "source_type": "official_patch_notes",
+    "document_type": "patch_changes",
+    "change_type": "ADJUSTMENT"
+  },
+  "document_id": "patch_1.8.30_012_yve",
+  "title": "Patch 1.8.30 - Yve (ADJUSTMENT)",
+  "text": "Patch 1.8.30 Balance Adjustment for HERO: Yve\nRelease Date: 2023-11-07 | Season: 30\nAdjustment Type: ADJUSTMENT\nDeveloper Rationale / Summary: The nerf on Yve's lane-clearing ability and on the Ice Queen Wand were too much for Yve. We're giving back some of her slowing ability.\nStat & Skill Detail Changes: Skill 2 - Void Crystal Slow Effect: Initial 15%, up to 40% → Initial 25%, up to 50% Ultimate - Real World Manipulation Slow Effect from Swipe: 40% → 50%\n"
+}

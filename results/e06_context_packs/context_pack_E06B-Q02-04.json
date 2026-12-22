@@ -1,0 +1,44 @@
+{
+  "query_id": "E06B-Q02-04",
+  "sub_experiment": "E06-B_Temporal_Conflict",
+  "query_type": "Counter Recommendation",
+  "query_date": "2026-08-20",
+  "target_patch": "2.1.88",
+  "query_text": "Strategi counter draft melawan assassin Suyou dengan CC suppression instan per 20 Agustus 2026",
+  "retrieval_method": "dynamic_meta_aware",
+  "evidence": [
+    {
+      "document_id": "hero_kb_h126",
+      "rank": 1,
+      "score": 0.8142,
+      "source": "hero_meta.csv",
+      "date": "2026-08-20",
+      "patch": "2.1.88",
+      "source_type": "structured_feature_store",
+      "title": "Hero Knowledge Profile: Suyou",
+      "text": "Hero: Suyou (ID: h126)\nPrimary Role: Fighter | Secondary: Assassin\nRecommended Lane: Jungle\nDamage Type: physical | Resource: none\nSpecialties: Chase, Burst\nBase Attributes (Lvl 1): HP=2549 (+147.0/lvl), Phys Atk=124 (+11.79/lvl), Phys Def=16, Magic Def=15, Move Speed=225\nCurrent Meta Tier: Tier C\nPro Tournament Stats: Win Rate=nan, Contest Rate=nan, Category=nan\nKey Counters: No hard counters recorded\nKey Synergies: No established synergies recorded\n"
+    },
+    {
+      "document_id": "drift_h126_suyou",
+      "rank": 2,
+      "score": 0.8083,
+      "source": "meta_drift.csv",
+      "date": "2026-08-20",
+      "patch": "2.1.88",
+      "source_type": "derived_drift_analytics",
+      "title": "Meta Drift Analysis: Suyou (C (Unchanged))",
+      "text": "Meta Drift Report: Suyou (Role: Fighter, Lane: Jungle)\nChronological Transition: Patch 1.8.44 -> Patch 2.1.88\nTier Evolution: C (Unchanged)\nContest Rate Shift: +10.00% (Pick Shift: +5.00%, Ban Shift: +5.00%)\nObserved Win Rate Shift: +0.00%\nDrift Magnitude Score: 4.0/100 | Classification: MODERATE_SHIFT\nCoaching Implication: Suyou experienced a Moderate Shift. Priority in draft planning should be adjusted accordingly.\n"
+    },
+    {
+      "document_id": "drift_h010_franco",
+      "rank": 3,
+      "score": 0.7184,
+      "source": "meta_drift.csv",
+      "date": "2026-08-20",
+      "patch": "2.1.88",
+      "source_type": "derived_drift_analytics",
+      "title": "Meta Drift Analysis: Franco (D -> C (+1))",
+      "text": "Meta Drift Report: Franco (Role: Tank, Lane: Roam)\nChronological Transition: Patch 1.8.44 -> Patch 2.1.88\nTier Evolution: D -> C (+1)\nContest Rate Shift: +18.25% (Pick Shift: +8.25%, Ban Shift: +10.00%)\nObserved Win Rate Shift: +0.00%\nDrift Magnitude Score: 13.3/100 | Classification: MODERATE_SHIFT\nCoaching Implication: Franco experienced a Moderate Shift. Priority in draft planning should be adjusted accordingly.\n"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "metadata": {
+    "source": "mlbb_api/patches/1.8.44",
+    "patch": "1.8.44",
+    "date": "2023-12-20",
+    "hero": "EQUIPMENT",
+    "source_type": "official_patch_notes",
+    "document_type": "patch_changes",
+    "change_type": "REVAMP"
+  },
+  "document_id": "patch_1.8.44_140_brute_force_breastplate",
+  "title": "Patch 1.8.44 - Brute Force Breastplate (REVAMP)",
+  "text": "Patch 1.8.44 Balance Adjustment for EQUIPMENT: Brute Force Breastplate\nRelease Date: 2023-12-20 | Season: 30\nAdjustment Type: REVAMP\nDeveloper Rationale / Summary: Revamped the effects of Brute Force Breastplate. \"Fighters need their own set!\"\nStat & Skill Detail Changes: Unique Passive - Brute Force Each second after dealing damage, gain 6 extra Physical Attack and Magic Power and 2% extra Movement Speed per second for 4s, up to 6 stacks. Gain 15% extra Control and S\n"
+}

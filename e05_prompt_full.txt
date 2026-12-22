@@ -1,0 +1,939 @@
+<USER_REQUEST>
+Lanjutkan penelitian:
+
+**“Dynamic Meta-Aware AI Coach for Mobile Legends: Bang Bang Using Recent Match Data, Patch-Aware RAG, and Explainable Gameplay Analytics.”**
+
+# EXPERIMENT E05 — DYNAMIC META-AWARE RAG
+
+## HASIL E04 YANG SUDAH TERKONFIRMASI
+
+Strict temporal validation E04 menunjukkan:
+
+* Temporal leakage: **NO**
+* 72/72 test observations lolos strict temporal condition
+* N=25 recent-match evidence feasible pada valid calendar patches
+* Recent evidence menunjukkan improvement pada predictive discrimination, calibration, dan meta recovery pada evaluated conditions
+* Hypothesis E04: **SUPPORTED**
+
+Namun hasil E04 hanya menjawab **data-efficiency / recent evidence adaptation**.
+
+Eksperimen E05 sekarang menguji komponen:
+
+**Dynamic Meta-Aware Retrieval-Augmented Generation**
+
+## TUJUAN E05
+
+Research Question:
+
+> **Does temporal and patch-aware retrieval improve evidence relevance and grounding compared with static retrieval for MLBB coaching queries?**
+
+Bandingkan:
+
+```text
+BASELINE A
+LLM-only conceptual baseline
+
+BASELINE B
+Static RAG
+
+PROPOSED
+Dynamic Meta-Aware RAG
+```
+
+Jangan membuat klaim bahwa Dynamic RAG lebih baik sebelum evaluasi dilakukan.
+
+==================================================
+IMPORTANT RULE
+==============
+
+E05 dapat melakukan:
+
+* document retrieval
+* lexical retrieval
+* BM25
+* TF-IDF
+* metadata filtering
+* reranking berdasarkan timestamp
+* retrieval evaluation
+
+Namun:
+
+**JANGAN fine-tune LLM.**
+
+**JANGAN melakukan model training untuk retrieval.**
+
+**JANGAN menggunakan external LLM API dalam tahap benchmark retrieval.**
+
+Untuk baseline retrieval, gunakan metode deterministic seperti:
+
+* BM25
+* TF-IDF cosine similarity
+* metadata filtering
+
+Tidak perlu embedding neural.
+
+==================================================
+
+1. INPUT DATA
+   ==================================================
+
+Gunakan:
+
+```text id="njufp7"
+rag_documents/
+hero_meta.csv
+patch_changes.csv
+meta_snapshots.csv
+meta_transition.csv
+drafts_extended.csv
+matches_extended.csv
+ranked_meta_extended.csv
+match_meta_alignment.csv
+rag_evaluation_cases.csv
+```
+
+Gunakan dataset version:
+
+```text
+EXP-BASE-v1.0
+```
+
+==================================================
+2. RAG CORPUS
+=============
+
+Audit semua dokumen dalam:
+
+`rag_documents/`
+
+Jenis:
+
+```text id="l5b7od"
+hero_knowledge
+patch_changes
+meta_drift
+pro_match_evidence
+```
+
+Untuk setiap document, pertahankan metadata:
+
+```text
+source
+patch
+date
+hero
+source_type
+document_type
+```
+
+Tambahkan jika tersedia:
+
+```text
+tournament
+match_id
+season
+```
+
+Jangan menghilangkan provenance.
+
+==================================================
+3. QUERY BENCHMARK
+==================
+
+Gunakan:
+
+`processed/rag_evaluation_cases.csv`
+
+Jika hanya terdapat 6 kasus awal, jangan mengklaim benchmark besar.
+
+Perluas benchmark secara deterministik menjadi beberapa query per kategori jika evidence tersedia.
+
+Kategori:
+
+```text
+Q1 Draft Recommendation
+Q2 Counter Recommendation
+Q3 Lane Matchup
+Q4 Team Composition
+Q5 Patch Adaptation
+Q6 Meta Change Explanation
+```
+
+Setiap query harus memiliki:
+
+```text id="f5n2gc"
+query_id
+query
+query_type
+decision_date
+decision_patch
+expected_evidence_type
+```
+
+==================================================
+4. GOLD EVIDENCE
+================
+
+Buat:
+
+`scripts/41_build_rag_gold_set.py`
+
+Untuk setiap query tentukan evidence document yang secara manual/aturan dapat dianggap relevan.
+
+Contoh:
+
+Query:
+
+> “Apa perubahan meta hero X setelah patch Y?”
+
+Gold evidence dapat berupa:
+
+```text id="2wjy0n"
+patch_changes
+meta_transition
+meta_snapshot
+```
+
+Jangan memasukkan evidence yang dibuat setelah decision time.
+
+Buat:
+
+`processed/rag_gold_set.csv`
+
+Schema:
+
+```text
+query_id
+gold_document_id
+relevance
+reason
+```
+
+Gunakan:
+
+```text relevance = 0 / 1
+```
+
+Jika diperlukan:
+
+```text relevance = 2
+```
+
+untuk highly relevant evidence.
+
+Dokumentasikan relevance rubric.
+
+==================================================
+5. STATIC RAG
+=============
+
+Buat:
+
+`scripts/42_static_rag.py`
+
+Static RAG:
+
+* cari evidence berdasarkan lexical relevance
+* tidak menggunakan temporal filtering
+* tidak memprioritaskan recent information
+
+Gunakan:
+
+```text BM25
+```
+
+atau:
+
+```text TF-IDF cosine similarity
+```
+
+Simpan Top-K.
+
+==================================================
+6. DYNAMIC RAG
+==============
+
+Buat:
+
+`scripts/43_dynamic_rag.py`
+
+Dynamic RAG wajib melakukan:
+
+### Step 1
+
+Query normalization.
+
+### Step 2
+
+Metadata filtering.
+
+Wajib:
+
+```python
+document.date <= decision_date
+```
+
+### Step 3
+
+Patch compatibility.
+
+Jika decision patch diketahui, prioritaskan:
+
+```text
+same patch
+or
+historically preceding patch
+```
+
+Jangan mengambil future patch.
+
+### Step 4
+
+Source weighting.
+
+Prioritas evidence:
+
+```text
+current/recent professional evidence
+recent high-rank evidence
+patch changes
+meta snapshots
+historical evidence
+```
+
+Source weighting harus terdokumentasi.
+
+### Step 5
+
+Recency weighting.
+
+Recent evidence boleh diberi bobot lebih tinggi.
+
+Tetapi jangan menghapus historical evidence secara otomatis.
+
+==================================================
+7. DYNAMIC RETRIEVAL SCORE
+==========================
+
+Gunakan formula transparan.
+
+Contoh:
+
+```text
+RetrievalScore =
+w1 * lexical_score
++
+w2 * recency_score
++
+w3 * patch_match_score
++
+w4 * source_priority
+```
+
+Jangan memilih weight setelah melihat evaluation result.
+
+Tetapkan weights sebelum benchmark dijalankan.
+
+Simpan:
+
+`reports/dynamic_retrieval_formula.md`
+
+==================================================
+8. TOP-K
+========
+
+Evaluasi:
+
+```text
+K = 1
+K = 3
+K = 5
+K = 10
+```
+
+Untuk:
+
+```text
+Static RAG
+Dynamic RAG
+```
+
+==================================================
+9. RETRIEVAL METRICS
+====================
+
+Hitung:
+
+### Precision@K
+
+### Recall@K
+
+### MRR
+
+### nDCG@K
+
+Jika relevance graded tersedia.
+
+Output:
+
+`results/e05_retrieval_metrics.csv`
+
+Schema:
+
+```text
+query_type
+retrieval_method
+K
+precision
+recall
+mrr
+ndcg
+```
+
+==================================================
+10. TEMPORAL LEAKAGE TEST
+=========================
+
+Buat:
+
+`scripts/44_rag_temporal_audit.py`
+
+Untuk setiap retrieved document:
+
+periksa:
+
+```python
+document.date <= decision_date
+```
+
+Jika ada violation:
+
+```text
+TEMPORAL_LEAKAGE = TRUE
+```
+
+Target:
+
+```text
+0 future documents retrieved
+```
+
+Output:
+
+`results/e05_temporal_audit.csv`
+
+==================================================
+11. PATCH RELEVANCE
+===================
+
+Hitung:
+
+```text
+same_patch_retrieval_rate
+previous_patch_retrieval_rate
+future_patch_retrieval_rate
+```
+
+Target future:
+
+```text
+0%
+```
+
+Simpan:
+
+`results/e05_patch_relevance.csv`
+
+==================================================
+12. RECENCY ANALYSIS
+====================
+
+Untuk setiap query:
+
+hitung age:
+
+```text
+document_age_days =
+decision_date - document_date
+```
+
+Bandingkan:
+
+```text
+Static RAG
+vs
+Dynamic RAG
+```
+
+pada:
+
+```text
+median evidence age
+mean evidence age
+```
+
+Jangan menyimpulkan “newer is better” tanpa evidence relevance.
+
+==================================================
+13. SOURCE DIVERSITY
+====================
+
+Hitung jumlah source type retrieved:
+
+```text
+professional
+ranked
+patch
+historical
+hero_knowledge
+```
+
+Tujuan:
+
+Dynamic RAG tidak hanya mengambil satu jenis source.
+
+==================================================
+14. EVIDENCE GROUNDING
+======================
+
+Tanpa memanggil LLM terlebih dahulu, buat benchmark apakah retrieved evidence memang mendukung intent query.
+
+Contoh:
+
+Query:
+
+> “Kenapa hero X naik setelah patch Y?”
+
+Relevant:
+
+```text
+patch_change
+meta_delta
+professional_pick_rate_change
+```
+
+Irrelevant:
+
+```text
+hero_base_HP
+unrelated hero
+future patch
+```
+
+Output:
+
+`results/e05_grounding_labels.csv`
+
+==================================================
+15. CLAIM-EVIDENCE MATRIX
+=========================
+
+Buat:
+
+`scripts/45_claim_evidence_matrix.py`
+
+Untuk setiap coaching query buat potential claims:
+
+```text
+claim_id
+query_id
+claim
+required_evidence_type
+gold_evidence
+```
+
+Contoh:
+
+```text
+claim:
+Hero X increased in pick rate after patch Y.
+
+required:
+meta_snapshot
+```
+
+Tujuan:
+
+nanti LLM tidak diperbolehkan membuat claim tanpa evidence.
+
+==================================================
+16. RAG CONTEXT PACK
+====================
+
+Buat:
+
+`scripts/46_build_context_packs.py`
+
+Tanpa LLM.
+
+Untuk setiap query buat:
+
+```json
+{
+  "query_id": "...",
+  "decision_date": "...",
+  "decision_patch": "...",
+  "retrieval_method": "dynamic",
+  "evidence": [
+    {
+      "document_id": "...",
+      "rank": 1,
+      "source": "...",
+      "date": "...",
+      "patch": "...",
+      "text": "..."
+    }
+  ]
+}
+```
+
+Output:
+
+`results/rag_context_packs/`
+
+==================================================
+17. STATIC VS DYNAMIC COMPARISON
+================================
+
+Buat:
+
+`results/e05_static_dynamic_comparison.csv`
+
+Kolom:
+
+```text
+query_id
+query_type
+
+static_precision@3
+dynamic_precision@3
+
+static_recall@3
+dynamic_recall@3
+
+static_mrr
+dynamic_mrr
+
+static_future_leakage
+dynamic_future_leakage
+
+static_mean_age
+dynamic_mean_age
+```
+
+==================================================
+18. STATISTICAL COMPARISON
+==========================
+
+Jika jumlah queries memungkinkan, gunakan paired comparison:
+
+```text
+Static RAG
+vs
+Dynamic RAG
+```
+
+Jika sample terlalu kecil:
+
+```text
+UNDERPOWERED
+```
+
+Jangan membuat significance claim.
+
+==================================================
+19. E05 FIGURES
+===============
+
+Buat:
+
+```text
+figures/e05_precision_at_k.png
+figures/e05_recall_at_k.png
+figures/e05_mrr.png
+figures/e05_evidence_age.png
+figures/e05_patch_relevance.png
+```
+
+Gunakan grafik terpisah.
+
+==================================================
+20. DYNAMIC RAG ABLATION
+========================
+
+Buat conceptual ablation:
+
+```text
+A = lexical retrieval only
+
+B = lexical + temporal filter
+
+C = lexical + temporal + patch filter
+
+D = lexical + temporal + patch + recency/source weighting
+```
+
+Evaluasi:
+
+```text
+A
+B
+C
+D
+```
+
+Ini sangat penting untuk mengetahui komponen mana yang benar-benar berkontribusi.
+
+Tidak ada LLM.
+
+==================================================
+21. E05 ABLATION RESULTS
+========================
+
+Buat:
+
+`results/e05_ablation.csv`
+
+Kolom:
+
+```text
+configuration
+temporal_filter
+patch_filter
+recency_weight
+source_weight
+precision@3
+recall@3
+mrr
+future_leakage_rate
+```
+
+==================================================
+22. CURRENT PATCH SCENARIO
+==========================
+
+Tambahkan current/recent scenario jika data valid tersedia.
+
+Gunakan current data hanya sebagai **forward/current evaluation**, bukan untuk historical retrospective evaluation.
+
+Pisahkan:
+
+```text
+historical benchmark
+current benchmark
+```
+
+==================================================
+23. SCIENTIFIC QUESTION
+=======================
+
+E05 harus menjawab:
+
+> Does dynamic temporal/patch-aware retrieval improve relevant evidence retrieval while avoiding future information leakage compared with static retrieval?
+
+Jawaban:
+
+```text
+SUPPORTED
+PARTIALLY SUPPORTED
+NOT SUPPORTED
+INCONCLUSIVE
+```
+
+Jangan menentukan sebelum hasil.
+
+==================================================
+24. IMPORTANT INTERPRETATION
+============================
+
+Jika Dynamic RAG memiliki:
+
+```text
+higher Precision@K
+higher Recall@K
+higher MRR
+0% future leakage
+```
+
+maka katakan:
+
+> “Dynamic retrieval improved evidence retrieval under the evaluated benchmark.”
+
+Jangan mengatakan:
+
+> “Dynamic RAG always gives better coaching.”
+
+Karena coaching quality belum diuji.
+
+==================================================
+25. PREPARE FOR E06
+===================
+
+Buat:
+
+`processed/e06_human_evaluation_cases.json`
+
+Isinya:
+
+```text
+query
+dynamic_context
+static_context
+expected_evidence
+decision_patch
+decision_date
+```
+
+Jangan generate LLM answer.
+
+Nanti E06 akan menggunakan human panel untuk membandingkan:
+
+```text
+Static RAG context
+vs
+Dynamic RAG context
+```
+
+dan kualitas coaching response.
+
+==================================================
+26. FINAL REPORT
+================
+
+Buat:
+
+`results/e05_report.md`
+
+Struktur:
+
+# E05 Dynamic Meta-Aware RAG
+
+## Research Question
+
+## Dataset
+
+## Query Benchmark
+
+## Gold Evidence
+
+## Static RAG
+
+## Dynamic RAG
+
+## Retrieval Metrics
+
+## Temporal Leakage
+
+## Patch Relevance
+
+## Evidence Age
+
+## Source Diversity
+
+## Ablation Study
+
+## Statistical Comparison
+
+## Findings
+
+## Limitations
+
+## Conclusion
+
+## Preparation for E06
+
+==================================================
+27. FINAL SANITY CHECK
+======================
+
+Buat:
+
+`scripts/47_validate_e05.py`
+
+Periksa:
+
+* zero future document retrieval
+* no future patch evidence
+* no duplicate gold evidence
+* deterministic retrieval
+* fixed weights
+* no LLM API
+* no embeddings
+* no vector database
+* no model training
+* provenance preserved
+
+==================================================
+28. FINAL OUTPUT
+================
+
+Buat:
+
+`walkthrough_e05.md`
+
+Tampilkan:
+
+```text
+============================================
+E05 DYNAMIC META-AWARE RAG
+============================================
+
+Queries:
+Gold Evidence Documents:
+
+STATIC RAG:
+Precision@3:
+Recall@3:
+MRR:
+
+DYNAMIC RAG:
+Precision@3:
+Recall@3:
+MRR:
+
+Future Leakage:
+Static:
+Dynamic:
+
+Mean Evidence Age:
+Static:
+Dynamic:
+
+Same Patch Retrieval:
+Static:
+Dynamic:
+
+Ablation Best Configuration:
+
+HYPOTHESIS:
+SUPPORTED /
+PARTIALLY SUPPORTED /
+NOT SUPPORTED /
+INCONCLUSIVE
+
+READY FOR E06:
+YES / NO
+```
+
+## ABSOLUTE STOP CONDITION
+
+Setelah E05 selesai:
+
+**STOP.**
+
+Jangan:
+
+* fine-tune LLM
+* call LLM API
+* generate coaching answers
+* human evaluation
+* deployment
+
+E05 hanya menguji **retrieval quality dan temporal/patch awareness**.
+
+E06 baru menguji kualitas coaching response menggunakan context yang dihasilkan E05.
+
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-09-04T14:12:58+07:00.
+</ADDITIONAL_METADATA>

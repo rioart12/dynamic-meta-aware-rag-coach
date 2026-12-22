@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "source": "hero_meta.csv",
+    "patch": "2.1.88",
+    "date": "2026-08-20",
+    "hero": "Jawhead",
+    "source_type": "structured_feature_store",
+    "document_type": "hero_knowledge",
+    "role": "Fighter",
+    "tier": "D"
+  },
+  "document_id": "hero_kb_h054",
+  "title": "Hero Knowledge Profile: Jawhead",
+  "text": "Hero: Jawhead (ID: h054)\nPrimary Role: Fighter | Secondary: None\nRecommended Lane: Roam\nDamage Type: physical | Resource: mana\nSpecialties: Charge, Burst\nBase Attributes (Lvl 1): HP=2658 (+223.0/lvl), Phys Atk=119 (+8.21/lvl), Phys Def=24, Magic Def=15, Move Speed=255\nCurrent Meta Tier: Tier D\nPro Tournament Stats: Win Rate=nan, Contest Rate=nan, Category=nan\nKey Counters: No hard counters recorded\nKey Synergies: No established synergies recorded\n"
+}

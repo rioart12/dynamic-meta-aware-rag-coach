@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.8.20",
+    "date": "2023-10-15",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "RED",
+    "tournament": "MPL Indonesia Season 12",
+    "match_id": "match-mpl-id-s12-r2m2-g2",
+    "season": "12",
+    "blue_team": "onic esports",
+    "red_team": "Bigetron Alpha",
+    "blue_picks": "Uranus, Fanny, Pharsa, Claude, Akai",
+    "red_picks": "Terizla, Baxia, Novaria, Brody, Kaja"
+  },
+  "document_id": "match_ev_match-mpl-id-s12-r2m2-g2",
+  "title": "Match Evidence: match-mpl-id-s12-r2m2-g2 (RED Win)",
+  "text": "Competitive Tournament Match Evidence: match-mpl-id-s12-r2m2-g2\nTournament: MPL Indonesia Season 12 (Playoffs) | Format: BO3 (Game 2)\nDate: 2023-10-15 | Patch: 1.8.20\nDuration: 11:26 (686 seconds)\nBlue Side Team: onic esports\n  - Blue Picks: Uranus, Fanny, Pharsa, Claude, Akai\n  - Blue Bans : Paquito, Mathilda, Valentina, Minotaur, Grock\nRed Side Team: Bigetron Alpha\n  - Red Picks : Terizla, Baxia, Novaria, Brody, Kaja\n  - Red Bans  : Kadita, Fredrinn, Angela, Lylia, Faramis\nResult: RED Side Victory (Bigetron Alpha won)\nKey Observation: Bigetron Alpha won on RED side executing the draft [Terizla, Baxia, Novaria, Brody, Kaja].\n"
+}

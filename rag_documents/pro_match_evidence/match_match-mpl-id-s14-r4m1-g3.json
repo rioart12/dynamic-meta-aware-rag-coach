@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.9.20",
+    "date": "2024-10-27",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "RED",
+    "tournament": "MPL Indonesia Season 14",
+    "match_id": "match-mpl-id-s14-r4m1-g3",
+    "season": "14",
+    "blue_team": "team liquid id",
+    "red_team": "rrq",
+    "blue_picks": "Benedetta, Alpha, Yve, Natan, Chip",
+    "red_picks": "Hilda, Bane, Zhuxin, Irithel, Gatotkaca"
+  },
+  "document_id": "match_ev_match-mpl-id-s14-r4m1-g3",
+  "title": "Match Evidence: match-mpl-id-s14-r4m1-g3 (RED Win)",
+  "text": "Competitive Tournament Match Evidence: match-mpl-id-s14-r4m1-g3\nTournament: MPL Indonesia Season 14 (Playoffs) | Format: BO7 (Game 3)\nDate: 2024-10-27 | Patch: 1.9.20\nDuration: 15:40 (940 seconds)\nBlue Side Team: team liquid id\n  - Blue Picks: Benedetta, Alpha, Yve, Natan, Chip\n  - Blue Bans : Edith, Phoveus, Mathilda, Carmilla, Khaleed\nRed Side Team: rrq\n  - Red Picks : Hilda, Bane, Zhuxin, Irithel, Gatotkaca\n  - Red Bans  : Fanny, Suyou, Chou, Terizla, Akai\nResult: RED Side Victory (rrq won)\nKey Observation: rrq won on RED side executing the draft [Hilda, Bane, Zhuxin, Irithel, Gatotkaca].\n"
+}

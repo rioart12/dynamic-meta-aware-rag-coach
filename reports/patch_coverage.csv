@@ -1,0 +1,7 @@
+patch_version,match_count,tournament_count,season_count,source_count,date_min,date_max,complete_match_count,tournaments
+1.7.44,75,1,1,1,2023-01-07,2023-01-15,75,M4 World Championship
+1.8.20,36,1,1,1,2023-10-15,2023-10-15,36,MPL Indonesia Season 12
+1.8.44,57,1,1,1,2023-12-09,2023-12-17,57,M5 World Championship
+1.8.84,34,1,1,1,2024-06-09,2024-06-09,34,MPL Indonesia Season 13
+1.9.20,35,1,1,1,2024-10-23,2024-10-27,35,MPL Indonesia Season 14
+1.9.32,49,1,1,1,2024-12-07,2024-12-15,49,M6 World Championship

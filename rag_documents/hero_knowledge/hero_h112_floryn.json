@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "source": "hero_meta.csv",
+    "patch": "2.1.88",
+    "date": "2026-08-20",
+    "hero": "Floryn",
+    "source_type": "structured_feature_store",
+    "document_type": "hero_knowledge",
+    "role": "Support",
+    "tier": "C"
+  },
+  "document_id": "hero_kb_h112",
+  "title": "Hero Knowledge Profile: Floryn",
+  "text": "Hero: Floryn (ID: h112)\nPrimary Role: Support | Secondary: None\nRecommended Lane: Roam\nDamage Type: magic | Resource: mana\nSpecialties: Poke, Guard\nBase Attributes (Lvl 1): HP=2401 (+132.5/lvl), Phys Atk=119 (+7.36/lvl), Phys Def=12, Magic Def=15, Move Speed=240\nCurrent Meta Tier: Tier C\nPro Tournament Stats: Win Rate=0.0, Contest Rate=0.0351, Category=LOW_CONTEST\nKey Counters: No hard counters recorded\nKey Synergies: No established synergies recorded\n"
+}

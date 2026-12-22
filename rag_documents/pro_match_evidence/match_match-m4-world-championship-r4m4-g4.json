@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.7.44",
+    "date": "2023-01-13",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "RED",
+    "tournament": "M4 World Championship",
+    "match_id": "match-m4-world-championship-r4m4-g4",
+    "season": "4",
+    "blue_team": "The Valley",
+    "red_team": "ONIC",
+    "blue_picks": "Gloo, Martis, Valentina, Wanwan, Chou",
+    "red_picks": "Grock, Lunox, Faramis, Karrie, Lolita"
+  },
+  "document_id": "match_ev_match-m4-world-championship-r4m4-g4",
+  "title": "Match Evidence: match-m4-world-championship-r4m4-g4 (RED Win)",
+  "text": "Competitive Tournament Match Evidence: match-m4-world-championship-r4m4-g4\nTournament: M4 World Championship (Knockout Stage) | Format: BO5 (Game 4)\nDate: 2023-01-13 | Patch: 1.7.44\nDuration: 17:27 (1047 seconds)\nBlue Side Team: The Valley\n  - Blue Picks: Gloo, Martis, Valentina, Wanwan, Chou\n  - Blue Bans : Fanny, Hayabusa, Ling, Karina, Benedetta\nRed Side Team: ONIC\n  - Red Picks : Grock, Lunox, Faramis, Karrie, Lolita\n  - Red Bans  : Joy, Fredrinn, Yve, Khufra, Akai\nResult: RED Side Victory (ONIC won)\nKey Observation: ONIC won on RED side executing the draft [Grock, Lunox, Faramis, Karrie, Lolita].\n"
+}

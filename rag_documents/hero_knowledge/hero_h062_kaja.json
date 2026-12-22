@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "source": "hero_meta.csv",
+    "patch": "2.1.88",
+    "date": "2026-08-20",
+    "hero": "Kaja",
+    "source_type": "structured_feature_store",
+    "document_type": "hero_knowledge",
+    "role": "Fighter",
+    "tier": "B"
+  },
+  "document_id": "hero_kb_h062",
+  "title": "Hero Knowledge Profile: Kaja",
+  "text": "Hero: Kaja (ID: h062)\nPrimary Role: Fighter | Secondary: Support\nRecommended Lane: Roam\nDamage Type: magic | Resource: mana\nSpecialties: Control, Charge\nBase Attributes (Lvl 1): HP=2609 (+210.0/lvl), Phys Atk=120 (+7.0/lvl), Phys Def=25, Magic Def=15, Move Speed=270\nCurrent Meta Tier: Tier B\nPro Tournament Stats: Win Rate=0.3636, Contest Rate=0.4912, Category=MEDIUM_CONTEST\nKey Counters: Valentina (75.0%); Edith (66.7%); Fredrinn (66.7%); Wanwan (100.0%)\nKey Synergies: Terizla (50.0%); Faramis (66.7%); Wanwan (100.0%); Nolan (100.0%)\n"
+}

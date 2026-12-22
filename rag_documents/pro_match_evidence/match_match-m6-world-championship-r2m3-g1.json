@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.9.32",
+    "date": "2024-12-11",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "RED",
+    "tournament": "M6 World Championship",
+    "match_id": "match-m6-world-championship-r2m3-g1",
+    "season": "6",
+    "blue_team": "RRQ Hoshi",
+    "red_team": "Selangor Red Giants",
+    "blue_picks": "Gloo, Suyou, Odette, Granger, Belerick",
+    "red_picks": "Gatotkaca, Joy, Pharsa, Bruno, Edith"
+  },
+  "document_id": "match_ev_match-m6-world-championship-r2m3-g1",
+  "title": "Match Evidence: match-m6-world-championship-r2m3-g1 (RED Win)",
+  "text": "Competitive Tournament Match Evidence: match-m6-world-championship-r2m3-g1\nTournament: M6 World Championship (Knockout Stage) | Format: BO5 (Game 1)\nDate: 2024-12-11 | Patch: 1.9.32\nDuration: 21:23 (1283 seconds)\nBlue Side Team: RRQ Hoshi\n  - Blue Picks: Gloo, Suyou, Odette, Granger, Belerick\n  - Blue Bans : Hilda, Chou, Mathilda, Guinevere, Chip\nRed Side Team: Selangor Red Giants\n  - Red Picks : Gatotkaca, Joy, Pharsa, Bruno, Edith\n  - Red Bans  : Zhuxin, Phoveus, Fanny, Jawhead, Tigreal\nResult: RED Side Victory (Selangor Red Giants won)\nKey Observation: Selangor Red Giants won on RED side executing the draft [Gatotkaca, Joy, Pharsa, Bruno, Edith].\n"
+}

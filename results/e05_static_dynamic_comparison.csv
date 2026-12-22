@@ -1,0 +1,25 @@
+query_id,query_type,static_precision@3,dynamic_precision@3,static_recall@3,dynamic_recall@3,static_mrr,dynamic_mrr,static_future_leakage,dynamic_future_leakage,static_mean_age_days,dynamic_mean_age_days
+RAG-Q01-01,Draft Recommendation,0.3333,0.0,0.3333,0.0,0.3333,0.0,0.6667,0.0,-325.0,0.0
+RAG-Q01-02,Draft Recommendation,0.0,0.0,0.0,0.0,0.0,0.0,0.6667,0.0,-534.7,0.7
+RAG-Q01-03,Draft Recommendation,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,140.0,0.3
+RAG-Q01-04,Draft Recommendation,0.3333,0.3333,0.3333,0.3333,0.5,0.5,0.0,0.0,437.7,0.0
+RAG-Q02-01,Counter Recommendation,0.0,0.0,0.0,0.0,0.0,0.0,0.3333,0.0,-322.3,5.0
+RAG-Q02-02,Counter Recommendation,0.0,0.0,0.0,0.0,0.0,0.0,0.3333,0.0,-79.3,0.0
+RAG-Q02-03,Counter Recommendation,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,-662.0,2.7
+RAG-Q02-04,Counter Recommendation,0.3333,0.6667,0.3333,0.6667,0.5,1.0,0.0,0.0,444.0,0.0
+RAG-Q03-01,Lane Matchup,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+RAG-Q03-02,Lane Matchup,0.0,0.0,0.0,0.0,0.0,0.0,0.6667,0.0,-438.0,3.3
+RAG-Q03-03,Lane Matchup,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,158.7,0.0
+RAG-Q03-04,Lane Matchup,0.3333,0.3333,0.3333,0.3333,0.5,0.5,0.0,0.0,0.0,0.0
+RAG-Q04-01,Team Composition,0.0,0.3333,0.0,0.3333,0.0,0.3333,0.0,0.0,516.3,0.0
+RAG-Q04-02,Team Composition,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.3,1.3
+RAG-Q04-03,Team Composition,0.3333,0.0,0.3333,0.0,0.3333,0.0,0.0,0.0,6.0,2.0
+RAG-Q04-04,Team Composition,0.3333,0.6667,0.3333,0.6667,1.0,1.0,0.0,0.0,324.7,0.0
+RAG-Q05-01,Patch Adaptation,0.3333,0.6667,0.3333,0.6667,1.0,1.0,0.3333,0.0,-11.3,3.0
+RAG-Q05-02,Patch Adaptation,0.3333,0.6667,0.3333,0.6667,1.0,1.0,0.6667,0.0,-644.3,5.0
+RAG-Q05-03,Patch Adaptation,0.6667,0.6667,0.6667,0.6667,1.0,1.0,0.0,0.0,335.3,10.7
+RAG-Q05-04,Patch Adaptation,0.3333,0.3333,0.3333,0.3333,1.0,1.0,0.0,0.0,16.0,16.0
+RAG-Q06-01,Meta Change Explanation,0.3333,0.3333,0.3333,0.3333,1.0,1.0,0.0,0.0,0.0,0.0
+RAG-Q06-02,Meta Change Explanation,0.0,0.0,0.0,0.0,0.0,0.0,0.6667,0.0,-652.0,0.3
+RAG-Q06-03,Meta Change Explanation,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,-1040.0,0.0
+RAG-Q06-04,Meta Change Explanation,0.0,0.0,0.0,0.0,0.0,0.0,0.6667,0.0,-528.3,4.3

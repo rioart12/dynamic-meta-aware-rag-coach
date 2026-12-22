@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.9.20",
+    "date": "2024-10-24",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "BLUE",
+    "tournament": "MPL Indonesia Season 14",
+    "match_id": "match-mpl-id-s14-r2m2-g1",
+    "season": "14",
+    "blue_team": "rrq hoshi",
+    "red_team": "geek fam id",
+    "blue_picks": "Edith, Ling, Zhuxin, Natan, Franco",
+    "red_picks": "Gatotkaca, Nolan, Yve, Beatrix, Chou"
+  },
+  "document_id": "match_ev_match-mpl-id-s14-r2m2-g1",
+  "title": "Match Evidence: match-mpl-id-s14-r2m2-g1 (BLUE Win)",
+  "text": "Competitive Tournament Match Evidence: match-mpl-id-s14-r2m2-g1\nTournament: MPL Indonesia Season 14 (Playoffs) | Format: BO5 (Game 1)\nDate: 2024-10-24 | Patch: 1.9.20\nDuration: 11:26 (686 seconds)\nBlue Side Team: rrq hoshi\n  - Blue Picks: Edith, Ling, Zhuxin, Natan, Franco\n  - Blue Bans : Helcurt, Hylos, Phoveus, Hilda, Natalia\nRed Side Team: geek fam id\n  - Red Picks : Gatotkaca, Nolan, Yve, Beatrix, Chou\n  - Red Bans  : Mathilda, Suyou, Chip, Arlott, Tigreal\nResult: BLUE Side Victory (rrq hoshi won)\nKey Observation: rrq hoshi won on BLUE side executing the draft [Edith, Ling, Zhuxin, Natan, Franco].\n"
+}

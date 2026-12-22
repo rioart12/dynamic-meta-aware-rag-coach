@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.9.32",
+    "date": "2024-12-14",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "RED",
+    "tournament": "M6 World Championship",
+    "match_id": "match-m6-world-championship-r3m1-g1",
+    "season": "6",
+    "blue_team": "Team Spirit",
+    "red_team": "Selangor Red Giants",
+    "blue_picks": "Phoveus, Suyou, Vexana, Beatrix, Belerick",
+    "red_picks": "Hilda, Hayabusa, Luo Yi, Wanwan, Jawhead"
+  },
+  "document_id": "match_ev_match-m6-world-championship-r3m1-g1",
+  "title": "Match Evidence: match-m6-world-championship-r3m1-g1 (RED Win)",
+  "text": "Competitive Tournament Match Evidence: match-m6-world-championship-r3m1-g1\nTournament: M6 World Championship (Knockout Stage) | Format: BO5 (Game 1)\nDate: 2024-12-14 | Patch: 1.9.32\nDuration: 13:28 (808 seconds)\nBlue Side Team: Team Spirit\n  - Blue Picks: Phoveus, Suyou, Vexana, Beatrix, Belerick\n  - Blue Bans : Joy, Granger, Bruno, Edith, Pharsa\nRed Side Team: Selangor Red Giants\n  - Red Picks : Hilda, Hayabusa, Luo Yi, Wanwan, Jawhead\n  - Red Bans  : Fanny, Zhuxin, Mathilda, Harith, Faramis\nResult: RED Side Victory (Selangor Red Giants won)\nKey Observation: Selangor Red Giants won on RED side executing the draft [Hilda, Hayabusa, Luo Yi, Wanwan, Jawhead].\n"
+}

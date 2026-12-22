@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.8.20",
+    "date": "2023-10-15",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "RED",
+    "tournament": "MPL Indonesia Season 12",
+    "match_id": "match-mpl-id-s12-r3m1-g1",
+    "season": "12",
+    "blue_team": "Geek Fam ID",
+    "red_team": "ONIC Esports",
+    "blue_picks": "Yu Zhong, Baxia, Faramis, Irithel, Rafaela",
+    "red_picks": "X.Borg, Fredrinn, Valentina, Claude, Edith"
+  },
+  "document_id": "match_ev_match-mpl-id-s12-r3m1-g1",
+  "title": "Match Evidence: match-mpl-id-s12-r3m1-g1 (RED Win)",
+  "text": "Competitive Tournament Match Evidence: match-mpl-id-s12-r3m1-g1\nTournament: MPL Indonesia Season 12 (Playoffs) | Format: BO3 (Game 1)\nDate: 2023-10-15 | Patch: 1.8.20\nDuration: 21:58 (1318 seconds)\nBlue Side Team: Geek Fam ID\n  - Blue Picks: Yu Zhong, Baxia, Faramis, Irithel, Rafaela\n  - Blue Bans : Fanny, Joy, Kadita, Lancelot, Uranus\nRed Side Team: ONIC Esports\n  - Red Picks : X.Borg, Fredrinn, Valentina, Claude, Edith\n  - Red Bans  : Mathilda, Angela, Paquito, Terizla, Bruno\nResult: RED Side Victory (ONIC Esports won)\nKey Observation: ONIC Esports won on RED side executing the draft [X.Borg, Fredrinn, Valentina, Claude, Edith].\n"
+}

@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "source": "hero_meta.csv",
+    "patch": "2.1.88",
+    "date": "2026-08-20",
+    "hero": "Marcel",
+    "source_type": "structured_feature_store",
+    "document_type": "hero_knowledge",
+    "role": "Support",
+    "tier": "A"
+  },
+  "document_id": "hero_kb_h132",
+  "title": "Hero Knowledge Profile: Marcel",
+  "text": "Hero: Marcel (ID: h132)\nPrimary Role: Support | Secondary: None\nRecommended Lane: Roam\nDamage Type: physical | Resource: mana\nSpecialties: Crowd Control, Support\nBase Attributes (Lvl 1): HP=2950 (+160.0/lvl), Phys Atk=115 (+7.21/lvl), Phys Def=30, Magic Def=20, Move Speed=260\nCurrent Meta Tier: Tier A\nPro Tournament Stats: Win Rate=nan, Contest Rate=nan, Category=nan\nKey Counters: No hard counters recorded\nKey Synergies: No established synergies recorded\n"
+}

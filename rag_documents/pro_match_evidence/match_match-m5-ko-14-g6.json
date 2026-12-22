@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.8.44",
+    "date": "2023-12-17",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "RED",
+    "tournament": "M5 World Championship",
+    "match_id": "match-m5-ko-14-g6",
+    "season": "5",
+    "blue_team": "Ap.Bren",
+    "red_team": "Onic",
+    "blue_picks": "Thamuz, Akai, Lylia, Wanwan, Arlott",
+    "red_picks": "Phoveus, Guinevere, Faramis, Claude, Grock"
+  },
+  "document_id": "match_ev_match-m5-ko-14-g6",
+  "title": "Match Evidence: match-m5-ko-14-g6 (RED Win)",
+  "text": "Competitive Tournament Match Evidence: match-m5-ko-14-g6\nTournament: M5 World Championship (Knockout Stage) | Format: BO7 (Game 6)\nDate: 2023-12-17 | Patch: 1.8.44\nDuration: 15:00 (900 seconds)\nBlue Side Team: Ap.Bren\n  - Blue Picks: Thamuz, Akai, Lylia, Wanwan, Arlott\n  - Blue Bans : Kaja, Joy, Novaria, Khaleed, Dyrroth\nRed Side Team: Onic\n  - Red Picks : Phoveus, Guinevere, Faramis, Claude, Grock\n  - Red Bans  : Mathilda, Nolan, Angela, Minotaur, Gord\nResult: RED Side Victory (Onic won)\nKey Observation: Onic won on RED side executing the draft [Phoveus, Guinevere, Faramis, Claude, Grock].\n"
+}

@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "source": "hero_meta.csv",
+    "patch": "2.1.88",
+    "date": "2026-08-20",
+    "hero": "Kimmy",
+    "source_type": "structured_feature_store",
+    "document_type": "hero_knowledge",
+    "role": "Mage",
+    "tier": "C"
+  },
+  "document_id": "hero_kb_h071",
+  "title": "Hero Knowledge Profile: Kimmy",
+  "text": "Hero: Kimmy (ID: h071)\nPrimary Role: Mage | Secondary: Marksman\nRecommended Lane: Gold\nDamage Type: magic | Resource: none\nSpecialties: Damage, Magic Damage\nBase Attributes (Lvl 1): HP=2450 (+117.5/lvl), Phys Atk=90 (+9.0/lvl), Phys Def=22, Magic Def=15, Move Speed=245\nCurrent Meta Tier: Tier C\nPro Tournament Stats: Win Rate=nan, Contest Rate=nan, Category=nan\nKey Counters: No hard counters recorded\nKey Synergies: No established synergies recorded\n"
+}

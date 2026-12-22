@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.8.20",
+    "date": "2023-10-15",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "BLUE",
+    "tournament": "MPL Indonesia Season 12",
+    "match_id": "match-mpl-id-s12-r4m1-g5",
+    "season": "12",
+    "blue_team": "geek fam id",
+    "red_team": "onic",
+    "blue_picks": "Edith, Lancelot, Lylia, Bruno, Mathilda",
+    "red_picks": "Fredrinn, Fanny, Angela, Wanwan, Kaja"
+  },
+  "document_id": "match_ev_match-mpl-id-s12-r4m1-g5",
+  "title": "Match Evidence: match-mpl-id-s12-r4m1-g5 (BLUE Win)",
+  "text": "Competitive Tournament Match Evidence: match-mpl-id-s12-r4m1-g5\nTournament: MPL Indonesia Season 12 (Playoffs) | Format: BO7 (Game 5)\nDate: 2023-10-15 | Patch: 1.8.20\nDuration: 23:08 (1388 seconds)\nBlue Side Team: geek fam id\n  - Blue Picks: Edith, Lancelot, Lylia, Bruno, Mathilda\n  - Blue Bans : Joy, Kadita, Valentina, Claude, Irithel\nRed Side Team: onic\n  - Red Picks : Fredrinn, Fanny, Angela, Wanwan, Kaja\n  - Red Bans  : Faramis, Baxia, Akai, Uranus, Paquito\nResult: BLUE Side Victory (geek fam id won)\nKey Observation: geek fam id won on BLUE side executing the draft [Edith, Lancelot, Lylia, Bruno, Mathilda].\n"
+}

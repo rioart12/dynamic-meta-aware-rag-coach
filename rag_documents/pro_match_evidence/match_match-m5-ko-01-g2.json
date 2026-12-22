@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.8.44",
+    "date": "2023-12-09",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "BLUE",
+    "tournament": "M5 World Championship",
+    "match_id": "match-m5-ko-01-g2",
+    "season": "5",
+    "blue_team": "Fire Flux Esports",
+    "red_team": "Devu",
+    "blue_picks": "Terizla, Fanny, Lylia, Beatrix, Tigreal",
+    "red_picks": "Paquito, Baxia, Faramis, Bruno, Minotaur"
+  },
+  "document_id": "match_ev_match-m5-ko-01-g2",
+  "title": "Match Evidence: match-m5-ko-01-g2 (BLUE Win)",
+  "text": "Competitive Tournament Match Evidence: match-m5-ko-01-g2\nTournament: M5 World Championship (Knockout Stage) | Format: BO5 (Game 2)\nDate: 2023-12-09 | Patch: 1.8.44\nDuration: 16:35 (995 seconds)\nBlue Side Team: Fire Flux Esports\n  - Blue Picks: Terizla, Fanny, Lylia, Beatrix, Tigreal\n  - Blue Bans : Wanwan, Diggie, Arlott, Lapu-Lapu, Valentina\nRed Side Team: Devu\n  - Red Picks : Paquito, Baxia, Faramis, Bruno, Minotaur\n  - Red Bans  : Joy, Guinevere, Nolan, Ixia, Brody\nResult: BLUE Side Victory (Fire Flux Esports won)\nKey Observation: Fire Flux Esports won on BLUE side executing the draft [Terizla, Fanny, Lylia, Beatrix, Tigreal].\n"
+}

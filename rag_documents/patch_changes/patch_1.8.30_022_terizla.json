@@ -1,0 +1,14 @@
+{
+  "metadata": {
+    "source": "mlbb_api/patches/1.8.30",
+    "patch": "1.8.30",
+    "date": "2023-11-07",
+    "hero": "Terizla",
+    "source_type": "official_patch_notes",
+    "document_type": "patch_changes",
+    "change_type": "ADJUSTMENT"
+  },
+  "document_id": "patch_1.8.30_022_terizla",
+  "title": "Patch 1.8.30 - Terizla (ADJUSTMENT)",
+  "text": "Patch 1.8.30 Balance Adjustment for HERO: Terizla\nRelease Date: 2023-11-07 | Season: 30\nAdjustment Type: ADJUSTMENT\nDeveloper Rationale / Summary: We want to keep Terizla's current style: Heavy, tanky, high damage, and strong control. So we're adjusting his mobility a bit.\nStat & Skill Detail Changes: Skill 1 - Revenge Strike Movement Speed Increase: 25%-40% → 15%-40%\n"
+}

@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "source": "meta_drift.csv",
+    "patch": "2.1.88",
+    "date": "2026-08-20",
+    "hero": "Paquito",
+    "source_type": "derived_drift_analytics",
+    "document_type": "meta_drift",
+    "shift_category": "META_SURGE",
+    "tier_step_delta": 0
+  },
+  "document_id": "drift_h103_paquito",
+  "title": "Meta Drift Analysis: Paquito (S (Unchanged))",
+  "text": "Meta Drift Report: Paquito (Role: Fighter, Lane: nan)\nChronological Transition: Patch 1.8.44 -> Patch 2.1.88\nTier Evolution: S (Unchanged)\nContest Rate Shift: +59.31% (Pick Shift: +27.85%, Ban Shift: +31.46%)\nObserved Win Rate Shift: -10.87%\nDrift Magnitude Score: 26.98/100 | Classification: META_SURGE\nCoaching Implication: Paquito experienced a Meta Surge. Priority in draft planning should be adjusted accordingly.\n"
+}

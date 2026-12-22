@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.9.20",
+    "date": "2024-10-27",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "RED",
+    "tournament": "MPL Indonesia Season 14",
+    "match_id": "match-mpl-id-s14-r4m1-g7",
+    "season": "14",
+    "blue_team": "rrq",
+    "red_team": "team liquid id",
+    "blue_picks": "Barats, Alpha, Faramis, Ixia, Mathilda",
+    "red_picks": "Terizla, Ling, Angela, Harith, Chou"
+  },
+  "document_id": "match_ev_match-mpl-id-s14-r4m1-g7",
+  "title": "Match Evidence: match-mpl-id-s14-r4m1-g7 (RED Win)",
+  "text": "Competitive Tournament Match Evidence: match-mpl-id-s14-r4m1-g7\nTournament: MPL Indonesia Season 14 (Playoffs) | Format: BO7 (Game 7)\nDate: 2024-10-27 | Patch: 1.9.20\nDuration: 14:43 (883 seconds)\nBlue Side Team: rrq\n  - Blue Picks: Barats, Alpha, Faramis, Ixia, Mathilda\n  - Blue Bans : Fanny, Hilda, Khaleed, Ruby, Lunox\nRed Side Team: team liquid id\n  - Red Picks : Terizla, Ling, Angela, Harith, Chou\n  - Red Bans  : Chip, Suyou, Zhuxin, Phoveus, Bruno\nResult: RED Side Victory (team liquid id won)\nKey Observation: team liquid id won on RED side executing the draft [Terizla, Ling, Angela, Harith, Chou].\n"
+}

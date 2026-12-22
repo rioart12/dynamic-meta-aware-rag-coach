@@ -1,0 +1,11 @@
+protocol,fold_id,train_patches,val_patches,test_patches,train_count,val_count,test_count,total_samples,split_validity,scientific_rationale
+PROTOCOL_A_FORWARD_PATCH,FOLD-A1,1.7.44,1.8.20,1.8.44,75,36,57,168,VALID_CHRONOLOGICAL_CROSS_PATCH,Uji adaptasi meta terhadap patch baru masa depan tanpa kebocoran retrospektif.
+PROTOCOL_A_FORWARD_PATCH,FOLD-A2,1.7.44;1.8.20,1.8.44,1.8.84,111,57,34,202,VALID_CHRONOLOGICAL_CROSS_PATCH,Uji adaptasi meta terhadap patch baru masa depan tanpa kebocoran retrospektif.
+PROTOCOL_A_FORWARD_PATCH,FOLD-A3,1.7.44;1.8.20;1.8.44,1.8.84,1.9.20,168,34,35,237,VALID_CHRONOLOGICAL_CROSS_PATCH,Uji adaptasi meta terhadap patch baru masa depan tanpa kebocoran retrospektif.
+PROTOCOL_A_FORWARD_PATCH,FOLD-A4,1.7.44;1.8.20;1.8.44;1.8.84,1.9.20,1.9.32,202,35,49,286,VALID_CHRONOLOGICAL_CROSS_PATCH,Uji adaptasi meta terhadap patch baru masa depan tanpa kebocoran retrospektif.
+PROTOCOL_B_WITHIN_PATCH,FOLD-B-1_7_44,1.7.44,1.7.44,1.7.44,52,11,12,75,VALID_WITHIN_PATCH_HOLDOUT,Jumlah sampel memadai (75 matches) untuk partisi kronologis 70/15/15.
+PROTOCOL_B_WITHIN_PATCH,FOLD-B-1_8_20,1.8.20,1.8.20,1.8.20,25,5,6,36,NOT_RELIABLE (SAMPLE_TOO_SMALL),Jumlah sampel (36 matches) terlalu sedikit untuk split 3 arah yang bertenaga statistik.
+PROTOCOL_B_WITHIN_PATCH,FOLD-B-1_8_44,1.8.44,1.8.44,1.8.44,39,8,10,57,VALID_WITHIN_PATCH_HOLDOUT,Jumlah sampel memadai (57 matches) untuk partisi kronologis 70/15/15.
+PROTOCOL_B_WITHIN_PATCH,FOLD-B-1_8_84,1.8.84,1.8.84,1.8.84,23,5,6,34,NOT_RELIABLE (SAMPLE_TOO_SMALL),Jumlah sampel (34 matches) terlalu sedikit untuk split 3 arah yang bertenaga statistik.
+PROTOCOL_B_WITHIN_PATCH,FOLD-B-1_9_20,1.9.20,1.9.20,1.9.20,24,5,6,35,NOT_RELIABLE (SAMPLE_TOO_SMALL),Jumlah sampel (35 matches) terlalu sedikit untuk split 3 arah yang bertenaga statistik.
+PROTOCOL_B_WITHIN_PATCH,FOLD-B-1_9_32,1.9.32,1.9.32,1.9.32,34,7,8,49,VALID_WITHIN_PATCH_HOLDOUT,Jumlah sampel memadai (49 matches) untuk partisi kronologis 70/15/15.

@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.7.44",
+    "date": "2023-01-09",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "BLUE",
+    "tournament": "M4 World Championship",
+    "match_id": "match-m4-world-championship-r1m4-g1",
+    "season": "4",
+    "blue_team": "Occupy Thrones",
+    "red_team": "Malvinas Gaming",
+    "blue_picks": "Lapu-Lapu, Fanny, Valentina, Claude, Kaja",
+    "red_picks": "Grock, Granger, Yve, Lunox, Lolita"
+  },
+  "document_id": "match_ev_match-m4-world-championship-r1m4-g1",
+  "title": "Match Evidence: match-m4-world-championship-r1m4-g1 (BLUE Win)",
+  "text": "Competitive Tournament Match Evidence: match-m4-world-championship-r1m4-g1\nTournament: M4 World Championship (Knockout Stage) | Format: BO3 (Game 1)\nDate: 2023-01-09 | Patch: 1.7.44\nDuration: 15:54 (954 seconds)\nBlue Side Team: Occupy Thrones\n  - Blue Picks: Lapu-Lapu, Fanny, Valentina, Claude, Kaja\n  - Blue Bans : Faramis, Luo Yi, Wanwan, Yz, Chou\nRed Side Team: Malvinas Gaming\n  - Red Picks : Grock, Granger, Yve, Lunox, Lolita\n  - Red Bans  : Gloo, Joy, Karrie, Akai, Barats\nResult: BLUE Side Victory (Occupy Thrones won)\nKey Observation: Occupy Thrones won on BLUE side executing the draft [Lapu-Lapu, Fanny, Valentina, Claude, Kaja].\n"
+}

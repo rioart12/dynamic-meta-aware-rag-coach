@@ -1,0 +1,14 @@
+{
+  "metadata": {
+    "source": "mlbb_api/patches/1.8.30",
+    "patch": "1.8.30",
+    "date": "2023-11-07",
+    "hero": "Minsitthar",
+    "source_type": "official_patch_notes",
+    "document_type": "patch_changes",
+    "change_type": "ADJUSTMENT"
+  },
+  "document_id": "patch_1.8.30_010_minsitthar",
+  "title": "Patch 1.8.30 - Minsitthar (ADJUSTMENT)",
+  "text": "Patch 1.8.30 Balance Adjustment for HERO: Minsitthar\nRelease Date: 2023-11-07 | Season: 30\nAdjustment Type: ADJUSTMENT\nDeveloper Rationale / Summary: We want Minsitthar to connect his Spear of Glory to following attacks more consistently. For example, use Spear of Glory + Ultimate as a great control combo; or use Spear of Glory + Shield Assault as a quick stun combo. (Enemy heroes can easily escape after being caught by Spear of Glory.)\nStat & Skill Detail Changes: Skill 1 - Spear of Glory New Effect: Minsitthar can cast other skills while retracting the spear.\n"
+}

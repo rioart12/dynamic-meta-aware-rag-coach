@@ -1,0 +1,44 @@
+{
+  "query_id": "E06D-Q03-04",
+  "sub_experiment": "E06-D_Hard_Negative",
+  "query_type": "Lane Matchup",
+  "query_date": "2026-08-20",
+  "target_patch": "2.1.88",
+  "query_text": "Chou Only Fast passive vs Paquito Champ Stance shield trading in EXP lane patch 2.1.88",
+  "retrieval_method": "dynamic_meta_aware",
+  "evidence": [
+    {
+      "document_id": "drift_h103_paquito",
+      "rank": 1,
+      "score": 0.9363,
+      "source": "meta_drift.csv",
+      "date": "2026-08-20",
+      "patch": "2.1.88",
+      "source_type": "derived_drift_analytics",
+      "title": "Meta Drift Analysis: Paquito (S (Unchanged))",
+      "text": "Meta Drift Report: Paquito (Role: Fighter, Lane: nan)\nChronological Transition: Patch 1.8.44 -> Patch 2.1.88\nTier Evolution: S (Unchanged)\nContest Rate Shift: +59.31% (Pick Shift: +27.85%, Ban Shift: +31.46%)\nObserved Win Rate Shift: -10.87%\nDrift Magnitude Score: 26.98/100 | Classification: META_SURGE\nCoaching Implication: Paquito experienced a Meta Surge. Priority in draft planning should be adjusted accordingly.\n"
+    },
+    {
+      "document_id": "drift_h026_chou",
+      "rank": 2,
+      "score": 0.8929,
+      "source": "meta_drift.csv",
+      "date": "2026-08-20",
+      "patch": "2.1.88",
+      "source_type": "derived_drift_analytics",
+      "title": "Meta Drift Analysis: Chou (C (Unchanged))",
+      "text": "Meta Drift Report: Chou (Role: Fighter, Lane: Roam)\nChronological Transition: Patch 1.8.44 -> Patch 2.1.88\nTier Evolution: C (Unchanged)\nContest Rate Shift: +9.47% (Pick Shift: +1.23%, Ban Shift: +8.25%)\nObserved Win Rate Shift: +0.00%\nDrift Magnitude Score: 3.79/100 | Classification: STABLE\nCoaching Implication: Chou experienced a Stable. Priority in draft planning should be adjusted accordingly.\n"
+    },
+    {
+      "document_id": "hero_kb_h103",
+      "rank": 3,
+      "score": 0.768,
+      "source": "hero_meta.csv",
+      "date": "2026-08-20",
+      "patch": "2.1.88",
+      "source_type": "structured_feature_store",
+      "title": "Hero Knowledge Profile: Paquito",
+      "text": "Hero: Paquito (ID: h103)\nPrimary Role: Fighter | Secondary: Assassin\nRecommended Lane: nan\nDamage Type: physical | Resource: none\nSpecialties: Chase, Damage\nBase Attributes (Lvl 1): HP=2798 (+190.0/lvl), Phys Atk=121 (+10.07/lvl), Phys Def=22, Magic Def=15, Move Speed=260\nCurrent Meta Tier: Tier S\nPro Tournament Stats: Win Rate=0.6667, Contest Rate=0.3509, Category=MEDIUM_CONTEST\nKey Counters: Beatrix (100.0%); Gloo (100.0%); Joy (100.0%)\nKey Synergies: Valentina (50.0%); Fredrinn (75.0%); Novaria (100.0%); Arlott (100.0%)\n"
+    }
+  ]
+}

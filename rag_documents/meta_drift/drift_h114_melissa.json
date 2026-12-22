@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "source": "meta_drift.csv",
+    "patch": "2.1.88",
+    "date": "2026-08-20",
+    "hero": "Melissa",
+    "source_type": "derived_drift_analytics",
+    "document_type": "meta_drift",
+    "shift_category": "META_SURGE",
+    "tier_step_delta": 3
+  },
+  "document_id": "drift_h114_melissa",
+  "title": "Meta Drift Analysis: Melissa (C -> S (+3))",
+  "text": "Meta Drift Report: Melissa (Role: Marksman, Lane: Gold)\nChronological Transition: Patch 1.8.44 -> Patch 2.1.88\nTier Evolution: C -> S (+3)\nContest Rate Shift: +6.50% (Pick Shift: +5.80%, Ban Shift: +0.70%)\nObserved Win Rate Shift: +2.50%\nDrift Magnitude Score: 21.35/100 | Classification: META_SURGE\nCoaching Implication: Melissa experienced a Meta Surge. Priority in draft planning should be adjusted accordingly.\n"
+}

@@ -1,0 +1,25 @@
+query_id,query_type,scenario_type,decision_date,decision_patch,target_hero,query_text,expected_evidence_type
+RAG-Q01-01,Draft Recommendation,historical,2023-12-15,1.8.44,Nolan; Baxia,Rekomendasi roamer tier-S untuk melawan Nolan jungle pada fase kedua draft M5,pro_match_evidence;patch_changes
+RAG-Q01-02,Draft Recommendation,historical,2023-01-14,1.7.44,Valentina,Prioritas first pick Valentina dan strategi counter ban pada babak knockout M4,pro_match_evidence
+RAG-Q01-03,Draft Recommendation,historical,2024-10-27,1.9.20,Roger; Harith,Prioritas draft gold lane antara Roger vs Harith pada babak playoff MPL ID S14,pro_match_evidence;patch_changes
+RAG-Q01-04,Draft Recommendation,current,2026-08-20,2.1.88,Chou; Franco; Kaja,Rekomendasi roamer pick dengan spesialisasi inisiasi single-target crowd control pada patch 2.1.88,hero_knowledge;meta_drift
+RAG-Q02-01,Counter Recommendation,historical,2023-12-20,1.8.44,Claude; Brody; Bruno,Hero gold lane burst fisik (Brody/Bruno) yang efektif meng-counter Claude pada M5,pro_match_evidence;patch_changes
+RAG-Q02-02,Counter Recommendation,historical,2023-10-15,1.8.20,Fredrinn; Terizla; Baxia,Draft counter pick terhadap frontline tebal Fredrinn jungler pada playoff MPL ID S12,pro_match_evidence
+RAG-Q02-03,Counter Recommendation,historical,2024-10-27,1.9.20,Faramis; Pharsa; Vexana,Hero mid lane dan burst zoning efektif untuk mengatasi formasi resurrection Faramis di MPL S14,pro_match_evidence;patch_changes
+RAG-Q02-04,Counter Recommendation,current,2026-08-20,2.1.88,Suyou; Franco; Kaja,Strategi counter draft melawan assassin Suyou dengan crowd control suppression instan pada patch 2.1.88,hero_knowledge;meta_drift
+RAG-Q03-01,Lane Matchup,historical,2023-10-15,1.8.20,Terizla; Yu Zhong,Analisis duel EXP Lane antara Terizla vs Yu Zhong pada wave level 1-4 di MPL ID S12,pro_match_evidence
+RAG-Q03-02,Lane Matchup,historical,2023-01-12,1.7.44,Brody; Beatrix,Matchup wave trading dan early power spike antara Brody vs Beatrix di gold lane M4,pro_match_evidence
+RAG-Q03-03,Lane Matchup,historical,2024-06-09,1.8.84,Pharsa; Novaria,Duel vision control dan long-range artillery poke antara Pharsa vs Novaria pada MPL ID S13,pro_match_evidence;patch_changes
+RAG-Q03-04,Lane Matchup,current,2026-08-20,2.1.88,Chou; Paquito,Analisis laning trade level 1-4 EXP lane Chou vs Paquito berdasarkan base stats patch 2.1.88,hero_knowledge;meta_drift
+RAG-Q04-01,Team Composition,historical,2024-06-09,1.8.84,Estes; Barats,Sinergi healer composition dengan Estes roamer dan Barats tank jungler di MPL S13,pro_match_evidence;patch_changes
+RAG-Q04-02,Team Composition,historical,2023-01-15,1.7.44,Kaja; Franco,Komposisi pick-off double hook lockdown Kaja dan Franco pada M4 World Championship,pro_match_evidence
+RAG-Q04-03,Team Composition,historical,2023-12-16,1.8.44,Guinevere; Diggie,Komposisi dive teamfight Guinevere dan counter protection Diggie pada knockout stage M5,pro_match_evidence;patch_changes
+RAG-Q04-04,Team Composition,current,2026-08-20,2.1.88,Hylos; Cecilion,Sinergi late-game frontline sustain Hylos dan magic scaling burst Cecilion pada patch 2.1.88,hero_knowledge;meta_drift
+RAG-Q05-01,Patch Adaptation,historical,2023-11-10,1.8.30,Joy; Masha,Dampak penyesuaian balance Patch 1.8.30 terhadap mekanik dash Joy dan atribut HP Masha,patch_changes
+RAG-Q05-02,Patch Adaptation,historical,2023-12-25,1.8.44,Vexana; Nana,Analisis penyesuaian skill dan damage burst Vexana dan Nana pada Patch 1.8.44,patch_changes
+RAG-Q05-03,Patch Adaptation,current,2026-08-20,2.1.95,Kaja; Gord,Dampak penyesuaian balance Patch 2.1.95 terhadap efektivitas Kaja dan Gord,patch_changes;hero_knowledge
+RAG-Q05-04,Patch Adaptation,current,2026-08-20,2.1.95,Novaria,Analisis dampak perubahan balance Patch 2.1.95 terhadap jarak poke dan vision Novaria,patch_changes;hero_knowledge;meta_drift
+RAG-Q06-01,Meta Change Explanation,current,2026-08-20,2.1.88,Guinevere,Mengapa Guinevere mengalami penurunan drastis dari Tier S ke Tier C pada Patch 2.1.88,meta_drift;hero_knowledge
+RAG-Q06-02,Meta Change Explanation,historical,2023-12-16,1.8.44,Mathilda,Penyebab lonjakan drastis prioritas pick and ban Mathilda roamer menjelang M5,patch_changes;pro_match_evidence
+RAG-Q06-03,Meta Change Explanation,historical,2023-10-15,1.8.20,Baxia; Fredrinn,"Pergeseran meta jungler dari assassin ke utility tank jungler (Baxia, Fredrinn) di MPL ID S12",pro_match_evidence
+RAG-Q06-04,Meta Change Explanation,historical,2023-01-15,1.7.44,Wanwan,Dampak rangkaian nerf beruntun terhadap penurunan status must-ban Wanwan pada turnamen M4,pro_match_evidence

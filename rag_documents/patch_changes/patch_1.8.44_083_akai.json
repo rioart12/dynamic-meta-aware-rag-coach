@@ -1,0 +1,14 @@
+{
+  "metadata": {
+    "source": "mlbb_api/patches/1.8.44",
+    "patch": "1.8.44",
+    "date": "2023-12-20",
+    "hero": "Akai",
+    "source_type": "official_patch_notes",
+    "document_type": "patch_changes",
+    "change_type": "ADJUSTMENT"
+  },
+  "document_id": "patch_1.8.44_083_akai",
+  "title": "Patch 1.8.44 - Akai (ADJUSTMENT)",
+  "text": "Patch 1.8.44 Balance Adjustment for HERO: Akai\nRelease Date: 2023-12-20 | Season: 30\nAdjustment Type: ADJUSTMENT\nDeveloper Rationale / Summary: Akai adjusted in patch notes.\nStat & Skill Detail Changes: See official Liquipedia patch notes for full breakdown.\n"
+}

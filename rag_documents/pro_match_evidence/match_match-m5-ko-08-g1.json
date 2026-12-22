@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.8.44",
+    "date": "2023-12-11",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "BLUE",
+    "tournament": "M5 World Championship",
+    "match_id": "match-m5-ko-08-g1",
+    "season": "5",
+    "blue_team": "Blck",
+    "red_team": "Fire Flux Esports",
+    "blue_picks": "Edith, Fredrinn, Valentina, Karrie, Mathilda",
+    "red_picks": "Terizla, Baxia, Lunox, Bruno, Kaja"
+  },
+  "document_id": "match_ev_match-m5-ko-08-g1",
+  "title": "Match Evidence: match-m5-ko-08-g1 (BLUE Win)",
+  "text": "Competitive Tournament Match Evidence: match-m5-ko-08-g1\nTournament: M5 World Championship (Knockout Stage) | Format: BO5 (Game 1)\nDate: 2023-12-11 | Patch: 1.8.44\nDuration: 15:04 (904 seconds)\nBlue Side Team: Blck\n  - Blue Picks: Edith, Fredrinn, Valentina, Karrie, Mathilda\n  - Blue Bans : Fanny, Joy, Nolan, Tigreal, Novaria\nRed Side Team: Fire Flux Esports\n  - Red Picks : Terizla, Baxia, Lunox, Bruno, Kaja\n  - Red Bans  : Wanwan, Lylia, Guinevere, Claude, Benedetta\nResult: BLUE Side Victory (Blck won)\nKey Observation: Blck won on BLUE side executing the draft [Edith, Fredrinn, Valentina, Karrie, Mathilda].\n"
+}

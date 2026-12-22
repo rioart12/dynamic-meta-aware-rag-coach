@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.9.32",
+    "date": "2024-12-08",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "RED",
+    "tournament": "M6 World Championship",
+    "match_id": "match-m6-world-championship-r2m1-g4",
+    "season": "6",
+    "blue_team": "Fnatic ONIC PH",
+    "red_team": "Falcon Esports",
+    "blue_picks": "Chou, Suyou, Valentina, Granger, Akai",
+    "red_picks": "Hilda, Joy, Aurora, Bruno, Gatotkaca"
+  },
+  "document_id": "match_ev_match-m6-world-championship-r2m1-g4",
+  "title": "Match Evidence: match-m6-world-championship-r2m1-g4 (RED Win)",
+  "text": "Competitive Tournament Match Evidence: match-m6-world-championship-r2m1-g4\nTournament: M6 World Championship (Knockout Stage) | Format: BO5 (Game 4)\nDate: 2024-12-08 | Patch: 1.9.32\nDuration: 17:52 (1072 seconds)\nBlue Side Team: Fnatic ONIC PH\n  - Blue Picks: Chou, Suyou, Valentina, Granger, Akai\n  - Blue Bans : Mathilda, Hylos, Fredrinn, Tigreal, Khaleed\nRed Side Team: Falcon Esports\n  - Red Picks : Hilda, Joy, Aurora, Bruno, Gatotkaca\n  - Red Bans  : Fanny, Yve, Zhuxin, Edith, Luo Yi\nResult: RED Side Victory (Falcon Esports won)\nKey Observation: Falcon Esports won on RED side executing the draft [Hilda, Joy, Aurora, Bruno, Gatotkaca].\n"
+}

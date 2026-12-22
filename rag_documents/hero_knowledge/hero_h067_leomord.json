@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "source": "hero_meta.csv",
+    "patch": "2.1.88",
+    "date": "2026-08-20",
+    "hero": "Leomord",
+    "source_type": "structured_feature_store",
+    "document_type": "hero_knowledge",
+    "role": "Fighter",
+    "tier": "D"
+  },
+  "document_id": "hero_kb_h067",
+  "title": "Hero Knowledge Profile: Leomord",
+  "text": "Hero: Leomord (ID: h067)\nPrimary Role: Fighter | Secondary: None\nRecommended Lane: Jungle\nDamage Type: physical | Resource: none\nSpecialties: Chase, Burst\nBase Attributes (Lvl 1): HP=2908 (+202.86/lvl), Phys Atk=148 (+8.64/lvl), Phys Def=21, Magic Def=15, Move Speed=240\nCurrent Meta Tier: Tier D\nPro Tournament Stats: Win Rate=0.5, Contest Rate=0.0526, Category=LOW_CONTEST\nKey Counters: Khaleed (100.0%)\nKey Synergies: Lylia (50.0%); Gloo (100.0%); Ixia (100.0%)\n"
+}

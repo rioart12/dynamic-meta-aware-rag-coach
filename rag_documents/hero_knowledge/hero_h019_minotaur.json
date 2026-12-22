@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "source": "hero_meta.csv",
+    "patch": "2.1.88",
+    "date": "2026-08-20",
+    "hero": "Minotaur",
+    "source_type": "structured_feature_store",
+    "document_type": "hero_knowledge",
+    "role": "Tank",
+    "tier": "B"
+  },
+  "document_id": "hero_kb_h019",
+  "title": "Hero Knowledge Profile: Minotaur",
+  "text": "Hero: Minotaur (ID: h019)\nPrimary Role: Tank | Secondary: Support\nRecommended Lane: Roam\nDamage Type: physical | Resource: none\nSpecialties: Crowd Control\nBase Attributes (Lvl 1): HP=2859 (+249.0/lvl), Phys Atk=123 (+5.14/lvl), Phys Def=18, Magic Def=10, Move Speed=260\nCurrent Meta Tier: Tier B\nPro Tournament Stats: Win Rate=0.4167, Contest Rate=0.7368, Category=MEDIUM_CONTEST\nKey Counters: Valentina (60.0%); Terizla (100.0%); Paquito (66.7%); Faramis (66.7%)\nKey Synergies: Arlott (50.0%); Claude (50.0%); Wanwan (100.0%); Paquito (50.0%)\n"
+}

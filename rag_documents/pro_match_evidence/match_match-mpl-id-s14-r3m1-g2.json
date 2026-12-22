@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.9.20",
+    "date": "2024-10-25",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "RED",
+    "tournament": "MPL Indonesia Season 14",
+    "match_id": "match-mpl-id-s14-r3m1-g2",
+    "season": "14",
+    "blue_team": "rrq hoshi",
+    "red_team": "team liquid id",
+    "blue_picks": "Cici, Julian, Zhuxin, Irithel, Khaleed",
+    "red_picks": "Hilda, Ling, Yve, Natan, Chou"
+  },
+  "document_id": "match_ev_match-mpl-id-s14-r3m1-g2",
+  "title": "Match Evidence: match-mpl-id-s14-r3m1-g2 (RED Win)",
+  "text": "Competitive Tournament Match Evidence: match-mpl-id-s14-r3m1-g2\nTournament: MPL Indonesia Season 14 (Playoffs) | Format: BO5 (Game 2)\nDate: 2024-10-25 | Patch: 1.9.20\nDuration: 13:35 (815 seconds)\nBlue Side Team: rrq hoshi\n  - Blue Picks: Cici, Julian, Zhuxin, Irithel, Khaleed\n  - Blue Bans : Fanny, Angela, Phoveus, Hayabusa, Alpha\nRed Side Team: team liquid id\n  - Red Picks : Hilda, Ling, Yve, Natan, Chou\n  - Red Bans  : Chip, Mathilda, Suyou, Bane, Nolan\nResult: RED Side Victory (team liquid id won)\nKey Observation: team liquid id won on RED side executing the draft [Hilda, Ling, Yve, Natan, Chou].\n"
+}

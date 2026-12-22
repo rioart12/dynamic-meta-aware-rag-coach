@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.9.32",
+    "date": "2024-12-07",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "BLUE",
+    "tournament": "M6 World Championship",
+    "match_id": "match-m6-world-championship-r1m2-g1",
+    "season": "6",
+    "blue_team": "Falcon Esports",
+    "red_team": "NIP Flash",
+    "blue_picks": "Phoveus, Roger, Vexana, Granger, Hylos",
+    "red_picks": "Hilda, Alpha, Vale, Bruno, Jawhead"
+  },
+  "document_id": "match_ev_match-m6-world-championship-r1m2-g1",
+  "title": "Match Evidence: match-m6-world-championship-r1m2-g1 (BLUE Win)",
+  "text": "Competitive Tournament Match Evidence: match-m6-world-championship-r1m2-g1\nTournament: M6 World Championship (Knockout Stage) | Format: BO3 (Game 1)\nDate: 2024-12-07 | Patch: 1.9.32\nDuration: 17:25 (1045 seconds)\nBlue Side Team: Falcon Esports\n  - Blue Picks: Phoveus, Roger, Vexana, Granger, Hylos\n  - Blue Bans : Luo Yi, Yve, Mathilda, Tigreal, Chou\nRed Side Team: NIP Flash\n  - Red Picks : Hilda, Alpha, Vale, Bruno, Jawhead\n  - Red Bans  : Fanny, Zhuxin, Joy, Suyou, Angela\nResult: BLUE Side Victory (Falcon Esports won)\nKey Observation: Falcon Esports won on BLUE side executing the draft [Phoveus, Roger, Vexana, Granger, Hylos].\n"
+}

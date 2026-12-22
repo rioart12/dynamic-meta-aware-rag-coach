@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.7.44",
+    "date": "2023-01-10",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "RED",
+    "tournament": "M4 World Championship",
+    "match_id": "match-m4-world-championship-r2m7-g1",
+    "season": "4",
+    "blue_team": "Todak",
+    "red_team": "The Valley",
+    "blue_picks": "Lapu-Lapu, Hayabusa, Faramis, Karrie, Ruby",
+    "red_picks": "Joy, Fredrinn, Valentina, Brody, Khufra"
+  },
+  "document_id": "match_ev_match-m4-world-championship-r2m7-g1",
+  "title": "Match Evidence: match-m4-world-championship-r2m7-g1 (RED Win)",
+  "text": "Competitive Tournament Match Evidence: match-m4-world-championship-r2m7-g1\nTournament: M4 World Championship (Knockout Stage) | Format: BO3 (Game 1)\nDate: 2023-01-10 | Patch: 1.7.44\nDuration: 15:48 (948 seconds)\nBlue Side Team: Todak\n  - Blue Picks: Lapu-Lapu, Hayabusa, Faramis, Karrie, Ruby\n  - Blue Bans : Gloo, Yve, Lolita, Claude, Mathilda\nRed Side Team: The Valley\n  - Red Picks : Joy, Fredrinn, Valentina, Brody, Khufra\n  - Red Bans  : Fanny, Wanwan, Kaja, Hilda, Kadita\nResult: RED Side Victory (The Valley won)\nKey Observation: The Valley won on RED side executing the draft [Joy, Fredrinn, Valentina, Brody, Khufra].\n"
+}

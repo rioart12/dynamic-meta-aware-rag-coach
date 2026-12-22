@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.9.32",
+    "date": "2024-12-11",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "BLUE",
+    "tournament": "M6 World Championship",
+    "match_id": "match-m6-world-championship-r4m1-g2",
+    "season": "6",
+    "blue_team": "Team Liquid ID",
+    "red_team": "Fnatic ONIC PH",
+    "blue_picks": "Hilda, Suyou, Yve, Claude, Chip",
+    "red_picks": "Uranus, Fredrinn, Pharsa, Granger, Chou"
+  },
+  "document_id": "match_ev_match-m6-world-championship-r4m1-g2",
+  "title": "Match Evidence: match-m6-world-championship-r4m1-g2 (BLUE Win)",
+  "text": "Competitive Tournament Match Evidence: match-m6-world-championship-r4m1-g2\nTournament: M6 World Championship (Knockout Stage) | Format: BO5 (Game 2)\nDate: 2024-12-11 | Patch: 1.9.32\nDuration: 18:13 (1093 seconds)\nBlue Side Team: Team Liquid ID\n  - Blue Picks: Hilda, Suyou, Yve, Claude, Chip\n  - Blue Bans : Luo Yi, Bruno, Joy, Mathilda, Edith\nRed Side Team: Fnatic ONIC PH\n  - Red Picks : Uranus, Fredrinn, Pharsa, Granger, Chou\n  - Red Bans  : Fanny, Gloo, Zhuxin, Harith, Moskov\nResult: BLUE Side Victory (Team Liquid ID won)\nKey Observation: Team Liquid ID won on BLUE side executing the draft [Hilda, Suyou, Yve, Claude, Chip].\n"
+}

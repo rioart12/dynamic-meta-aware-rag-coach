@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.7.44",
+    "date": "2023-01-08",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "BLUE",
+    "tournament": "M4 World Championship",
+    "match_id": "match-m4-world-championship-r2m4-g1",
+    "season": "4",
+    "blue_team": "Blacklist International",
+    "red_team": "RRQ Akira",
+    "blue_picks": "Benedetta, Barats, Pharsa, Karrie, Estes",
+    "red_picks": "Yz, Hayabusa, Valentina, Beatrix, Atlas"
+  },
+  "document_id": "match_ev_match-m4-world-championship-r2m4-g1",
+  "title": "Match Evidence: match-m4-world-championship-r2m4-g1 (BLUE Win)",
+  "text": "Competitive Tournament Match Evidence: match-m4-world-championship-r2m4-g1\nTournament: M4 World Championship (Knockout Stage) | Format: BO5 (Game 1)\nDate: 2023-01-08 | Patch: 1.7.44\nDuration: 13:21 (801 seconds)\nBlue Side Team: Blacklist International\n  - Blue Picks: Benedetta, Barats, Pharsa, Karrie, Estes\n  - Blue Bans : Franco, Yve, Joy, Chou, Lolita\nRed Side Team: RRQ Akira\n  - Red Picks : Yz, Hayabusa, Valentina, Beatrix, Atlas\n  - Red Bans  : Wanwan, Kadita, Gloo, Fredrinn, Akai\nResult: BLUE Side Victory (Blacklist International won)\nKey Observation: Blacklist International won on BLUE side executing the draft [Benedetta, Barats, Pharsa, Karrie, Estes].\n"
+}

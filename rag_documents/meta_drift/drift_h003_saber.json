@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "source": "meta_drift.csv",
+    "patch": "2.1.88",
+    "date": "2026-08-20",
+    "hero": "Saber",
+    "source_type": "derived_drift_analytics",
+    "document_type": "meta_drift",
+    "shift_category": "META_SURGE",
+    "tier_step_delta": 1
+  },
+  "document_id": "drift_h003_saber",
+  "title": "Meta Drift Analysis: Saber (C -> B (+1))",
+  "text": "Meta Drift Report: Saber (Role: Assassin, Lane: Jungle)\nChronological Transition: Patch 1.8.44 -> Patch 2.1.88\nTier Evolution: C -> B (+1)\nContest Rate Shift: +45.10% (Pick Shift: +6.30%, Ban Shift: +38.80%)\nObserved Win Rate Shift: +0.20%\nDrift Magnitude Score: 24.1/100 | Classification: META_SURGE\nCoaching Implication: Saber experienced a Meta Surge. Priority in draft planning should be adjusted accordingly.\n"
+}

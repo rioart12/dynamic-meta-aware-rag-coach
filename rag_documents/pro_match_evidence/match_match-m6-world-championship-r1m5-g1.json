@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.9.32",
+    "date": "2024-12-10",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "BLUE",
+    "tournament": "M6 World Championship",
+    "match_id": "match-m6-world-championship-r1m5-g1",
+    "season": "6",
+    "blue_team": "Selangor Red Giants",
+    "red_team": "NIP Flash",
+    "blue_picks": "Hilda, Joy, Yve, Bruno, Guinevere",
+    "red_picks": "Hylos, Suyou, Pharsa, Natan, Tigreal"
+  },
+  "document_id": "match_ev_match-m6-world-championship-r1m5-g1",
+  "title": "Match Evidence: match-m6-world-championship-r1m5-g1 (BLUE Win)",
+  "text": "Competitive Tournament Match Evidence: match-m6-world-championship-r1m5-g1\nTournament: M6 World Championship (Knockout Stage) | Format: BO5 (Game 1)\nDate: 2024-12-10 | Patch: 1.9.32\nDuration: 13:26 (806 seconds)\nBlue Side Team: Selangor Red Giants\n  - Blue Picks: Hilda, Joy, Yve, Bruno, Guinevere\n  - Blue Bans : Chou, Luo Yi, Granger, Harith, Moskov\nRed Side Team: NIP Flash\n  - Red Picks : Hylos, Suyou, Pharsa, Natan, Tigreal\n  - Red Bans  : Fanny, Alpha, Zhuxin, Valentina, Vexana\nResult: BLUE Side Victory (Selangor Red Giants won)\nKey Observation: Selangor Red Giants won on BLUE side executing the draft [Hilda, Joy, Yve, Bruno, Guinevere].\n"
+}

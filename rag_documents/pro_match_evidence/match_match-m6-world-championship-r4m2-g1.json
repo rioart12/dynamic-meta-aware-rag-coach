@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.9.32",
+    "date": "2024-12-14",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "BLUE",
+    "tournament": "M6 World Championship",
+    "match_id": "match-m6-world-championship-r4m2-g1",
+    "season": "6",
+    "blue_team": "Team Liquid ID",
+    "red_team": "Selangor Red Giants",
+    "blue_picks": "Hylos, Joy, Yve, Granger, Tigreal",
+    "red_picks": "Benedetta, Suyou, Pharsa, Bruno, Chou"
+  },
+  "document_id": "match_ev_match-m6-world-championship-r4m2-g1",
+  "title": "Match Evidence: match-m6-world-championship-r4m2-g1 (BLUE Win)",
+  "text": "Competitive Tournament Match Evidence: match-m6-world-championship-r4m2-g1\nTournament: M6 World Championship (Knockout Stage) | Format: BO5 (Game 1)\nDate: 2024-12-14 | Patch: 1.9.32\nDuration: 25:24 (1524 seconds)\nBlue Side Team: Team Liquid ID\n  - Blue Picks: Hylos, Joy, Yve, Granger, Tigreal\n  - Blue Bans : Hilda, Gatotkaca, Phoveus, Luo Yi, Vale\nRed Side Team: Selangor Red Giants\n  - Red Picks : Benedetta, Suyou, Pharsa, Bruno, Chou\n  - Red Bans  : Fanny, Zhuxin, Gloo, Chip, Novaria\nResult: BLUE Side Victory (Team Liquid ID won)\nKey Observation: Team Liquid ID won on BLUE side executing the draft [Hylos, Joy, Yve, Granger, Tigreal].\n"
+}

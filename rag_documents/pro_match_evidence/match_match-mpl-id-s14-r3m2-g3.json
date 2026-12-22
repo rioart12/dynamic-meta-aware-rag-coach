@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.9.20",
+    "date": "2024-10-26",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "BLUE",
+    "tournament": "MPL Indonesia Season 14",
+    "match_id": "match-mpl-id-s14-r3m2-g3",
+    "season": "14",
+    "blue_team": "team liquid id",
+    "red_team": "btr",
+    "blue_picks": "Terizla, Bane, Lylia, Natan, Mathilda",
+    "red_picks": "Ruby, Alpha, Yve, Moskov, Lolita"
+  },
+  "document_id": "match_ev_match-mpl-id-s14-r3m2-g3",
+  "title": "Match Evidence: match-mpl-id-s14-r3m2-g3 (BLUE Win)",
+  "text": "Competitive Tournament Match Evidence: match-mpl-id-s14-r3m2-g3\nTournament: MPL Indonesia Season 14 (Playoffs) | Format: BO5 (Game 3)\nDate: 2024-10-26 | Patch: 1.9.20\nDuration: 17:14 (1034 seconds)\nBlue Side Team: team liquid id\n  - Blue Picks: Terizla, Bane, Lylia, Natan, Mathilda\n  - Blue Bans : Wanwan, Gatotkaca, Khaleed, Arlott, Chou\nRed Side Team: btr\n  - Red Picks : Ruby, Alpha, Yve, Moskov, Lolita\n  - Red Bans  : Fanny, Suyou, Chip, Aurora, Phoveus\nResult: BLUE Side Victory (team liquid id won)\nKey Observation: team liquid id won on BLUE side executing the draft [Terizla, Bane, Lylia, Natan, Mathilda].\n"
+}

@@ -1,0 +1,118 @@
+{
+  "dataset_version": "EXP-BASE-v1.0",
+  "selection_methodology": "Non-parametric statistical reduction (Zero Model Fitting)",
+  "set_a_minimal": {
+    "name": "SET A (Minimal Defensible Core)",
+    "count": 12,
+    "description": "12 purely differential meta, base attributes, and counter features. Optimal for small N training.",
+    "features": [
+      "diff_total_base_hp",
+      "diff_total_phys_atk",
+      "diff_distinct_role_count",
+      "diff_tier_s_a_count",
+      "diff_avg_pro_wr",
+      "diff_avg_pro_contest_rate",
+      "diff_buffed_count",
+      "diff_nerfed_count",
+      "blue_counter_hits",
+      "red_counter_hits",
+      "diff_counter_hits",
+      "diff_meta_strength"
+    ]
+  },
+  "set_b_moderate": {
+    "name": "SET B (Moderate Structural)",
+    "count": 20,
+    "description": "20 features combining differential core with essential role composition flags.",
+    "features": [
+      "diff_total_base_hp",
+      "diff_total_phys_atk",
+      "diff_distinct_role_count",
+      "diff_tier_s_a_count",
+      "diff_avg_pro_wr",
+      "diff_avg_pro_contest_rate",
+      "diff_buffed_count",
+      "diff_nerfed_count",
+      "blue_counter_hits",
+      "red_counter_hits",
+      "diff_counter_hits",
+      "diff_meta_strength",
+      "blue_has_tank",
+      "red_has_tank",
+      "blue_has_marksman",
+      "red_has_marksman",
+      "blue_has_mage",
+      "red_has_mage",
+      "blue_has_fighter",
+      "red_has_fighter"
+    ]
+  },
+  "set_c_full_safe": {
+    "name": "SET C (Full-Safe Comprehensive)",
+    "count": 43,
+    "description": "All non-constant candidate features validated as SAFE or CONDITIONAL under leakage protocol.",
+    "features": [
+      "blue_has_tank",
+      "red_has_tank",
+      "blue_has_fighter",
+      "red_has_fighter",
+      "blue_has_assassin",
+      "red_has_assassin",
+      "blue_has_mage",
+      "red_has_mage",
+      "blue_has_marksman",
+      "red_has_marksman",
+      "blue_has_support",
+      "red_has_support",
+      "blue_distinct_role_count",
+      "red_distinct_role_count",
+      "diff_distinct_role_count",
+      "blue_duplicate_roles",
+      "red_duplicate_roles",
+      "blue_tier_s_count",
+      "blue_tier_a_count",
+      "red_tier_s_count",
+      "red_tier_a_count",
+      "diff_tier_s_count",
+      "diff_tier_s_a_count",
+      "blue_total_base_hp",
+      "red_total_base_hp",
+      "diff_total_base_hp",
+      "blue_total_phys_atk",
+      "red_total_phys_atk",
+      "diff_total_phys_atk",
+      "blue_avg_pro_wr",
+      "red_avg_pro_wr",
+      "diff_avg_pro_wr",
+      "blue_avg_pro_contest_rate",
+      "red_avg_pro_contest_rate",
+      "diff_avg_pro_contest_rate",
+      "blue_adjusted_count",
+      "red_adjusted_count",
+      "blue_counter_hits",
+      "red_counter_hits",
+      "net_counter_advantage",
+      "blue_meta_strength_idx",
+      "red_meta_strength_idx",
+      "diff_meta_strength_idx"
+    ]
+  },
+  "reduction_statistics": {
+    "total_candidate_features": 49,
+    "constant_features_count": 6,
+    "near_zero_variance_count": 0,
+    "collinear_pairs_count": 2,
+    "high_correlation_sample": [
+      {
+        "feature_a": "blue_distinct_role_count",
+        "feature_b": "blue_duplicate_roles",
+        "correlation": 0.9353
+      },
+      {
+        "feature_a": "red_distinct_role_count",
+        "feature_b": "red_duplicate_roles",
+        "correlation": 0.95
+      }
+    ]
+  }
+}

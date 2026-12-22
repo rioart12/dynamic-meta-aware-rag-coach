@@ -1,0 +1,26 @@
+claim_id,query_id,claim,required_evidence_type,gold_evidence
+CLM-Q01-01-A,RAG-Q01-01,Baxia roamer efektif meng-counter mobilitas dan burst heal Nolan pada M5,patch_changes;pro_match_evidence,patch_1.8.30_030_baxia;match_ev_match-m5-ko-01-g1
+CLM-Q01-01-B,RAG-Q01-01,Nolan adalah first pick priority jungle pada patch 1.8.44 M5,pro_match_evidence,match_ev_match-m5-ko-01-g1;match_ev_match-m5-ko-01-g2
+CLM-Q01-02-A,RAG-Q01-02,Valentina memiliki win rate dan priority first pick tinggi pada fase knockout M4,pro_match_evidence,match_ev_match-m4-world-championship-r1m2-g1;match_ev_match-m4-world-championship-r1m2-g2
+CLM-Q01-03-A,RAG-Q01-03,Harith dan Roger menjadi pilihan utama gold lane dengan hybrid damage scaling di MPL S14,pro_match_evidence;patch_changes,match_ev_match-mpl-id-s14-r1m1-g1;match_ev_match-mpl-id-s14-r1m1-g2
+CLM-Q01-04-A,RAG-Q01-04,Chou dan Franco adalah inisiator roamer dengan spesialisasi single-target lockdown pada tier saat ini,hero_knowledge;meta_drift,hero_kb_h026;hero_kb_h010
+CLM-Q02-01-A,RAG-Q02-01,Brody dan Bruno mampu menekan Claude sebelum mendapatkan item core attack speed,patch_changes;pro_match_evidence,patch_1.8.44_062_brody;patch_1.8.44_076_bruno;match_ev_match-m5-ko-01-g3
+CLM-Q02-02-A,RAG-Q02-02,Terizla dan Baxia mampu menahan inisiasi sustain Fredrinn di MPL S12,pro_match_evidence,match_ev_match-mpl-id-s12-r1m1-g1;match_ev_match-mpl-id-s12-r1m1-g2
+CLM-Q02-03-A,RAG-Q02-03,Burst zoning Pharsa membatasi efektivitas Cult Altar Faramis pada teamfight MPL S14,pro_match_evidence;patch_changes,match_ev_match-mpl-id-s14-r1m1-g1;patch_1.8.44_071_faramis
+CLM-Q02-04-A,RAG-Q02-04,Suppression Franco menghentikan mobilitas assassin Suyou secara instan,hero_knowledge;meta_drift,hero_kb_h126;hero_kb_h010
+CLM-Q03-01-A,RAG-Q03-01,Yu Zhong unggul trading level 1-3 melawan Terizla berkat pasif Cursing Touch,pro_match_evidence,match_ev_match-mpl-id-s12-r1m2-g1;match_ev_match-mpl-id-s12-r1m2-g2
+CLM-Q03-02-A,RAG-Q03-02,Brody unggul burst damage level 1-4 melawan Beatrix pada turnamen M4,pro_match_evidence,match_ev_match-m4-world-championship-r1m1-g1;match_ev_match-m4-world-championship-r1m1-g2
+CLM-Q03-03-A,RAG-Q03-03,Novaria mengontrol vision range sementara Pharsa mendominasi area choke point di MPL S13,pro_match_evidence;patch_changes,match_ev_match-mpl-id-s13-r1m1-g1;patch_1.8.44_101_novaria
+CLM-Q03-04-A,RAG-Q03-04,Paquito memiliki shield trading lebih konsisten dibanding Chou pada laning level 1-2,hero_knowledge;meta_drift,hero_kb_h026;hero_kb_h103
+CLM-Q04-01-A,RAG-Q04-01,Sinergi Estes dan Barats menciptakan sustain frontline defensif di MPL S13,pro_match_evidence;patch_changes,match_ev_match-mpl-id-s13-r3m1-g1;patch_1.8.44_045_barats
+CLM-Q04-02-A,RAG-Q04-02,Kaja dan Franco memberikan chain crowd control suppression tak terhindarkan di M4,pro_match_evidence,match_ev_match-m4-world-championship-r3m1-g3;match_ev_match-m4-world-championship-r3m1-g2
+CLM-Q04-03-A,RAG-Q04-03,Diggie Time Journey secara efektif membatalkan inisiasi dive Guinevere di M5,pro_match_evidence;patch_changes,match_ev_match-m5-ko-01-g4;match_ev_match-m5-ko-02-g2
+CLM-Q04-04-A,RAG-Q04-04,Hylos frontline memberikan waktu bagi Cecilion mencapai stack late-game,hero_knowledge;meta_drift,hero_kb_h049;hero_kb_h091
+CLM-Q05-01-A,RAG-Q05-01,Patch 1.8.30 menyesuaikan mekanik dash Joy dan sistem bar HP Masha,patch_changes,patch_1.8.30_003_joy;patch_1.8.30_001_masha
+CLM-Q05-02-A,RAG-Q05-02,Patch 1.8.44 memberikan penyesuaian burst damage pada Eternal Guard Vexana dan Molina Nana,patch_changes,patch_1.8.44_041_vexana;patch_1.8.44_042_nana
+CLM-Q05-03-A,RAG-Q05-03,Patch 2.1.95 mengubah efektivitas Wrath Sanction Kaja dan Mystic Projectile Gord,patch_changes;hero_knowledge,patch_2.1.95_145_kaja;patch_2.1.95_146_gord
+CLM-Q05-04-A,RAG-Q05-04,Patch 2.1.95 mengurangi efek slow pada skill Astral Recall Novaria,patch_changes;hero_knowledge,patch_2.1.95_147_novaria;hero_kb_h119
+CLM-Q06-01-A,RAG-Q06-01,Guinevere turun dari Tier S ke Tier C dengan penurunan contest rate pro sebesar 100%,meta_drift;hero_knowledge,drift_h080_guinevere;hero_kb_h080
+CLM-Q06-02-A,RAG-Q06-02,Buff Patch 1.8.30 pada skill Guiding Wind menyebabkan lonjakan pick/ban Mathilda di M5,patch_changes;pro_match_evidence,patch_1.8.30_024_mathilda;match_ev_match-m5-ko-01-g1
+CLM-Q06-03-A,RAG-Q06-03,"MPL ID S12 didominasi utility tank jungler (Baxia, Fredrinn) untuk kontrol objektif",pro_match_evidence,match_ev_match-mpl-id-s12-r1m1-g1;match_ev_match-mpl-id-s12-r1m2-g1
+CLM-Q06-04-A,RAG-Q06-04,Penyesuaian beruntun mengurangi status must-ban Wanwan pada turnamen M4,pro_match_evidence,match_ev_match-m4-world-championship-r1m4-g2;match_ev_match-m4-world-championship-r2m1-g1

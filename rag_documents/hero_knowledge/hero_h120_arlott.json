@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "source": "hero_meta.csv",
+    "patch": "2.1.88",
+    "date": "2026-08-20",
+    "hero": "Arlott",
+    "source_type": "structured_feature_store",
+    "document_type": "hero_knowledge",
+    "role": "Fighter",
+    "tier": "C"
+  },
+  "document_id": "hero_kb_h120",
+  "title": "Hero Knowledge Profile: Arlott",
+  "text": "Hero: Arlott (ID: h120)\nPrimary Role: Fighter | Secondary: Assassin\nRecommended Lane: nan\nDamage Type: physical | Resource: none\nSpecialties: Charge, Burst\nBase Attributes (Lvl 1): HP=2628 (+200.0/lvl), Phys Atk=120 (+10.0/lvl), Phys Def=21, Magic Def=15, Move Speed=260\nCurrent Meta Tier: Tier C\nPro Tournament Stats: Win Rate=0.3333, Contest Rate=0.5789, Category=MEDIUM_CONTEST\nKey Counters: Nolan (100.0%)\nKey Synergies: Nolan (100.0%)\n"
+}

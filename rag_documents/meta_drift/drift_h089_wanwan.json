@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "source": "meta_drift.csv",
+    "patch": "2.1.88",
+    "date": "2026-08-20",
+    "hero": "Wanwan",
+    "source_type": "derived_drift_analytics",
+    "document_type": "meta_drift",
+    "shift_category": "META_COLLAPSE",
+    "tier_step_delta": 0
+  },
+  "document_id": "drift_h089_wanwan",
+  "title": "Meta Drift Analysis: Wanwan (D (Unchanged))",
+  "text": "Meta Drift Report: Wanwan (Role: Marksman, Lane: Gold)\nChronological Transition: Patch 1.8.44 -> Patch 2.1.88\nTier Evolution: D (Unchanged)\nContest Rate Shift: -72.98% (Pick Shift: -14.56%, Ban Shift: -58.42%)\nObserved Win Rate Shift: +0.00%\nDrift Magnitude Score: 29.19/100 | Classification: META_COLLAPSE\nCoaching Implication: Wanwan experienced a Meta Collapse. Priority in draft planning should be adjusted accordingly.\n"
+}

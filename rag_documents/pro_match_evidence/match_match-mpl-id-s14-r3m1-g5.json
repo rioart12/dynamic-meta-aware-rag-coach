@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.9.20",
+    "date": "2024-10-25",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "RED",
+    "tournament": "MPL Indonesia Season 14",
+    "match_id": "match-mpl-id-s14-r3m1-g5",
+    "season": "14",
+    "blue_team": "team liquid id",
+    "red_team": "rrq hoshi",
+    "blue_picks": "Hylos, Bane, Aurora, Harith, Mathilda",
+    "red_picks": "Phoveus, Hayabusa, Yve, Lunox, Khaleed"
+  },
+  "document_id": "match_ev_match-mpl-id-s14-r3m1-g5",
+  "title": "Match Evidence: match-mpl-id-s14-r3m1-g5 (RED Win)",
+  "text": "Competitive Tournament Match Evidence: match-mpl-id-s14-r3m1-g5\nTournament: MPL Indonesia Season 14 (Playoffs) | Format: BO5 (Game 5)\nDate: 2024-10-25 | Patch: 1.9.20\nDuration: 11:11 (671 seconds)\nBlue Side Team: team liquid id\n  - Blue Picks: Hylos, Bane, Aurora, Harith, Mathilda\n  - Blue Bans : Natan, Alpha, Chip, Franco, Kaja\nRed Side Team: rrq hoshi\n  - Red Picks : Phoveus, Hayabusa, Yve, Lunox, Khaleed\n  - Red Bans  : Fanny, Chou, Suyou, Hilda, Faramis\nResult: RED Side Victory (rrq hoshi won)\nKey Observation: rrq hoshi won on RED side executing the draft [Phoveus, Hayabusa, Yve, Lunox, Khaleed].\n"
+}

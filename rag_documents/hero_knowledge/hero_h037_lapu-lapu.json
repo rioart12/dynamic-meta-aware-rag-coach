@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "source": "hero_meta.csv",
+    "patch": "2.1.88",
+    "date": "2026-08-20",
+    "hero": "Lapu-Lapu",
+    "source_type": "structured_feature_store",
+    "document_type": "hero_knowledge",
+    "role": "Fighter",
+    "tier": "D"
+  },
+  "document_id": "hero_kb_h037",
+  "title": "Hero Knowledge Profile: Lapu-Lapu",
+  "text": "Hero: Lapu-Lapu (ID: h037)\nPrimary Role: Fighter | Secondary: None\nRecommended Lane: nan\nDamage Type: physical | Resource: none\nSpecialties: Chase, Burst\nBase Attributes (Lvl 1): HP=2628 (+213.29/lvl), Phys Atk=119 (+8.21/lvl), Phys Def=21, Magic Def=15, Move Speed=260\nCurrent Meta Tier: Tier D\nPro Tournament Stats: Win Rate=0.3636, Contest Rate=0.386, Category=MEDIUM_CONTEST\nKey Counters: Terizla (80.0%); Valentina (80.0%); Claude (100.0%); Baxia (100.0%)\nKey Synergies: Valentina (66.7%); Martis (50.0%); Claude (50.0%); Fredrinn (50.0%)\n"
+}

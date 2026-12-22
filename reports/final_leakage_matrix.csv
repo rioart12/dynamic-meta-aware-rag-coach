@@ -1,0 +1,59 @@
+feature_name,decision_stage,leakage_category,mitigation_protocol,audit_verification
+is_blue_win,POST_MATCH,FORBIDDEN,Eksklusi permanen dari X matrix. Target biner atau variabel pasca-pertandingan.,Memastikan kolom tidak masuk ke feature list saat pembuatan pipeline.
+blue_has_tank,PRE_MATCH,SAFE,Dihitung murni dari daftar nama hero yang di-pick tim di draft final.,Validasi bahwa pick berasal dari layar turn 1..20.
+red_has_tank,PRE_MATCH,SAFE,Dihitung murni dari daftar nama hero yang di-pick tim di draft final.,Validasi bahwa pick berasal dari layar turn 1..20.
+blue_has_fighter,PRE_MATCH,SAFE,Dihitung murni dari daftar nama hero yang di-pick tim di draft final.,Validasi bahwa pick berasal dari layar turn 1..20.
+red_has_fighter,PRE_MATCH,SAFE,Dihitung murni dari daftar nama hero yang di-pick tim di draft final.,Validasi bahwa pick berasal dari layar turn 1..20.
+blue_has_assassin,PRE_MATCH,SAFE,Dihitung murni dari daftar nama hero yang di-pick tim di draft final.,Validasi bahwa pick berasal dari layar turn 1..20.
+red_has_assassin,PRE_MATCH,SAFE,Dihitung murni dari daftar nama hero yang di-pick tim di draft final.,Validasi bahwa pick berasal dari layar turn 1..20.
+blue_has_mage,PRE_MATCH,SAFE,Dihitung murni dari daftar nama hero yang di-pick tim di draft final.,Validasi bahwa pick berasal dari layar turn 1..20.
+red_has_mage,PRE_MATCH,SAFE,Dihitung murni dari daftar nama hero yang di-pick tim di draft final.,Validasi bahwa pick berasal dari layar turn 1..20.
+blue_has_marksman,PRE_MATCH,SAFE,Dihitung murni dari daftar nama hero yang di-pick tim di draft final.,Validasi bahwa pick berasal dari layar turn 1..20.
+red_has_marksman,PRE_MATCH,SAFE,Dihitung murni dari daftar nama hero yang di-pick tim di draft final.,Validasi bahwa pick berasal dari layar turn 1..20.
+blue_has_support,PRE_MATCH,SAFE,Dihitung murni dari daftar nama hero yang di-pick tim di draft final.,Validasi bahwa pick berasal dari layar turn 1..20.
+red_has_support,PRE_MATCH,SAFE,Dihitung murni dari daftar nama hero yang di-pick tim di draft final.,Validasi bahwa pick berasal dari layar turn 1..20.
+blue_distinct_role_count,PRE_MATCH,SAFE,Dihitung murni dari daftar nama hero yang di-pick tim di draft final.,Validasi bahwa pick berasal dari layar turn 1..20.
+red_distinct_role_count,PRE_MATCH,SAFE,Dihitung murni dari daftar nama hero yang di-pick tim di draft final.,Validasi bahwa pick berasal dari layar turn 1..20.
+diff_distinct_role_count,PRE_MATCH,SAFE,Dihitung murni dari daftar nama hero yang di-pick tim di draft final.,Validasi bahwa pick berasal dari layar turn 1..20.
+blue_duplicate_roles,PRE_MATCH,SAFE,Dihitung murni dari daftar nama hero yang di-pick tim di draft final.,Validasi bahwa pick berasal dari layar turn 1..20.
+red_duplicate_roles,PRE_MATCH,SAFE,Dihitung murni dari daftar nama hero yang di-pick tim di draft final.,Validasi bahwa pick berasal dari layar turn 1..20.
+blue_tier_s_count,PRE_DRAFT,CONDITIONAL,Gunakan tier list snapshot yang dirilis sebelum tanggal match berlangsung.,Filter metadata snapshot_date <= match_date.
+blue_tier_a_count,PRE_DRAFT,CONDITIONAL,Gunakan tier list snapshot yang dirilis sebelum tanggal match berlangsung.,Filter metadata snapshot_date <= match_date.
+red_tier_s_count,PRE_DRAFT,CONDITIONAL,Gunakan tier list snapshot yang dirilis sebelum tanggal match berlangsung.,Filter metadata snapshot_date <= match_date.
+red_tier_a_count,PRE_DRAFT,CONDITIONAL,Gunakan tier list snapshot yang dirilis sebelum tanggal match berlangsung.,Filter metadata snapshot_date <= match_date.
+diff_tier_s_count,PRE_DRAFT,CONDITIONAL,Gunakan tier list snapshot yang dirilis sebelum tanggal match berlangsung.,Filter metadata snapshot_date <= match_date.
+diff_tier_s_a_count,PRE_DRAFT,CONDITIONAL,Gunakan tier list snapshot yang dirilis sebelum tanggal match berlangsung.,Filter metadata snapshot_date <= match_date.
+blue_total_base_hp,PRE_DRAFT,SAFE,Atribut statis bawaan game level-1 dari database hero.,Statistik statis tidak berubah selama pertandingan berlangsung.
+red_total_base_hp,PRE_DRAFT,SAFE,Atribut statis bawaan game level-1 dari database hero.,Statistik statis tidak berubah selama pertandingan berlangsung.
+diff_total_base_hp,PRE_DRAFT,SAFE,Atribut statis bawaan game level-1 dari database hero.,Statistik statis tidak berubah selama pertandingan berlangsung.
+blue_total_phys_atk,PRE_DRAFT,SAFE,Atribut statis bawaan game level-1 dari database hero.,Statistik statis tidak berubah selama pertandingan berlangsung.
+red_total_phys_atk,PRE_DRAFT,SAFE,Atribut statis bawaan game level-1 dari database hero.,Statistik statis tidak berubah selama pertandingan berlangsung.
+diff_total_phys_atk,PRE_DRAFT,SAFE,Atribut statis bawaan game level-1 dari database hero.,Statistik statis tidak berubah selama pertandingan berlangsung.
+blue_avg_pro_wr,PRE_DRAFT,CONDITIONAL,Wajib dihitung hanya dari turnamen masa lalu (expanding window t < t_match).,Audit temporal timestamp memastikan statistik tidak mengikutsertakan match uji.
+red_avg_pro_wr,PRE_DRAFT,CONDITIONAL,Wajib dihitung hanya dari turnamen masa lalu (expanding window t < t_match).,Audit temporal timestamp memastikan statistik tidak mengikutsertakan match uji.
+diff_avg_pro_wr,PRE_DRAFT,CONDITIONAL,Wajib dihitung hanya dari turnamen masa lalu (expanding window t < t_match).,Audit temporal timestamp memastikan statistik tidak mengikutsertakan match uji.
+blue_avg_pro_contest_rate,PRE_DRAFT,CONDITIONAL,Wajib dihitung hanya dari turnamen masa lalu (expanding window t < t_match).,Audit temporal timestamp memastikan statistik tidak mengikutsertakan match uji.
+red_avg_pro_contest_rate,PRE_DRAFT,CONDITIONAL,Wajib dihitung hanya dari turnamen masa lalu (expanding window t < t_match).,Audit temporal timestamp memastikan statistik tidak mengikutsertakan match uji.
+diff_avg_pro_contest_rate,PRE_DRAFT,CONDITIONAL,Wajib dihitung hanya dari turnamen masa lalu (expanding window t < t_match).,Audit temporal timestamp memastikan statistik tidak mengikutsertakan match uji.
+blue_buffed_count,PRE_DRAFT,SAFE,Berasal dari catatan rilis resmi patch yang aktif saat turnamen.,Patch notes terbit sebelum pembukaan turnamen.
+red_buffed_count,PRE_DRAFT,SAFE,Berasal dari catatan rilis resmi patch yang aktif saat turnamen.,Patch notes terbit sebelum pembukaan turnamen.
+blue_nerfed_count,PRE_DRAFT,SAFE,Berasal dari catatan rilis resmi patch yang aktif saat turnamen.,Patch notes terbit sebelum pembukaan turnamen.
+red_nerfed_count,PRE_DRAFT,SAFE,Berasal dari catatan rilis resmi patch yang aktif saat turnamen.,Patch notes terbit sebelum pembukaan turnamen.
+blue_adjusted_count,PRE_DRAFT,SAFE,Berasal dari catatan rilis resmi patch yang aktif saat turnamen.,Patch notes terbit sebelum pembukaan turnamen.
+red_adjusted_count,PRE_DRAFT,SAFE,Berasal dari catatan rilis resmi patch yang aktif saat turnamen.,Patch notes terbit sebelum pembukaan turnamen.
+diff_buffed_count,PRE_DRAFT,SAFE,Berasal dari catatan rilis resmi patch yang aktif saat turnamen.,Patch notes terbit sebelum pembukaan turnamen.
+diff_nerfed_count,PRE_DRAFT,SAFE,Berasal dari catatan rilis resmi patch yang aktif saat turnamen.,Patch notes terbit sebelum pembukaan turnamen.
+blue_counter_hits,PRE_MATCH,CONDITIONAL,Matriks counter hanya boleh bersumber dari data historis sebelum match.,Verifikasi pairwise lookup tidak membaca hasil match berjalan.
+red_counter_hits,PRE_MATCH,CONDITIONAL,Matriks counter hanya boleh bersumber dari data historis sebelum match.,Verifikasi pairwise lookup tidak membaca hasil match berjalan.
+net_counter_advantage,PRE_MATCH,SAFE,Fitur pre-match standar.,Pemeriksaan tanggal dan ketersediaan pre-match.
+blue_meta_strength_idx,PRE_MATCH,CONDITIONAL,Matriks counter hanya boleh bersumber dari data historis sebelum match.,Verifikasi pairwise lookup tidak membaca hasil match berjalan.
+red_meta_strength_idx,PRE_MATCH,CONDITIONAL,Matriks counter hanya boleh bersumber dari data historis sebelum match.,Verifikasi pairwise lookup tidak membaca hasil match berjalan.
+diff_meta_strength_idx,PRE_MATCH,CONDITIONAL,Matriks counter hanya boleh bersumber dari data historis sebelum match.,Verifikasi pairwise lookup tidak membaca hasil match berjalan.
+duration_seconds,POST_MATCH,FORBIDDEN,Eksklusi permanen dari X matrix. Target biner atau variabel pasca-pertandingan.,Memastikan kolom tidak masuk ke feature list saat pembuatan pipeline.
+winner_team_name,POST_MATCH,FORBIDDEN,Eksklusi permanen dari X matrix. Target biner atau variabel pasca-pertandingan.,Memastikan kolom tidak masuk ke feature list saat pembuatan pipeline.
+winner_side,POST_MATCH,FORBIDDEN,Eksklusi permanen dari X matrix. Target biner atau variabel pasca-pertandingan.,Memastikan kolom tidak masuk ke feature list saat pembuatan pipeline.
+series_score,POST_MATCH,FORBIDDEN,Eksklusi permanen dari X matrix. Target biner atau variabel pasca-pertandingan.,Memastikan kolom tidak masuk ke feature list saat pembuatan pipeline.
+first_blood_side,POST_MATCH,FORBIDDEN,First blood terjadi di dalam pertandingan setelah match dimulai.,Variabel telemetri in-game dieliminasi dari sistem input coaching/prediction.
+total_turret_kills,POST_MATCH,FORBIDDEN,Total turret hancur pasca pertandingan.,Variabel telemetri in-game dieliminasi dari sistem input coaching/prediction.
+total_lord_kills,POST_MATCH,FORBIDDEN,Objektif Lord in-game.,Variabel telemetri in-game dieliminasi dari sistem input coaching/prediction.
+team_gold_differential,POST_MATCH,FORBIDDEN,Selisih gold in-game.,Variabel telemetri in-game dieliminasi dari sistem input coaching/prediction.

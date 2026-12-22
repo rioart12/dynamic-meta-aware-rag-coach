@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.7.44",
+    "date": "2023-01-12",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "BLUE",
+    "tournament": "M4 World Championship",
+    "match_id": "match-m4-world-championship-r4m1-g4",
+    "season": "4",
+    "blue_team": "ECHO",
+    "red_team": "Onic Esports",
+    "blue_picks": "Dyrroth, Fredrinn, Lylia, Beatrix, Chou",
+    "red_picks": "Gloo, Joy, Faramis, Claude, Mathilda"
+  },
+  "document_id": "match_ev_match-m4-world-championship-r4m1-g4",
+  "title": "Match Evidence: match-m4-world-championship-r4m1-g4 (BLUE Win)",
+  "text": "Competitive Tournament Match Evidence: match-m4-world-championship-r4m1-g4\nTournament: M4 World Championship (Knockout Stage) | Format: BO5 (Game 4)\nDate: 2023-01-12 | Patch: 1.7.44\nDuration: 21:37 (1297 seconds)\nBlue Side Team: ECHO\n  - Blue Picks: Dyrroth, Fredrinn, Lylia, Beatrix, Chou\n  - Blue Bans : Fanny, Hayabusa, Ling, Aamon, Martis\nRed Side Team: Onic Esports\n  - Red Picks : Gloo, Joy, Faramis, Claude, Mathilda\n  - Red Bans  : Wanwan, Karrie, Yve, Harith, Lesley\nResult: BLUE Side Victory (ECHO won)\nKey Observation: ECHO won on BLUE side executing the draft [Dyrroth, Fredrinn, Lylia, Beatrix, Chou].\n"
+}

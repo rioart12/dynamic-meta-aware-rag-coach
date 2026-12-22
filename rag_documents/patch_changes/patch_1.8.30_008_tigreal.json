@@ -1,0 +1,14 @@
+{
+  "metadata": {
+    "source": "mlbb_api/patches/1.8.30",
+    "patch": "1.8.30",
+    "date": "2023-11-07",
+    "hero": "Tigreal",
+    "source_type": "official_patch_notes",
+    "document_type": "patch_changes",
+    "change_type": "ADJUSTMENT"
+  },
+  "document_id": "patch_1.8.30_008_tigreal",
+  "title": "Patch 1.8.30 - Tigreal (ADJUSTMENT)",
+  "text": "Patch 1.8.30 Balance Adjustment for HERO: Tigreal\nRelease Date: 2023-11-07 | Season: 30\nAdjustment Type: ADJUSTMENT\nDeveloper Rationale / Summary: Tigreal is a Tank hero with one of the best chain control combos in the game, and we tried to make it easier for his opponents to deal with his Ultimate. But it seems we made it too easy. So, we'll adjust his Ultimate - it can still be interrupted, but only by enemy heroes who are not affected by his Ultimate.\nStat & Skill Detail Changes: Skill 2 - Sacred Hammer Cooldown: 12.5-10s → 16-13s Ultimate - Implosion Cooldown: 45-37s → 55-45s New Effect: The first pull also stuns enemies, but it can't be u\n"
+}

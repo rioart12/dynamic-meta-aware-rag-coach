@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.7.44",
+    "date": "2023-01-11",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "RED",
+    "tournament": "M4 World Championship",
+    "match_id": "match-m4-world-championship-r3m1-g5",
+    "season": "4",
+    "blue_team": "Incendio Supremacy",
+    "red_team": "Falcon Esports",
+    "blue_picks": "Joy, Hayabusa, Lylia, Clint, Gloo",
+    "red_picks": "Lapu-Lapu, Ling, Valentina, Lunox, Chou"
+  },
+  "document_id": "match_ev_match-m4-world-championship-r3m1-g5",
+  "title": "Match Evidence: match-m4-world-championship-r3m1-g5 (RED Win)",
+  "text": "Competitive Tournament Match Evidence: match-m4-world-championship-r3m1-g5\nTournament: M4 World Championship (Knockout Stage) | Format: BO5 (Game 5)\nDate: 2023-01-11 | Patch: 1.7.44\nDuration: 16:35 (995 seconds)\nBlue Side Team: Incendio Supremacy\n  - Blue Picks: Joy, Hayabusa, Lylia, Clint, Gloo\n  - Blue Bans : Faramis, Harith, Karrie, Martis, Atlas\nRed Side Team: Falcon Esports\n  - Red Picks : Lapu-Lapu, Ling, Valentina, Lunox, Chou\n  - Red Bans  : Pharsa, Wanwan, Kaja, Estes, Beatrix\nResult: RED Side Victory (Falcon Esports won)\nKey Observation: Falcon Esports won on RED side executing the draft [Lapu-Lapu, Ling, Valentina, Lunox, Chou].\n"
+}

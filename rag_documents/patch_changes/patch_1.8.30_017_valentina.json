@@ -1,0 +1,14 @@
+{
+  "metadata": {
+    "source": "mlbb_api/patches/1.8.30",
+    "patch": "1.8.30",
+    "date": "2023-11-07",
+    "hero": "Valentina",
+    "source_type": "official_patch_notes",
+    "document_type": "patch_changes",
+    "change_type": "ADJUSTMENT"
+  },
+  "document_id": "patch_1.8.30_017_valentina",
+  "title": "Patch 1.8.30 - Valentina (ADJUSTMENT)",
+  "text": "Patch 1.8.30 Balance Adjustment for HERO: Valentina\nRelease Date: 2023-11-07 | Season: 30\nAdjustment Type: ADJUSTMENT\nDeveloper Rationale / Summary: After several rounds of nerfs, Valentina's powerful Ultimate still makes her an irreplaceable choice in high-level matches and tournaments. This time around, we're increasing her Ultimate's cooldown once again in hopes of improving the use rate of other Mages in high-rank plays.\nStat & Skill Detail Changes: Ultimate - I Am You Cooldown: The stolen Ultimate's cooldown is 120%-100% → 120% (at all levels) of the target's cooldown\n"
+}

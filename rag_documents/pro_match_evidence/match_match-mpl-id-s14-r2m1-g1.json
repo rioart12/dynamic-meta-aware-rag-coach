@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.9.20",
+    "date": "2024-10-24",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "BLUE",
+    "tournament": "MPL Indonesia Season 14",
+    "match_id": "match-mpl-id-s14-r2m1-g1",
+    "season": "14",
+    "blue_team": "team liquid id",
+    "red_team": "btr",
+    "blue_picks": "Hilda, Alpha, Zhuxin, Bruno, Mathilda",
+    "red_picks": "Hylos, Hayabusa, Valentina, Beatrix, Kaja"
+  },
+  "document_id": "match_ev_match-mpl-id-s14-r2m1-g1",
+  "title": "Match Evidence: match-mpl-id-s14-r2m1-g1 (BLUE Win)",
+  "text": "Competitive Tournament Match Evidence: match-mpl-id-s14-r2m1-g1\nTournament: MPL Indonesia Season 14 (Playoffs) | Format: BO5 (Game 1)\nDate: 2024-10-24 | Patch: 1.9.20\nDuration: 13:55 (835 seconds)\nBlue Side Team: team liquid id\n  - Blue Picks: Hilda, Alpha, Zhuxin, Bruno, Mathilda\n  - Blue Bans : Wanwan, Phoveus, Angela, Natan, Harith\nRed Side Team: btr\n  - Red Picks : Hylos, Hayabusa, Valentina, Beatrix, Kaja\n  - Red Bans  : Fanny, Suyou, Chip, Gatotkaca, Ruby\nResult: BLUE Side Victory (team liquid id won)\nKey Observation: team liquid id won on BLUE side executing the draft [Hilda, Alpha, Zhuxin, Bruno, Mathilda].\n"
+}

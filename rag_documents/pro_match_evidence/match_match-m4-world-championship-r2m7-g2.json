@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.7.44",
+    "date": "2023-01-10",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "BLUE",
+    "tournament": "M4 World Championship",
+    "match_id": "match-m4-world-championship-r2m7-g2",
+    "season": "4",
+    "blue_team": "The Valley",
+    "red_team": "Todak",
+    "blue_picks": "Joy, Barats, Faramis, Beatrix, Lolita",
+    "red_picks": "Esmeralda, Ling, Valentina, Lunox, Hilda"
+  },
+  "document_id": "match_ev_match-m4-world-championship-r2m7-g2",
+  "title": "Match Evidence: match-m4-world-championship-r2m7-g2 (BLUE Win)",
+  "text": "Competitive Tournament Match Evidence: match-m4-world-championship-r2m7-g2\nTournament: M4 World Championship (Knockout Stage) | Format: BO3 (Game 2)\nDate: 2023-01-10 | Patch: 1.7.44\nDuration: 20:15 (1215 seconds)\nBlue Side Team: The Valley\n  - Blue Picks: Joy, Barats, Faramis, Beatrix, Lolita\n  - Blue Bans : Fanny, Kaja, Wanwan, Benedetta, Yz\nRed Side Team: Todak\n  - Red Picks : Esmeralda, Ling, Valentina, Lunox, Hilda\n  - Red Bans  : Yve, Gloo, Karrie, Fredrinn, Akai\nResult: BLUE Side Victory (The Valley won)\nKey Observation: The Valley won on BLUE side executing the draft [Joy, Barats, Faramis, Beatrix, Lolita].\n"
+}

@@ -1,0 +1,9 @@
+retrieval_method,K,total_documents_retrieved,future_documents_count,future_document_leakage_rate,future_patch_count,future_patch_leakage_rate,is_leakage_free
+Static RAG,1,24,8,0.3333,8,0.3333,False
+Static RAG,3,72,21,0.2917,19,0.2639,False
+Static RAG,5,120,33,0.275,30,0.25,False
+Static RAG,10,240,67,0.2792,63,0.2625,False
+Dynamic RAG,1,24,0,0.0,0,0.0,True
+Dynamic RAG,3,72,0,0.0,0,0.0,True
+Dynamic RAG,5,120,0,0.0,0,0.0,True
+Dynamic RAG,10,240,0,0.0,0,0.0,True

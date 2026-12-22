@@ -1,0 +1,14 @@
+{
+  "metadata": {
+    "source": "mlbb_api/patches/1.8.30",
+    "patch": "1.8.30",
+    "date": "2023-11-07",
+    "hero": "Baxia",
+    "source_type": "official_patch_notes",
+    "document_type": "patch_changes",
+    "change_type": "ADJUSTMENT"
+  },
+  "document_id": "patch_1.8.30_030_baxia",
+  "title": "Patch 1.8.30 - Baxia (ADJUSTMENT)",
+  "text": "Patch 1.8.30 Balance Adjustment for HERO: Baxia\nRelease Date: 2023-11-07 | Season: 30\nAdjustment Type: ADJUSTMENT\nDeveloper Rationale / Summary: The stun duration increase we introduced made Baxia's 1st Skill too good of an initiation skill in the early-to-mid game, so we're increasing its cooldown time.\nStat & Skill Detail Changes: Skill 1 - Shield Unity Cooldown: 15-12s → 18-15s\n"
+}

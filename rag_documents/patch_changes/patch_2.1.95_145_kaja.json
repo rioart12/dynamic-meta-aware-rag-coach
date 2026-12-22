@@ -1,0 +1,14 @@
+{
+  "metadata": {
+    "source": "mlbb_api/patches/2.1.95",
+    "patch": "2.1.95",
+    "date": "2026-08-04",
+    "hero": "Kaja",
+    "source_type": "official_patch_notes",
+    "document_type": "patch_changes",
+    "change_type": "REVAMP"
+  },
+  "document_id": "patch_2.1.95_145_kaja",
+  "title": "Patch 2.1.95 - Kaja (REVAMP)",
+  "text": "Patch 2.1.95 Balance Adjustment for HERO: Kaja\nRelease Date: 2026-08-04 | Season: 35\nAdjustment Type: REVAMP\nDeveloper Rationale / Summary: Hero Feature: A highly mobile control Support who masters Primal Lightning to soar freely across the battlefield.\nStat & Skill Detail Changes: Passive - {{ai|Kaja|Wings of Lightning\n"
+}

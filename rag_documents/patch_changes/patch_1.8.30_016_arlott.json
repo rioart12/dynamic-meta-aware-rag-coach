@@ -1,0 +1,14 @@
+{
+  "metadata": {
+    "source": "mlbb_api/patches/1.8.30",
+    "patch": "1.8.30",
+    "date": "2023-11-07",
+    "hero": "Arlott",
+    "source_type": "official_patch_notes",
+    "document_type": "patch_changes",
+    "change_type": "ADJUSTMENT"
+  },
+  "document_id": "patch_1.8.30_016_arlott",
+  "title": "Patch 1.8.30 - Arlott (ADJUSTMENT)",
+  "text": "Patch 1.8.30 Balance Adjustment for HERO: Arlott\nRelease Date: 2023-11-07 | Season: 30\nAdjustment Type: ADJUSTMENT\nDeveloper Rationale / Summary: The buff from the last patch didn't meet our expectations. We'll continue to buff their damage.\nStat & Skill Detail Changes: Skill 2 - Vengeance Base Damage: 110-310 → 135-335\n"
+}

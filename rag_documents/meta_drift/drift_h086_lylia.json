@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "source": "meta_drift.csv",
+    "patch": "2.1.88",
+    "date": "2026-08-20",
+    "hero": "Lylia",
+    "source_type": "derived_drift_analytics",
+    "document_type": "meta_drift",
+    "shift_category": "META_COLLAPSE",
+    "tier_step_delta": 0
+  },
+  "document_id": "drift_h086_lylia",
+  "title": "Meta Drift Analysis: Lylia (B (Unchanged))",
+  "text": "Meta Drift Report: Lylia (Role: Mage, Lane: Mid)\nChronological Transition: Patch 1.8.44 -> Patch 2.1.88\nTier Evolution: B (Unchanged)\nContest Rate Shift: -46.67% (Pick Shift: -26.84%, Ban Shift: -19.82%)\nObserved Win Rate Shift: +0.00%\nDrift Magnitude Score: 18.67/100 | Classification: META_COLLAPSE\nCoaching Implication: Lylia experienced a Meta Collapse. Priority in draft planning should be adjusted accordingly.\n"
+}

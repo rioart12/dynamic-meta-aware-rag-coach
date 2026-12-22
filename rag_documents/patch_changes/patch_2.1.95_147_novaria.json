@@ -1,0 +1,14 @@
+{
+  "metadata": {
+    "source": "mlbb_api/patches/2.1.95",
+    "patch": "2.1.95",
+    "date": "2026-08-04",
+    "hero": "Novaria",
+    "source_type": "official_patch_notes",
+    "document_type": "patch_changes",
+    "change_type": "BUFF"
+  },
+  "document_id": "patch_2.1.95_147_novaria",
+  "title": "Patch 2.1.95 - Novaria (BUFF)",
+  "text": "Patch 2.1.95 Balance Adjustment for HERO: Novaria\nRelease Date: 2026-08-04 | Season: 35\nAdjustment Type: BUFF\nDeveloper Rationale / Summary: We've noticed that Novaria's Skill 2 had too large a gap between average and high-level performance. To address this, we've made it easier to use effectively without lowering its high-end potential.\nStat & Skill Detail Changes: Skill 2 - Astral Recall {{TextID|buff\n"
+}

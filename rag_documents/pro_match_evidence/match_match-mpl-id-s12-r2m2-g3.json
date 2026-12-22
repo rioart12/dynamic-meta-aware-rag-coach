@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.8.20",
+    "date": "2023-10-15",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "RED",
+    "tournament": "MPL Indonesia Season 12",
+    "match_id": "match-mpl-id-s12-r2m2-g3",
+    "season": "12",
+    "blue_team": "Bigetron Alpha",
+    "red_team": "onic esports",
+    "blue_picks": "Paquito, Baxia, Novaria, Brody, Edith",
+    "red_picks": "Dyrroth, Lancelot, Valentina, Irithel, Rafaela"
+  },
+  "document_id": "match_ev_match-mpl-id-s12-r2m2-g3",
+  "title": "Match Evidence: match-mpl-id-s12-r2m2-g3 (RED Win)",
+  "text": "Competitive Tournament Match Evidence: match-mpl-id-s12-r2m2-g3\nTournament: MPL Indonesia Season 12 (Playoffs) | Format: BO3 (Game 3)\nDate: 2023-10-15 | Patch: 1.8.20\nDuration: 20:16 (1216 seconds)\nBlue Side Team: Bigetron Alpha\n  - Blue Picks: Paquito, Baxia, Novaria, Brody, Edith\n  - Blue Bans : Kadita, Fredrinn, Fanny, Kaja, Yu Zhong\nRed Side Team: onic esports\n  - Red Picks : Dyrroth, Lancelot, Valentina, Irithel, Rafaela\n  - Red Bans  : Mathilda, Angela, Joy, Ixia, Beatrix\nResult: RED Side Victory (onic esports won)\nKey Observation: onic esports won on RED side executing the draft [Dyrroth, Lancelot, Valentina, Irithel, Rafaela].\n"
+}

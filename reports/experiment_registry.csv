@@ -1,0 +1,8 @@
+experiment_id,experiment_name,data_source,features,target,temporal_protocol,leakage_control,status,training_allowed
+EXP-01-BASELINE-MAJ,Zero-Intelligence Majority Class Baseline,matches.csv (M5 Knockout),None (Static Predictor),is_blue_win,Chronological Full-Set Evaluation,Zero Leakage (Target Independent),EVALUATED_NON_ML,False
+EXP-02-BASELINE-RAND,Empirical Class Probability Random Guess,matches.csv,Marginal Blue Win Rate (0.4737),is_blue_win,Theoretical Expectation,Zero Leakage,EVALUATED_NON_ML,False
+EXP-03-BASELINE-HEURISTIC,Non-ML Draft Quality Score Heuristic,matches.csv + hero_meta.csv,Pro Pick Rate + Ban Rate + Win Rate,is_blue_win,Pre-match Metric Aggregation,OOF Warning Noted,EVALUATED_NON_ML,False
+EXP-04-XGBOOST-STATIC,Scenario A: Static Knowledge XGBoost,candidate_features.csv,18 Static Base & Role Indicator Features,is_blue_win,Chronological Walk-Forward,Pre-draft Clean Boundary,PLANNED_ON_HOLD,False
+EXP-05-XGBOOST-PATCH,Scenario B: Patch-Aware XGBoost,candidate_features.csv,26 Static + Patch Note Adjustment Features,is_blue_win,Chronological Walk-Forward,Patch Date Pre-Match Check,PLANNED_ON_HOLD,False
+EXP-06-XGBOOST-DYNAMIC,Scenario C: Dynamic Meta XGBoost,candidate_features.csv,50 Comprehensive Dynamic Features,is_blue_win,Chronological Walk-Forward,OOF Target Encoding Enforced,PLANNED_ON_HOLD,False
+EXP-07-RAG-COACH-EVAL,Dynamic RAG + SHAP Coaching Case Evaluation,rag_documents/ + coaching_cases.json,Retrieved Grounded Excerpts + Attribution Vector,Coaching Recommendation Consistency & Faithfulness,Timestamp-Aware Retrieval Filter,Rule-Based Date <= Query Date,PLANNED_ON_HOLD,False

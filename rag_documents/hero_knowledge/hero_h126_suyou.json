@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "source": "hero_meta.csv",
+    "patch": "2.1.88",
+    "date": "2026-08-20",
+    "hero": "Suyou",
+    "source_type": "structured_feature_store",
+    "document_type": "hero_knowledge",
+    "role": "Fighter",
+    "tier": "C"
+  },
+  "document_id": "hero_kb_h126",
+  "title": "Hero Knowledge Profile: Suyou",
+  "text": "Hero: Suyou (ID: h126)\nPrimary Role: Fighter | Secondary: Assassin\nRecommended Lane: Jungle\nDamage Type: physical | Resource: none\nSpecialties: Chase, Burst\nBase Attributes (Lvl 1): HP=2549 (+147.0/lvl), Phys Atk=124 (+11.79/lvl), Phys Def=16, Magic Def=15, Move Speed=225\nCurrent Meta Tier: Tier C\nPro Tournament Stats: Win Rate=nan, Contest Rate=nan, Category=nan\nKey Counters: No hard counters recorded\nKey Synergies: No established synergies recorded\n"
+}

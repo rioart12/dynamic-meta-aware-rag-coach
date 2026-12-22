@@ -1,0 +1,51 @@
+feature,available_before_draft,available_during_draft,available_before_match,available_after_match,leakage_risk,reason
+is_blue_win,False,False,False,True,CRITICAL_TARGET,Target label biner eksplisit. Dilarang dijadikan input X.
+blue_has_tank,False,True,True,True,NONE,Dihitung dari hero yang teramati di layar pick/ban sebelum match dimulai.
+red_has_tank,False,True,True,True,NONE,Dihitung dari hero yang teramati di layar pick/ban sebelum match dimulai.
+blue_has_fighter,False,True,True,True,NONE,Dihitung dari hero yang teramati di layar pick/ban sebelum match dimulai.
+red_has_fighter,False,True,True,True,NONE,Dihitung dari hero yang teramati di layar pick/ban sebelum match dimulai.
+blue_has_assassin,False,True,True,True,NONE,Dihitung dari hero yang teramati di layar pick/ban sebelum match dimulai.
+red_has_assassin,False,True,True,True,NONE,Dihitung dari hero yang teramati di layar pick/ban sebelum match dimulai.
+blue_has_mage,False,True,True,True,NONE,Dihitung dari hero yang teramati di layar pick/ban sebelum match dimulai.
+red_has_mage,False,True,True,True,NONE,Dihitung dari hero yang teramati di layar pick/ban sebelum match dimulai.
+blue_has_marksman,False,True,True,True,NONE,Dihitung dari hero yang teramati di layar pick/ban sebelum match dimulai.
+red_has_marksman,False,True,True,True,NONE,Dihitung dari hero yang teramati di layar pick/ban sebelum match dimulai.
+blue_has_support,False,True,True,True,NONE,Dihitung dari hero yang teramati di layar pick/ban sebelum match dimulai.
+red_has_support,False,True,True,True,NONE,Dihitung dari hero yang teramati di layar pick/ban sebelum match dimulai.
+blue_distinct_role_count,False,True,True,True,NONE,Dihitung dari hero yang teramati di layar pick/ban sebelum match dimulai.
+red_distinct_role_count,False,True,True,True,NONE,Dihitung dari hero yang teramati di layar pick/ban sebelum match dimulai.
+diff_distinct_role_count,False,True,True,True,NONE,Dihitung dari hero yang teramati di layar pick/ban sebelum match dimulai.
+blue_duplicate_roles,False,True,True,True,NONE,Dihitung dari hero yang teramati di layar pick/ban sebelum match dimulai.
+red_duplicate_roles,False,True,True,True,NONE,Dihitung dari hero yang teramati di layar pick/ban sebelum match dimulai.
+blue_tier_s_count,True,True,True,True,LOW_IF_HISTORICAL,Tersedia pre-draft jika menggunakan tier list yang rilis sebelum tanggal match.
+blue_tier_a_count,True,True,True,True,LOW_IF_HISTORICAL,Tersedia pre-draft jika menggunakan tier list yang rilis sebelum tanggal match.
+red_tier_s_count,True,True,True,True,LOW_IF_HISTORICAL,Tersedia pre-draft jika menggunakan tier list yang rilis sebelum tanggal match.
+red_tier_a_count,True,True,True,True,LOW_IF_HISTORICAL,Tersedia pre-draft jika menggunakan tier list yang rilis sebelum tanggal match.
+diff_tier_s_count,True,True,True,True,LOW_IF_HISTORICAL,Tersedia pre-draft jika menggunakan tier list yang rilis sebelum tanggal match.
+diff_tier_s_a_count,True,True,True,True,LOW_IF_HISTORICAL,Tersedia pre-draft jika menggunakan tier list yang rilis sebelum tanggal match.
+blue_total_base_hp,True,True,True,True,NONE,Atribut game dasar level-1 statis dari Build Analyser. Bebas leakage.
+red_total_base_hp,True,True,True,True,NONE,Atribut game dasar level-1 statis dari Build Analyser. Bebas leakage.
+diff_total_base_hp,True,True,True,True,NONE,Atribut game dasar level-1 statis dari Build Analyser. Bebas leakage.
+blue_total_phys_atk,True,True,True,True,NONE,Atribut game dasar level-1 statis dari Build Analyser. Bebas leakage.
+red_total_phys_atk,True,True,True,True,NONE,Atribut game dasar level-1 statis dari Build Analyser. Bebas leakage.
+diff_total_phys_atk,True,True,True,True,NONE,Atribut game dasar level-1 statis dari Build Analyser. Bebas leakage.
+blue_avg_pro_wr,True,True,True,True,MEDIUM_IN_SAMPLE,Berpotensi in-sample leakage jika rata-rata winrate dihitung mengikutsertakan match uji.
+red_avg_pro_wr,True,True,True,True,MEDIUM_IN_SAMPLE,Berpotensi in-sample leakage jika rata-rata winrate dihitung mengikutsertakan match uji.
+diff_avg_pro_wr,True,True,True,True,MEDIUM_IN_SAMPLE,Berpotensi in-sample leakage jika rata-rata winrate dihitung mengikutsertakan match uji.
+blue_avg_pro_contest_rate,True,True,True,True,MEDIUM_IN_SAMPLE,Berpotensi in-sample leakage jika rata-rata winrate dihitung mengikutsertakan match uji.
+red_avg_pro_contest_rate,True,True,True,True,MEDIUM_IN_SAMPLE,Berpotensi in-sample leakage jika rata-rata winrate dihitung mengikutsertakan match uji.
+diff_avg_pro_contest_rate,True,True,True,True,MEDIUM_IN_SAMPLE,Berpotensi in-sample leakage jika rata-rata winrate dihitung mengikutsertakan match uji.
+blue_buffed_count,True,True,True,True,NONE,Berasal dari official patch notes aktif yang dirilis developer sebelum turnamen.
+red_buffed_count,True,True,True,True,NONE,Berasal dari official patch notes aktif yang dirilis developer sebelum turnamen.
+blue_nerfed_count,True,True,True,True,NONE,Berasal dari official patch notes aktif yang dirilis developer sebelum turnamen.
+red_nerfed_count,True,True,True,True,NONE,Berasal dari official patch notes aktif yang dirilis developer sebelum turnamen.
+blue_adjusted_count,True,True,True,True,NONE,Berasal dari official patch notes aktif yang dirilis developer sebelum turnamen.
+red_adjusted_count,True,True,True,True,NONE,Berasal dari official patch notes aktif yang dirilis developer sebelum turnamen.
+diff_buffed_count,True,True,True,True,NONE,Berasal dari official patch notes aktif yang dirilis developer sebelum turnamen.
+diff_nerfed_count,True,True,True,True,NONE,Berasal dari official patch notes aktif yang dirilis developer sebelum turnamen.
+blue_counter_hits,False,True,True,True,MEDIUM_IF_UNFILTERED,Dihitung dari matrix matchup head-to-head. Harus menggunakan data retrospektif.
+red_counter_hits,False,True,True,True,MEDIUM_IF_UNFILTERED,Dihitung dari matrix matchup head-to-head. Harus menggunakan data retrospektif.
+net_counter_advantage,False,True,True,True,LOW,Fitur turunan pre-match.
+blue_meta_strength_idx,False,True,True,True,MEDIUM_IF_UNFILTERED,Dihitung dari matrix matchup head-to-head. Harus menggunakan data retrospektif.
+red_meta_strength_idx,False,True,True,True,MEDIUM_IF_UNFILTERED,Dihitung dari matrix matchup head-to-head. Harus menggunakan data retrospektif.
+diff_meta_strength_idx,False,True,True,True,MEDIUM_IF_UNFILTERED,Dihitung dari matrix matchup head-to-head. Harus menggunakan data retrospektif.

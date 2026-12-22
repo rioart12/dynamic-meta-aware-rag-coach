@@ -1,0 +1,44 @@
+{
+  "query_id": "E06D-Q02-03",
+  "sub_experiment": "E06-D_Hard_Negative",
+  "query_type": "Counter Recommendation",
+  "query_date": "2024-10-27",
+  "target_patch": "1.9.20",
+  "query_text": "Pharsa and Vexana mid lane artillery counter against Faramis Cult Altar in MPL S14 patch 1.9.20",
+  "retrieval_method": "dynamic_meta_aware",
+  "evidence": [
+    {
+      "document_id": "match_ev_match-mpl-id-s14-r4m1-g1",
+      "rank": 1,
+      "score": 0.8575,
+      "source": "matches_extended.csv",
+      "date": "2024-10-27",
+      "patch": "1.9.20",
+      "source_type": "esports_match_record",
+      "title": "Match Evidence: match-mpl-id-s14-r4m1-g1 (BLUE Win)",
+      "text": "Competitive Tournament Match Evidence: match-mpl-id-s14-r4m1-g1\nTournament: MPL Indonesia Season 14 (Playoffs) | Format: BO7 (Game 1)\nDate: 2024-10-27 | Patch: 1.9.20\nDuration: 13:23 (803 seconds)\nBlue Side Team: team liquid id\n  - Blue Picks: Hilda, Alpha, Pharsa, Beatrix, Chip\n  - Blue Bans : Edith, Phoveus, Mathilda, Carmilla, Khaleed\nRed Side Team: rrq\n  - Red Picks : Terizla, Bane, Yve, Natan, Tigreal\n  - Red Bans  : Chou, Fanny, Suyou, Lylia, Harith\nResult: BLUE Side Victory (team liquid id won)\nKey Observation: team liquid id won on BLUE side executing the draft [Hilda, Alpha, Pharsa, Beatrix, Chip].\n"
+    },
+    {
+      "document_id": "match_ev_match-mpl-id-s14-r2m1-g3",
+      "rank": 2,
+      "score": 0.8538,
+      "source": "matches_extended.csv",
+      "date": "2024-10-24",
+      "patch": "1.9.20",
+      "source_type": "esports_match_record",
+      "title": "Match Evidence: match-mpl-id-s14-r2m1-g3 (RED Win)",
+      "text": "Competitive Tournament Match Evidence: match-mpl-id-s14-r2m1-g3\nTournament: MPL Indonesia Season 14 (Playoffs) | Format: BO5 (Game 3)\nDate: 2024-10-24 | Patch: 1.9.20\nDuration: 10:05 (605 seconds)\nBlue Side Team: team liquid id\n  - Blue Picks: Gatotkaca, Nolan, Vexana, Harith, Mathilda\n  - Blue Bans : Wanwan, Phoveus, Angela, Natan, Beatrix\nRed Side Team: btr\n  - Red Picks : Khaleed, Alpha, Zhuxin, Claude, Tigreal\n  - Red Bans  : Chip, Fanny, Suyou, Yve, Aurora\nResult: RED Side Victory (btr won)\nKey Observation: btr won on RED side executing the draft [Khaleed, Alpha, Zhuxin, Claude, Tigreal].\n"
+    },
+    {
+      "document_id": "match_ev_match-mpl-id-s14-r1m2-g4",
+      "rank": 3,
+      "score": 0.8439,
+      "source": "matches_extended.csv",
+      "date": "2024-10-23",
+      "patch": "1.9.20",
+      "source_type": "esports_match_record",
+      "title": "Match Evidence: match-mpl-id-s14-r1m2-g4 (BLUE Win)",
+      "text": "Competitive Tournament Match Evidence: match-mpl-id-s14-r1m2-g4\nTournament: MPL Indonesia Season 14 (Playoffs) | Format: BO5 (Game 4)\nDate: 2024-10-23 | Patch: 1.9.20\nDuration: 10:37 (637 seconds)\nBlue Side Team: fnatic onic\n  - Blue Picks: Chou, Suyou, Aurora, Beatrix, Tigreal\n  - Blue Bans : Helcurt, Zhuxin, Chip, Mathilda, Phoveus\nRed Side Team: geek fam id\n  - Red Picks : Gatotkaca, Alpha, Yve, Moskov, Hylos\n  - Red Bans  : Fanny, Wanwan, Luo Yi, Edith, Vexana\nResult: BLUE Side Victory (fnatic onic won)\nKey Observation: fnatic onic won on BLUE side executing the draft [Chou, Suyou, Aurora, Beatrix, Tigreal].\n"
+    }
+  ]
+}

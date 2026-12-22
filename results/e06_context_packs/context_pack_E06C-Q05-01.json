@@ -1,0 +1,44 @@
+{
+  "query_id": "E06C-Q05-01",
+  "sub_experiment": "E06-C_Terminology_Drift",
+  "query_type": "Patch Adaptation",
+  "query_date": "2023-11-10",
+  "target_patch": "1.8.30",
+  "query_text": "Update balance revamp ketukan irama dash Joy dan darah HP Masha di Patch 1.8.30",
+  "retrieval_method": "dynamic_meta_aware",
+  "evidence": [
+    {
+      "document_id": "patch_1.8.30_001_masha",
+      "rank": 1,
+      "score": 0.9728,
+      "source": "mlbb_api/patches/1.8.30",
+      "date": "2023-11-07",
+      "patch": "1.8.30",
+      "source_type": "official_patch_notes",
+      "title": "Patch 1.8.30 - Masha (ADJUSTMENT)",
+      "text": "Patch 1.8.30 Balance Adjustment for HERO: Masha\nRelease Date: 2023-11-07 | Season: 30\nAdjustment Type: ADJUSTMENT\nDeveloper Rationale / Summary: As the only hero with 3 HP bars, Masha lacks the appropriate skills and strength when facing other heroes. We're making her more aggressive by differentiating her 3 HP bars and making each skill cast count, while allowing her to enter and exit the fight at will under certain conditions. In the meantime, players will have to be more careful with the timing of each skill cast (especially with only one HP bar left) as she has lost some of her durability advantages. We're also adding the Jungle as her secondary position and changing her default Battle Setup. (Masha needs equipment to provide extra Attack Speed and HP Regen rather than Defense.)\nStat & Skill Detail Changes: Attributes Basic Attack Speed: 1.05 → 0.96 Attack Speed Growth/Level: 1% → 3.5% Base Hybrid Defense: 10 → 15 Passive - Ancient Strength Removed Effect: Attack Speed increases with\n"
+    },
+    {
+      "document_id": "patch_1.8.30_005_khaleed",
+      "rank": 2,
+      "score": 0.8744,
+      "source": "mlbb_api/patches/1.8.30",
+      "date": "2023-11-07",
+      "patch": "1.8.30",
+      "source_type": "official_patch_notes",
+      "title": "Patch 1.8.30 - Khaleed (ADJUSTMENT)",
+      "text": "Patch 1.8.30 Balance Adjustment for HERO: Khaleed\nRelease Date: 2023-11-07 | Season: 30\nAdjustment Type: ADJUSTMENT\nDeveloper Rationale / Summary: We're making Khaleed's skills easier to use.\nStat & Skill Detail Changes: Skill 1 - Desert Tornado The skill will now cast 3 times with or without hitting a target. Slightly increased the dash speed. Base Damage: 180-480 + 125% Physical Attack → 200-525 +\n"
+    },
+    {
+      "document_id": "patch_1.8.30_015_cecilion",
+      "rank": 3,
+      "score": 0.8428,
+      "source": "mlbb_api/patches/1.8.30",
+      "date": "2023-11-07",
+      "patch": "1.8.30",
+      "source_type": "official_patch_notes",
+      "title": "Patch 1.8.30 - Cecilion (ADJUSTMENT)",
+      "text": "Patch 1.8.30 Balance Adjustment for HERO: Cecilion\nRelease Date: 2023-11-07 | Season: 30\nAdjustment Type: ADJUSTMENT\nDeveloper Rationale / Summary: Cecilion's damage output has decreased since the revamp of Lightning Truncheon. We'll make up for that in this patch.\nStat & Skill Detail Changes: Skill 1 - Bat Impact Path Damage Bonus from Max Mana: 5% → 7% End Damage Bonus from Max Mana: 10% → 14%\n"
+    }
+  ]
+}

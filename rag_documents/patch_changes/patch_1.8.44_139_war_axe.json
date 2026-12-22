@@ -1,0 +1,14 @@
+{
+  "metadata": {
+    "source": "mlbb_api/patches/1.8.44",
+    "patch": "1.8.44",
+    "date": "2023-12-20",
+    "hero": "EQUIPMENT",
+    "source_type": "official_patch_notes",
+    "document_type": "patch_changes",
+    "change_type": "REVAMP"
+  },
+  "document_id": "patch_1.8.44_139_war_axe",
+  "title": "Patch 1.8.44 - War Axe (REVAMP)",
+  "text": "Patch 1.8.44 Balance Adjustment for EQUIPMENT: War Axe\nRelease Date: 2023-12-20 | Season: 30\nAdjustment Type: REVAMP\nDeveloper Rationale / Summary: Revamped the effects of War Axe. \"Fighters need their own set!\"\nStat & Skill Detail Changes: Attributes Physical Attack: 40 >> 25 Unique Passive - Fighting Spirit Dealing damage grant 12 extra Physical Attack and 2% extra Spell Vamp per second for 4s, up to 6 stacks. Deal extra True Damag\n"
+}

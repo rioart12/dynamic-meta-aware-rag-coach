@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.8.20",
+    "date": "2023-10-15",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "RED",
+    "tournament": "MPL Indonesia Season 12",
+    "match_id": "match-mpl-id-s12-r3m2-g1",
+    "season": "12",
+    "blue_team": "Bigetron Alpha",
+    "red_team": "Geek Fam ID",
+    "blue_picks": "Uranus, Martis, Valentina, Claude, Grock",
+    "red_picks": "Khaleed, Lancelot, Angela, Bruno, Mathilda"
+  },
+  "document_id": "match_ev_match-mpl-id-s12-r3m2-g1",
+  "title": "Match Evidence: match-mpl-id-s12-r3m2-g1 (RED Win)",
+  "text": "Competitive Tournament Match Evidence: match-mpl-id-s12-r3m2-g1\nTournament: MPL Indonesia Season 12 (Playoffs) | Format: BO3 (Game 1)\nDate: 2023-10-15 | Patch: 1.8.20\nDuration: 17:06 (1026 seconds)\nBlue Side Team: Bigetron Alpha\n  - Blue Picks: Uranus, Martis, Valentina, Claude, Grock\n  - Blue Bans : Baxia, Faramis, Fredrinn, Irithel, Karrie\nRed Side Team: Geek Fam ID\n  - Red Picks : Khaleed, Lancelot, Angela, Bruno, Mathilda\n  - Red Bans  : Joy, Fanny, Paquito, Hilda, Akai\nResult: RED Side Victory (Geek Fam ID won)\nKey Observation: Geek Fam ID won on RED side executing the draft [Khaleed, Lancelot, Angela, Bruno, Mathilda].\n"
+}

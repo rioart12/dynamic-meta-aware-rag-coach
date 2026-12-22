@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "source": "hero_meta.csv",
+    "patch": "2.1.88",
+    "date": "2026-08-20",
+    "hero": "Carmilla",
+    "source_type": "structured_feature_store",
+    "document_type": "hero_knowledge",
+    "role": "Tank",
+    "tier": "B"
+  },
+  "document_id": "hero_kb_h092",
+  "title": "Hero Knowledge Profile: Carmilla",
+  "text": "Hero: Carmilla (ID: h092)\nPrimary Role: Tank | Secondary: Support\nRecommended Lane: Roam\nDamage Type: magic | Resource: mana\nSpecialties: Crowd Control, Damage\nBase Attributes (Lvl 1): HP=2528 (+227.0/lvl), Phys Atk=126 (+9.21/lvl), Phys Def=25, Magic Def=15, Move Speed=255\nCurrent Meta Tier: Tier B\nPro Tournament Stats: Win Rate=nan, Contest Rate=nan, Category=nan\nKey Counters: No hard counters recorded\nKey Synergies: No established synergies recorded\n"
+}

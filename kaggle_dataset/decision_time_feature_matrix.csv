@@ -1,0 +1,55 @@
+feature_name,decision_stage,allowed_for_prediction,leakage_risk,reason
+is_blue_win,POST_MATCH,False,CRITICAL_TARGET,Target biner eksplisit. Dilarang masuk ke feature vector X.
+blue_has_tank,PRE_MATCH,True,NONE,Dihitung dari kombinasi 5 hero yang telah di-pick tim sebelum match dimulai.
+red_has_tank,PRE_MATCH,True,NONE,Dihitung dari kombinasi 5 hero yang telah di-pick tim sebelum match dimulai.
+blue_has_fighter,PRE_MATCH,True,NONE,Dihitung dari kombinasi 5 hero yang telah di-pick tim sebelum match dimulai.
+red_has_fighter,PRE_MATCH,True,NONE,Dihitung dari kombinasi 5 hero yang telah di-pick tim sebelum match dimulai.
+blue_has_assassin,PRE_MATCH,True,NONE,Dihitung dari kombinasi 5 hero yang telah di-pick tim sebelum match dimulai.
+red_has_assassin,PRE_MATCH,True,NONE,Dihitung dari kombinasi 5 hero yang telah di-pick tim sebelum match dimulai.
+blue_has_mage,PRE_MATCH,True,NONE,Dihitung dari kombinasi 5 hero yang telah di-pick tim sebelum match dimulai.
+red_has_mage,PRE_MATCH,True,NONE,Dihitung dari kombinasi 5 hero yang telah di-pick tim sebelum match dimulai.
+blue_has_marksman,PRE_MATCH,True,NONE,Dihitung dari kombinasi 5 hero yang telah di-pick tim sebelum match dimulai.
+red_has_marksman,PRE_MATCH,True,NONE,Dihitung dari kombinasi 5 hero yang telah di-pick tim sebelum match dimulai.
+blue_has_support,PRE_MATCH,True,NONE,Dihitung dari kombinasi 5 hero yang telah di-pick tim sebelum match dimulai.
+red_has_support,PRE_MATCH,True,NONE,Dihitung dari kombinasi 5 hero yang telah di-pick tim sebelum match dimulai.
+blue_distinct_role_count,PRE_MATCH,True,NONE,Dihitung dari kombinasi 5 hero yang telah di-pick tim sebelum match dimulai.
+red_distinct_role_count,PRE_MATCH,True,NONE,Dihitung dari kombinasi 5 hero yang telah di-pick tim sebelum match dimulai.
+diff_distinct_role_count,PRE_MATCH,True,NONE,Dihitung dari kombinasi 5 hero yang telah di-pick tim sebelum match dimulai.
+blue_duplicate_roles,PRE_MATCH,True,NONE,Dihitung dari kombinasi 5 hero yang telah di-pick tim sebelum match dimulai.
+red_duplicate_roles,PRE_MATCH,True,NONE,Dihitung dari kombinasi 5 hero yang telah di-pick tim sebelum match dimulai.
+blue_tier_s_count,PRE_DRAFT,True,LOW_IF_HISTORICAL,Menggunakan tier snapshot resmi sebelum tanggal pertandingan.
+blue_tier_a_count,PRE_DRAFT,True,LOW_IF_HISTORICAL,Menggunakan tier snapshot resmi sebelum tanggal pertandingan.
+red_tier_s_count,PRE_DRAFT,True,LOW_IF_HISTORICAL,Menggunakan tier snapshot resmi sebelum tanggal pertandingan.
+red_tier_a_count,PRE_DRAFT,True,LOW_IF_HISTORICAL,Menggunakan tier snapshot resmi sebelum tanggal pertandingan.
+diff_tier_s_count,PRE_DRAFT,True,LOW_IF_HISTORICAL,Menggunakan tier snapshot resmi sebelum tanggal pertandingan.
+diff_tier_s_a_count,PRE_DRAFT,True,LOW_IF_HISTORICAL,Menggunakan tier snapshot resmi sebelum tanggal pertandingan.
+blue_total_base_hp,PRE_DRAFT,True,NONE,Base stats statis level-1 dari database hero. Bebas kebocoran.
+red_total_base_hp,PRE_DRAFT,True,NONE,Base stats statis level-1 dari database hero. Bebas kebocoran.
+diff_total_base_hp,PRE_DRAFT,True,NONE,Base stats statis level-1 dari database hero. Bebas kebocoran.
+blue_total_phys_atk,PRE_DRAFT,True,NONE,Base stats statis level-1 dari database hero. Bebas kebocoran.
+red_total_phys_atk,PRE_DRAFT,True,NONE,Base stats statis level-1 dari database hero. Bebas kebocoran.
+diff_total_phys_atk,PRE_DRAFT,True,NONE,Base stats statis level-1 dari database hero. Bebas kebocoran.
+blue_avg_pro_wr,PRE_DRAFT,True,MEDIUM_IN_SAMPLE,Wajib menggunakan expanding historical window atau OOF agar tidak bocor in-sample.
+red_avg_pro_wr,PRE_DRAFT,True,MEDIUM_IN_SAMPLE,Wajib menggunakan expanding historical window atau OOF agar tidak bocor in-sample.
+diff_avg_pro_wr,PRE_DRAFT,True,MEDIUM_IN_SAMPLE,Wajib menggunakan expanding historical window atau OOF agar tidak bocor in-sample.
+blue_avg_pro_contest_rate,PRE_DRAFT,True,MEDIUM_IN_SAMPLE,Wajib menggunakan expanding historical window atau OOF agar tidak bocor in-sample.
+red_avg_pro_contest_rate,PRE_DRAFT,True,MEDIUM_IN_SAMPLE,Wajib menggunakan expanding historical window atau OOF agar tidak bocor in-sample.
+diff_avg_pro_contest_rate,PRE_DRAFT,True,MEDIUM_IN_SAMPLE,Wajib menggunakan expanding historical window atau OOF agar tidak bocor in-sample.
+blue_buffed_count,PRE_DRAFT,True,NONE,Berasal dari official patch notes aktif yang dirilis sebelum pertandingan.
+red_buffed_count,PRE_DRAFT,True,NONE,Berasal dari official patch notes aktif yang dirilis sebelum pertandingan.
+blue_nerfed_count,PRE_DRAFT,True,NONE,Berasal dari official patch notes aktif yang dirilis sebelum pertandingan.
+red_nerfed_count,PRE_DRAFT,True,NONE,Berasal dari official patch notes aktif yang dirilis sebelum pertandingan.
+blue_adjusted_count,PRE_DRAFT,True,NONE,Berasal dari official patch notes aktif yang dirilis sebelum pertandingan.
+red_adjusted_count,PRE_DRAFT,True,NONE,Berasal dari official patch notes aktif yang dirilis sebelum pertandingan.
+diff_buffed_count,PRE_DRAFT,True,NONE,Berasal dari official patch notes aktif yang dirilis sebelum pertandingan.
+diff_nerfed_count,PRE_DRAFT,True,NONE,Berasal dari official patch notes aktif yang dirilis sebelum pertandingan.
+blue_counter_hits,PRE_MATCH,True,LOW_HISTORICAL,Dihitung dari relasi head-to-head 5v5 menggunakan matriks counter historis.
+red_counter_hits,PRE_MATCH,True,LOW_HISTORICAL,Dihitung dari relasi head-to-head 5v5 menggunakan matriks counter historis.
+net_counter_advantage,PRE_MATCH,True,LOW,Fitur komposisi pre-match umum.
+blue_meta_strength_idx,PRE_MATCH,True,LOW_HISTORICAL,Dihitung dari relasi head-to-head 5v5 menggunakan matriks counter historis.
+red_meta_strength_idx,PRE_MATCH,True,LOW_HISTORICAL,Dihitung dari relasi head-to-head 5v5 menggunakan matriks counter historis.
+diff_meta_strength_idx,PRE_MATCH,True,LOW_HISTORICAL,Dihitung dari relasi head-to-head 5v5 menggunakan matriks counter historis.
+duration_seconds,POST_MATCH,False,FORBIDDEN,Durasi pertandingan hanya diketahui setelah match usai.
+winner_team_name,POST_MATCH,False,FORBIDDEN,Identitas tim pemenang.
+winner_side,POST_MATCH,False,FORBIDDEN,Sisi tim pemenang.
+series_score,POST_MATCH,False,FORBIDDEN,Skor seri pertandingan pasca game.

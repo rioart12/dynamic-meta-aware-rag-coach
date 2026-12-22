@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "source": "hero_meta.csv",
+    "patch": "2.1.88",
+    "date": "2026-08-20",
+    "hero": "Edith",
+    "source_type": "structured_feature_store",
+    "document_type": "hero_knowledge",
+    "role": "Tank",
+    "tier": "D"
+  },
+  "document_id": "hero_kb_h111",
+  "title": "Hero Knowledge Profile: Edith",
+  "text": "Hero: Edith (ID: h111)\nPrimary Role: Tank | Secondary: Marksman\nRecommended Lane: Roam\nDamage Type: physical | Resource: none\nSpecialties: Control, Burst\nBase Attributes (Lvl 1): HP=2549 (+210.0/lvl), Phys Atk=110 (+5.71/lvl), Phys Def=17, Magic Def=15, Move Speed=255\nCurrent Meta Tier: Tier D\nPro Tournament Stats: Win Rate=0.5714, Contest Rate=0.2456, Category=LOW_CONTEST\nKey Counters: Novaria (100.0%); Arlott (100.0%)\nKey Synergies: Fredrinn (66.7%)\n"
+}

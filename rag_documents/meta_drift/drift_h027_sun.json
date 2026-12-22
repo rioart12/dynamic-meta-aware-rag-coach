@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "source": "meta_drift.csv",
+    "patch": "2.1.88",
+    "date": "2026-08-20",
+    "hero": "Sun",
+    "source_type": "derived_drift_analytics",
+    "document_type": "meta_drift",
+    "shift_category": "META_SURGE",
+    "tier_step_delta": 1
+  },
+  "document_id": "drift_h027_sun",
+  "title": "Meta Drift Analysis: Sun (C -> B (+1))",
+  "text": "Meta Drift Report: Sun (Role: Fighter, Lane: Jungle)\nChronological Transition: Patch 1.8.44 -> Patch 2.1.88\nTier Evolution: C -> B (+1)\nContest Rate Shift: +58.60% (Pick Shift: +12.10%, Ban Shift: +46.50%)\nObserved Win Rate Shift: +4.70%\nDrift Magnitude Score: 30.85/100 | Classification: META_SURGE\nCoaching Implication: Sun experienced a Meta Surge. Priority in draft planning should be adjusted accordingly.\n"
+}

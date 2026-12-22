@@ -1,0 +1,51 @@
+feature_name,source,definition,type,calculation,possible_leakage
+is_blue_win,matches.csv,"Binary Target label: 1 if Blue side wins match, 0 if Red wins",Binary Target,winner_side == 'blue',None (Explicit Target)
+blue_has_tank,drafts.csv/hero_meta.csv,Binary flag indicating whether Blue team selected a Tank,Binary Flag,role in blue_roles,None (Known at draft end)
+red_has_tank,drafts.csv/hero_meta.csv,Binary flag indicating whether Red team selected a Tank,Binary Flag,role in red_roles,None (Known at draft end)
+blue_has_marksman,drafts.csv/hero_meta.csv,Binary flag indicating whether Blue team selected a Marksman,Binary Flag,role in blue_roles,None (Known at draft end)
+red_has_marksman,drafts.csv/hero_meta.csv,Binary flag indicating whether Red team selected a Marksman,Binary Flag,role in red_roles,None (Known at draft end)
+blue_has_mage,drafts.csv/hero_meta.csv,Binary flag indicating whether Blue team selected a Mage,Binary Flag,role in blue_roles,None (Known at draft end)
+red_has_mage,drafts.csv/hero_meta.csv,Binary flag indicating whether Red team selected a Mage,Binary Flag,role in red_roles,None (Known at draft end)
+blue_has_fighter,drafts.csv/hero_meta.csv,Binary flag indicating whether Blue team selected a Fighter,Binary Flag,role in blue_roles,None (Known at draft end)
+red_has_fighter,drafts.csv/hero_meta.csv,Binary flag indicating whether Red team selected a Fighter,Binary Flag,role in red_roles,None (Known at draft end)
+blue_has_assassin,drafts.csv/hero_meta.csv,Binary flag indicating whether Blue team selected an Assassin,Binary Flag,role in blue_roles,None (Known at draft end)
+red_has_assassin,drafts.csv/hero_meta.csv,Binary flag indicating whether Red team selected an Assassin,Binary Flag,role in red_roles,None (Known at draft end)
+blue_has_support,drafts.csv/hero_meta.csv,Binary flag indicating whether Blue team selected a Support,Binary Flag,role in blue_roles,None (Known at draft end)
+red_has_support,drafts.csv/hero_meta.csv,Binary flag indicating whether Red team selected a Support,Binary Flag,role in red_roles,None (Known at draft end)
+blue_distinct_role_count,drafts.csv,Count of distinct primary roles present on Blue team,Integer,len(set(blue_roles)),None
+red_distinct_role_count,drafts.csv,Count of distinct primary roles present on Red team,Integer,len(set(red_roles)),None
+diff_distinct_role_count,Derived,Difference in role diversity between Blue and Red teams,Integer,blue_distinct - red_distinct,None
+blue_duplicate_roles,drafts.csv,Number of overlapping roles in Blue team composition,Integer,5 - distinct_roles,None
+red_duplicate_roles,drafts.csv,Number of overlapping roles in Red team composition,Integer,5 - distinct_roles,None
+blue_tier_s_count,hero_meta.csv,Number of Tier S meta heroes drafted by Blue,Integer,count(tier == 'S'),None
+red_tier_s_count,hero_meta.csv,Number of Tier S meta heroes drafted by Red,Integer,count(tier == 'S'),None
+blue_tier_a_count,hero_meta.csv,Number of Tier A meta heroes drafted by Blue,Integer,count(tier == 'A'),None
+red_tier_a_count,hero_meta.csv,Number of Tier A meta heroes drafted by Red,Integer,count(tier == 'A'),None
+diff_tier_s_count,Derived,Difference in Tier S hero count between Blue and Red,Integer,blue_S - red_S,None
+diff_tier_s_a_count,Derived,Difference in top-tier (S+A) hero counts between teams,Integer,(blue_S+A) - (red_S+A),None
+blue_total_base_hp,hero_meta.csv,Sum of base level-1 HP for all 5 Blue heroes,Float,sum(base_hp),None (Static knowledge)
+red_total_base_hp,hero_meta.csv,Sum of base level-1 HP for all 5 Red heroes,Float,sum(base_hp),None (Static knowledge)
+diff_total_base_hp,Derived,Base HP advantage of Blue team over Red team,Float,blue_hp - red_hp,None
+blue_total_phys_atk,hero_meta.csv,Sum of base level-1 physical attack for Blue heroes,Float,sum(base_phys_atk),None (Static knowledge)
+red_total_phys_atk,hero_meta.csv,Sum of base level-1 physical attack for Red heroes,Float,sum(base_phys_atk),None (Static knowledge)
+diff_total_phys_atk,Derived,Physical attack advantage of Blue team over Red team,Float,blue_atk - red_atk,None
+blue_avg_pro_wr,hero_meta.csv,Average historical pro tournament win rate of Blue heroes,Float,mean(pro_win_rate),Potential in-sample leakage if calculated over test set
+red_avg_pro_wr,hero_meta.csv,Average historical pro tournament win rate of Red heroes,Float,mean(pro_win_rate),Potential in-sample leakage if calculated over test set
+diff_avg_pro_wr,Derived,Difference in average hero tournament win rates,Float,blue_wr - red_wr,Potential in-sample leakage if calculated over test set
+blue_avg_pro_contest_rate,hero_meta.csv,Average pro tournament contest rate of Blue heroes,Float,mean(contest_rate),None if pre-computed on prior period
+red_avg_pro_contest_rate,hero_meta.csv,Average pro tournament contest rate of Red heroes,Float,mean(contest_rate),None if pre-computed on prior period
+diff_avg_pro_contest_rate,Derived,Difference in average contest priority between teams,Float,blue_cr - red_cr,None
+blue_buffed_count,patch_changes.csv,Count of Blue heroes buffed in active patch notes,Integer,sum(is_buffed),None (Known pre-match)
+red_buffed_count,patch_changes.csv,Count of Red heroes buffed in active patch notes,Integer,sum(is_buffed),None (Known pre-match)
+blue_nerfed_count,patch_changes.csv,Count of Blue heroes nerfed in active patch notes,Integer,sum(is_nerfed),None (Known pre-match)
+red_nerfed_count,patch_changes.csv,Count of Red heroes nerfed in active patch notes,Integer,sum(is_nerfed),None (Known pre-match)
+blue_adjusted_count,patch_changes.csv,Count of Blue heroes adjusted in active patch notes,Integer,sum(is_adjusted),None (Known pre-match)
+red_adjusted_count,patch_changes.csv,Count of Red heroes adjusted in active patch notes,Integer,sum(is_adjusted),None (Known pre-match)
+diff_buffed_count,Derived,Net buff advantage between Blue and Red teams,Integer,blue_buff - red_buff,None
+diff_nerfed_count,Derived,Net nerf difference between Blue and Red teams,Integer,blue_nerf - red_nerf,None
+blue_counter_hits,hero_meta.csv,Number of times Blue heroes counter enemy Red heroes,Integer,sum(blue_counters_red),Potential leakage if counter matrix includes test set
+red_counter_hits,hero_meta.csv,Number of times Red heroes counter enemy Blue heroes,Integer,sum(red_counters_blue),Potential leakage if counter matrix includes test set
+net_counter_advantage,Derived,Net head-to-head counter advantage of Blue vs Red,Integer,blue_hits - red_hits,Potential leakage if counter matrix includes test set
+blue_meta_strength_idx,Derived,Weighted meta strength score for Blue composition,Float,sum(tier_weight * contest_rate),None if historical
+red_meta_strength_idx,Derived,Weighted meta strength score for Red composition,Float,sum(tier_weight * contest_rate),None if historical
+diff_meta_strength_idx,Derived,Net meta strength differential between teams,Float,blue_idx - red_idx,None if historical

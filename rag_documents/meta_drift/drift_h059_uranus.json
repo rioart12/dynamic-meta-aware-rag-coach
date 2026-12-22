@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "source": "meta_drift.csv",
+    "patch": "2.1.88",
+    "date": "2026-08-20",
+    "hero": "Uranus",
+    "source_type": "derived_drift_analytics",
+    "document_type": "meta_drift",
+    "shift_category": "MODERATE_SHIFT",
+    "tier_step_delta": 1
+  },
+  "document_id": "drift_h059_uranus",
+  "title": "Meta Drift Analysis: Uranus (B -> A (+1))",
+  "text": "Meta Drift Report: Uranus (Role: Tank, Lane: nan)\nChronological Transition: Patch 1.8.44 -> Patch 2.1.88\nTier Evolution: B -> A (+1)\nContest Rate Shift: -11.09% (Pick Shift: -3.22%, Ban Shift: -7.87%)\nObserved Win Rate Shift: +0.80%\nDrift Magnitude Score: 10.68/100 | Classification: MODERATE_SHIFT\nCoaching Implication: Uranus experienced a Moderate Shift. Priority in draft planning should be adjusted accordingly.\n"
+}

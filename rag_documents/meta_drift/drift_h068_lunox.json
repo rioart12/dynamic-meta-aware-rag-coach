@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "source": "meta_drift.csv",
+    "patch": "2.1.88",
+    "date": "2026-08-20",
+    "hero": "Lunox",
+    "source_type": "derived_drift_analytics",
+    "document_type": "meta_drift",
+    "shift_category": "MODERATE_SHIFT",
+    "tier_step_delta": 0
+  },
+  "document_id": "drift_h068_lunox",
+  "title": "Meta Drift Analysis: Lunox (C (Unchanged))",
+  "text": "Meta Drift Report: Lunox (Role: Mage, Lane: Mid)\nChronological Transition: Patch 1.8.44 -> Patch 2.1.88\nTier Evolution: C (Unchanged)\nContest Rate Shift: +18.25% (Pick Shift: +8.25%, Ban Shift: +10.00%)\nObserved Win Rate Shift: +0.00%\nDrift Magnitude Score: 7.3/100 | Classification: MODERATE_SHIFT\nCoaching Implication: Lunox experienced a Moderate Shift. Priority in draft planning should be adjusted accordingly.\n"
+}

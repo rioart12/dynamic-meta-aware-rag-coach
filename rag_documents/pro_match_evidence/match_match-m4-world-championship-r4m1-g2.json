@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.7.44",
+    "date": "2023-01-12",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "RED",
+    "tournament": "M4 World Championship",
+    "match_id": "match-m4-world-championship-r4m1-g2",
+    "season": "4",
+    "blue_team": "ECHO",
+    "red_team": "Onic Esports",
+    "blue_picks": "Yz, Chou, Pharsa, Karrie, Khufra",
+    "red_picks": "Lapu-Lapu, Hayabusa, Yve, Moskov, Kaja"
+  },
+  "document_id": "match_ev_match-m4-world-championship-r4m1-g2",
+  "title": "Match Evidence: match-m4-world-championship-r4m1-g2 (RED Win)",
+  "text": "Competitive Tournament Match Evidence: match-m4-world-championship-r4m1-g2\nTournament: M4 World Championship (Knockout Stage) | Format: BO5 (Game 2)\nDate: 2023-01-12 | Patch: 1.7.44\nDuration: 20:48 (1248 seconds)\nBlue Side Team: ECHO\n  - Blue Picks: Yz, Chou, Pharsa, Karrie, Khufra\n  - Blue Bans : Kadita, Fanny, Gloo, Harith, Claude\nRed Side Team: Onic Esports\n  - Red Picks : Lapu-Lapu, Hayabusa, Yve, Moskov, Kaja\n  - Red Bans  : Wanwan, Joy, Fredrinn, Valentina, Faramis\nResult: RED Side Victory (Onic Esports won)\nKey Observation: Onic Esports won on RED side executing the draft [Lapu-Lapu, Hayabusa, Yve, Moskov, Kaja].\n"
+}

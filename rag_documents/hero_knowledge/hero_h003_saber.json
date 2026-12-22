@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "source": "hero_meta.csv",
+    "patch": "2.1.88",
+    "date": "2026-08-20",
+    "hero": "Saber",
+    "source_type": "structured_feature_store",
+    "document_type": "hero_knowledge",
+    "role": "Assassin",
+    "tier": "B"
+  },
+  "document_id": "hero_kb_h003",
+  "title": "Hero Knowledge Profile: Saber",
+  "text": "Hero: Saber (ID: h003)\nPrimary Role: Assassin | Secondary: None\nRecommended Lane: Jungle\nDamage Type: physical | Resource: mana\nSpecialties: Charge, Finisher\nBase Attributes (Lvl 1): HP=2440 (+180.0/lvl), Phys Atk=118 (+9.71/lvl), Phys Def=20, Magic Def=15, Move Speed=260\nCurrent Meta Tier: Tier B\nPro Tournament Stats: Win Rate=nan, Contest Rate=nan, Category=nan\nKey Counters: No hard counters recorded\nKey Synergies: No established synergies recorded\n"
+}

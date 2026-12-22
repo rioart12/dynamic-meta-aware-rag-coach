@@ -1,0 +1,14 @@
+{
+  "metadata": {
+    "source": "mlbb_api/patches/1.8.30",
+    "patch": "1.8.30",
+    "date": "2023-11-07",
+    "hero": "Alucard",
+    "source_type": "official_patch_notes",
+    "document_type": "patch_changes",
+    "change_type": "ADJUSTMENT"
+  },
+  "document_id": "patch_1.8.30_006_alucard",
+  "title": "Patch 1.8.30 - Alucard (ADJUSTMENT)",
+  "text": "Patch 1.8.30 Balance Adjustment for HERO: Alucard\nRelease Date: 2023-11-07 | Season: 30\nAdjustment Type: ADJUSTMENT\nDeveloper Rationale / Summary: We want to bridge the gap between Alucard's damage against single and multiple enemies, and improve his sustained damage without Ultimate.\nStat & Skill Detail Changes: Passive - Pursuit Removed Effect: Deals increased damage when hitting only one hero. Skill 2 - Whirling Smash Base Damage: 320-420 → 345-570 Cooldown: 5s at all le\n"
+}

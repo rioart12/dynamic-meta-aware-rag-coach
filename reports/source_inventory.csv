@@ -1,0 +1,343 @@
+source,path,file_type,record_estimate,date_available,patch_available,draft_available,result_available,notes
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/package-lock.json,JSON,5,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/package.json,JSON,8,True,False,True,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/tsconfig.json,JSON,2,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/.claude/launch.json,JSON,2,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/emblems/assassin.json,JSON,6,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/emblems/common.json,JSON,6,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/emblems/fighter.json,JSON,6,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/emblems/mage.json,JSON,6,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/emblems/marksman.json,JSON,6,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/emblems/support.json,JSON,6,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/emblems/tank.json,JSON,6,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/aamon.json,JSON,14,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/akai.json,JSON,14,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/aldous.json,JSON,13,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/alice.json,JSON,14,False,False,True,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/alpha.json,JSON,14,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/alucard.json,JSON,14,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/angela.json,JSON,14,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/argus.json,JSON,13,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/arlott.json,JSON,13,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/atlas.json,JSON,14,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/aulus.json,JSON,14,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/aurora.json,JSON,14,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/badang.json,JSON,14,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/balmond.json,JSON,14,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/bane.json,JSON,14,False,False,True,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/barats.json,JSON,14,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/baxia.json,JSON,14,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/beatrix.json,JSON,14,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/belerick.json,JSON,14,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/benedetta.json,JSON,13,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/brody.json,JSON,14,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/bruno.json,JSON,14,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/carmilla.json,JSON,14,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/cecilion.json,JSON,14,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/chang-e.json,JSON,14,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/chip.json,JSON,14,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/chou.json,JSON,14,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/cici.json,JSON,13,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/claude.json,JSON,14,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/clint.json,JSON,14,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/cyclops.json,JSON,14,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/diggie.json,JSON,14,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/dyrroth.json,JSON,14,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/edith.json,JSON,14,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/esmeralda.json,JSON,13,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/estes.json,JSON,14,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/eudora.json,JSON,14,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/fanny.json,JSON,14,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/faramis.json,JSON,14,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/floryn.json,JSON,14,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/franco.json,JSON,14,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/fredrinn.json,JSON,14,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/freya.json,JSON,14,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/gatotkaca.json,JSON,14,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/gloo.json,JSON,14,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/gord.json,JSON,14,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/granger.json,JSON,14,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/grock.json,JSON,14,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/guinevere.json,JSON,13,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/gusion.json,JSON,14,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/hanabi.json,JSON,14,False,False,True,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/hanzo.json,JSON,14,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/harith.json,JSON,14,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/harley.json,JSON,14,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/hayabusa.json,JSON,14,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/helcurt.json,JSON,14,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/hilda.json,JSON,14,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/hirara.json,JSON,14,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/hylos.json,JSON,14,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/irithel.json,JSON,14,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/ixia.json,JSON,14,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/jawhead.json,JSON,14,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/johnson.json,JSON,14,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/joy.json,JSON,14,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/julian.json,JSON,14,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/kadita.json,JSON,14,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/kagura.json,JSON,14,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/kaja.json,JSON,14,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/kalea.json,JSON,14,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/karina.json,JSON,14,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/karrie.json,JSON,14,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/khaleed.json,JSON,14,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/khufra.json,JSON,14,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/kimmy.json,JSON,14,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/lancelot.json,JSON,14,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/lapu-lapu.json,JSON,13,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/layla.json,JSON,16,False,True,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/leomord.json,JSON,14,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/lesley.json,JSON,14,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/ling.json,JSON,14,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/lolita.json,JSON,14,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/lukas.json,JSON,14,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/lunox.json,JSON,14,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/luo-yi.json,JSON,14,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/lylia.json,JSON,14,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/marcel.json,JSON,14,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/martis.json,JSON,14,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/masha.json,JSON,13,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/mathilda.json,JSON,14,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/melissa.json,JSON,14,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/minotaur.json,JSON,14,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/minsitthar.json,JSON,14,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/miya.json,JSON,14,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/moskov.json,JSON,14,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/nana.json,JSON,14,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/natalia.json,JSON,14,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/natan.json,JSON,14,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/nolan.json,JSON,14,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/novaria.json,JSON,14,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/obsidia.json,JSON,14,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/odette.json,JSON,14,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/paquito.json,JSON,13,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/pharsa.json,JSON,14,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/phoveus.json,JSON,13,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/popol-and-kupa.json,JSON,14,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/rafaela.json,JSON,14,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/roger.json,JSON,14,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/ruby.json,JSON,13,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/saber.json,JSON,14,False,False,True,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/selena.json,JSON,14,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/silvanna.json,JSON,13,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/sora.json,JSON,13,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/sun.json,JSON,14,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/suyou.json,JSON,14,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/terizla.json,JSON,13,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/thamuz.json,JSON,13,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/tigreal.json,JSON,14,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/uranus.json,JSON,13,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/vale.json,JSON,14,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/valentina.json,JSON,14,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/valir.json,JSON,14,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/vexana.json,JSON,14,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/wanwan.json,JSON,14,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/x-borg.json,JSON,13,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/xavier.json,JSON,14,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/yi-sun-shin.json,JSON,14,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/yin.json,JSON,14,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/yu-zhong.json,JSON,13,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/yve.json,JSON,14,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/zetian.json,JSON,14,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/zhask.json,JSON,14,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/zhuxin.json,JSON,14,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/heroes/zilong.json,JSON,13,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/items/antique-cuirass.json,JSON,9,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/items/arcane-boots.json,JSON,8,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/items/ares-belt.json,JSON,8,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/items/athena-s-shield.json,JSON,9,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/items/azure-blade.json,JSON,9,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/items/berserker-s-fury.json,JSON,9,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/items/black-ice-shield.json,JSON,9,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/items/blade-armor.json,JSON,9,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/items/blade-of-despair.json,JSON,9,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/items/blade-of-the-heptaseas.json,JSON,9,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/items/blood-wings.json,JSON,9,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/items/bloodlust-axe.json,JSON,9,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/items/book-of-sages.json,JSON,8,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/items/boots.json,JSON,8,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/items/brute-force-breastplate.json,JSON,9,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/items/bud-of-hope.json,JSON,9,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/items/calamity-reaper.json,JSON,9,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/items/chastise-pauldron.json,JSON,9,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/items/clock-of-destiny.json,JSON,11,True,True,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/items/concentrated-energy.json,JSON,9,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/items/corrosion-scythe.json,JSON,9,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/items/cursed-helmet.json,JSON,9,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/items/dagger.json,JSON,8,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/items/demon-hunter-sword.json,JSON,9,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/items/demon-shoes.json,JSON,9,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/items/divine-glaive.json,JSON,9,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/items/dominance-ice.json,JSON,9,True,False,True,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/items/dreadnaught-armor.json,JSON,9,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/items/elegant-gem.json,JSON,9,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/items/enchanted-talisman.json,JSON,9,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/items/endless-battle.json,JSON,9,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/items/exotic-veil.json,JSON,8,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/items/feather-of-heaven.json,JSON,9,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/items/flask-of-the-oasis.json,JSON,9,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/items/flower-of-hope.json,JSON,9,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/items/fury-hammer.json,JSON,9,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/items/genius-wand.json,JSON,9,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/items/glowing-wand.json,JSON,9,True,False,True,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/items/golden-staff.json,JSON,9,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/items/great-dragon-spear.json,JSON,9,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/items/guardian-helmet.json,JSON,9,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/items/haas-claws.json,JSON,9,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/items/healing-necklace.json,JSON,8,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/items/hero-s-ring.json,JSON,8,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/items/holy-crystal.json,JSON,9,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/items/hunter-strike.json,JSON,9,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/items/ice-queen-wand.json,JSON,9,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/items/immortality.json,JSON,9,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/items/iron-hunting-bow.json,JSON,8,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/items/javelin.json,JSON,8,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/items/knife.json,JSON,8,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/items/lantern-of-hope.json,JSON,9,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/items/leather-jerkin.json,JSON,8,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/items/legion-sword.json,JSON,8,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/items/lightning-truncheon.json,JSON,9,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/items/magic-blade.json,JSON,9,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/items/magic-necklace.json,JSON,8,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/items/magic-potion.json,JSON,9,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/items/magic-resist-cloak.json,JSON,8,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/items/magic-shoes.json,JSON,8,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/items/magic-wand.json,JSON,8,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/items/malefic-gun.json,JSON,9,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/items/malefic-roar.json,JSON,9,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/items/molten-essence.json,JSON,9,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/items/mystery-codex.json,JSON,8,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/items/mystic-container.json,JSON,8,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/items/necklace-of-durance.json,JSON,9,True,False,True,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/items/ogre-tomahawk.json,JSON,8,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/items/oracle.json,JSON,9,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/items/power-crystal.json,JSON,8,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/items/power-potion.json,JSON,9,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/items/queen-s-wings.json,JSON,9,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/items/radiant-armor.json,JSON,9,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/items/rapid-boots.json,JSON,8,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/items/regular-spear.json,JSON,8,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/items/rock-potion.json,JSON,9,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/items/rogue-meteor.json,JSON,8,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/items/rose-gold-meteor.json,JSON,9,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/items/scarlet-phantom.json,JSON,9,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/items/sea-halberd.json,JSON,9,True,False,True,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/items/shadow-twinblades.json,JSON,9,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/items/shimmering-lantern.json,JSON,9,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/items/silence-robe.json,JSON,8,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/items/starlium-scythe.json,JSON,9,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/items/steel-legplates.json,JSON,8,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/items/swift-boots.json,JSON,8,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/items/swift-crossbow.json,JSON,9,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/items/thunder-belt.json,JSON,9,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/items/tome-of-evil.json,JSON,8,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/items/tough-boots.json,JSON,9,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/items/twilight-armor.json,JSON,9,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/items/vampire-mallet.json,JSON,8,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/items/vitality-crystal.json,JSON,8,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/items/war-axe.json,JSON,9,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/items/warrior-boots.json,JSON,9,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/items/wind-of-nature.json,JSON,9,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/items/windtalker.json,JSON,9,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/items/wishing-lantern.json,JSON,9,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/meta/index.json,JSON,5,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/meta/patches.json,JSON,3,True,True,False,False,Patch balance logs and dev notes
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/talents/agility.json,JSON,6,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/talents/bargain-hunter.json,JSON,6,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/talents/brave-smite.json,JSON,6,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/talents/concussive-blast.json,JSON,6,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/talents/fatal.json,JSON,6,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/talents/festival-of-blood.json,JSON,6,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/talents/firmness.json,JSON,6,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/talents/focusing-mark.json,JSON,6,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/talents/impure-rage.json,JSON,6,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/talents/inspire.json,JSON,6,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/talents/killing-spree.json,JSON,6,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/talents/lethal-ignition.json,JSON,6,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/talents/master-cutter.json,JSON,6,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/talents/pull-yourself-together.json,JSON,6,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/talents/quantum-charge.json,JSON,6,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/talents/rupture.json,JSON,6,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/talents/seasoned-hunter.json,JSON,6,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/talents/swift.json,JSON,6,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/talents/temporal-reign.json,JSON,6,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/talents/tenacity.json,JSON,6,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/talents/thrill.json,JSON,6,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/talents/vitality.json,JSON,6,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/talents/war-cry.json,JSON,6,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/talents/weakness-finder.json,JSON,6,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/talents/weapon-master.json,JSON,6,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/data/talents/wilderness-blessing.json,JSON,6,True,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/schema/common.defs.schema.json,JSON,4,True,False,True,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/schema/emblem.schema.json,JSON,7,False,True,True,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/schema/hero.schema.json,JSON,8,False,True,True,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/schema/item.schema.json,JSON,8,False,True,True,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/schema/talent.schema.json,JSON,7,False,True,True,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/web/index.html,HTML,1,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/web/package.json,JSON,7,False,False,False,False,General metadata/data asset
+MLBB Build Analyser,mlbb_dynamic_dataset/raw/build_analyser/web/tsconfig.json,JSON,2,False,False,False,False,General metadata/data asset
+MLBB Meta Advisor,mlbb_dynamic_dataset/raw/meta_advisor/home.html,HTML,1,False,True,True,False,General metadata/data asset
+MLBB Meta Advisor,mlbb_dynamic_dataset/raw/meta_advisor/meta.html,HTML,1,True,True,True,True,Web snapshot of current tier list and pick/ban rates
+MLBB-API,mlbb_dynamic_dataset/raw/mlbb_api/analytics/output/draft_state_analytics.json,JSON,4,False,False,True,True,General metadata/data asset
+MLBB-API,mlbb_dynamic_dataset/raw/mlbb_api/analytics/output/draft_state_coverage.json,JSON,7,False,False,True,False,General metadata/data asset
+MLBB-API,mlbb_dynamic_dataset/raw/mlbb_api/analytics/output/first_ban.json,JSON,15,False,False,True,False,General metadata/data asset
+MLBB-API,mlbb_dynamic_dataset/raw/mlbb_api/analytics/output/first_pick.json,JSON,12,False,False,True,True,General metadata/data asset
+MLBB-API,mlbb_dynamic_dataset/raw/mlbb_api/analytics/output/hero_priority.json,JSON,62,False,True,True,True,General metadata/data asset
+MLBB-API,mlbb_dynamic_dataset/raw/mlbb_api/analytics/output/observed_matchups.json,JSON,682,False,False,False,True,General metadata/data asset
+MLBB-API,mlbb_dynamic_dataset/raw/mlbb_api/analytics/output/observed_pairs.json,JSON,559,False,False,False,True,General metadata/data asset
+MLBB-API,mlbb_dynamic_dataset/raw/mlbb_api/analytics/output/meta/data_coverage.json,JSON,6,False,True,False,False,General metadata/data asset
+MLBB-API,mlbb_dynamic_dataset/raw/mlbb_api/analytics/output/meta/emerging_signals.json,JSON,0,False,False,False,False,General metadata/data asset
+MLBB-API,mlbb_dynamic_dataset/raw/mlbb_api/analytics/output/meta/hero_patch_trends.json,JSON,62,False,True,True,True,General metadata/data asset
+MLBB-API,mlbb_dynamic_dataset/raw/mlbb_api/analytics/output/meta/patch_timeline.json,JSON,3,True,True,False,False,General metadata/data asset
+MLBB-API,mlbb_dynamic_dataset/raw/mlbb_api/analytics/output/patterns/ban_response_patterns.json,JSON,51,False,False,True,False,General metadata/data asset
+MLBB-API,mlbb_dynamic_dataset/raw/mlbb_api/analytics/output/patterns/draft_flexibility.json,JSON,5,False,False,False,False,General metadata/data asset
+MLBB-API,mlbb_dynamic_dataset/raw/mlbb_api/analytics/output/patterns/multi_step_sequences.json,JSON,3,False,False,True,False,General metadata/data asset
+MLBB-API,mlbb_dynamic_dataset/raw/mlbb_api/analytics/output/patterns/opponent_tendencies.json,JSON,106,False,False,True,False,General metadata/data asset
+MLBB-API,mlbb_dynamic_dataset/raw/mlbb_api/analytics/output/patterns/patch_tendencies.json,JSON,100,False,True,True,False,General metadata/data asset
+MLBB-API,mlbb_dynamic_dataset/raw/mlbb_api/analytics/output/patterns/pick_response_patterns.json,JSON,100,False,False,True,True,General metadata/data asset
+MLBB-API,mlbb_dynamic_dataset/raw/mlbb_api/analytics/output/patterns/team_tendencies.json,JSON,8,False,False,True,True,General metadata/data asset
+MLBB-API,mlbb_dynamic_dataset/raw/mlbb_api/analytics/output/scouting/scouting_evidence.json,JSON,100,False,True,True,True,General metadata/data asset
+MLBB-API,mlbb_dynamic_dataset/raw/mlbb_api/analytics/output/scouting/team_scouting_summary.json,JSON,7,False,True,True,True,General metadata/data asset
+MLBB-API,mlbb_dynamic_dataset/raw/mlbb_api/analytics/output/scouting/reports/scouting_report_ap_bren.json,JSON,10,False,True,True,True,General metadata/data asset
+MLBB-API,mlbb_dynamic_dataset/raw/mlbb_api/esports/unresolved_entities.json,JSON,1,False,False,False,False,General metadata/data asset
+MLBB-API,mlbb_dynamic_dataset/raw/mlbb_api/esports/draft_states/m5_knockout_draft_states.json,JSON,1139,True,True,True,True,Official 57 match M5 Knockout records with 5v5 draft
+MLBB-API,mlbb_dynamic_dataset/raw/mlbb_api/esports/matches/m5_knockout_matches.json,JSON,57,True,True,True,True,Official 57 match M5 Knockout records with 5v5 draft
+MLBB-API,mlbb_dynamic_dataset/raw/mlbb_api/esports/matches/series.json,JSON,14,True,False,False,True,General metadata/data asset
+MLBB-API,mlbb_dynamic_dataset/raw/mlbb_api/esports/players/players.json,JSON,10,True,False,False,False,General metadata/data asset
+MLBB-API,mlbb_dynamic_dataset/raw/mlbb_api/esports/teams/teams.json,JSON,10,True,False,False,False,General metadata/data asset
+MLBB-API,mlbb_dynamic_dataset/raw/mlbb_api/esports/tournaments/mpl_id_s16.json,JSON,9,False,False,False,False,General metadata/data asset
+MLBB-API,mlbb_dynamic_dataset/raw/mlbb_api/esports/tournaments/tournaments.json,JSON,1,True,False,False,False,General metadata/data asset
+MLBB-API,mlbb_dynamic_dataset/raw/mlbb_api/patches/patches.json,JSON,3,True,True,False,False,Patch balance logs and dev notes
+MLBB-API,mlbb_dynamic_dataset/raw/mlbb_api/patches/windows.json,JSON,1,True,True,False,False,Patch balance logs and dev notes
+MLBB-API,mlbb_dynamic_dataset/raw/mlbb_api/patches/changelogs/patch_1_8_30.json,JSON,31,True,True,False,False,Patch balance logs and dev notes
+MLBB-API,mlbb_dynamic_dataset/raw/mlbb_api/patches/changelogs/patch_1_8_44.json,JSON,98,True,True,False,False,Patch balance logs and dev notes
+MLBB-API,mlbb_dynamic_dataset/raw/mlbb_api/patches/changelogs/patch_2_1_95.json,JSON,3,True,True,False,False,Patch balance logs and dev notes
+MLBB-API,mlbb_dynamic_dataset/raw/mlbb_api/patches/raw/patch_1_8_30_raw.json,JSON,3,True,True,False,False,Patch balance logs and dev notes
+MLBB-API,mlbb_dynamic_dataset/raw/mlbb_api/patches/raw/patch_1_8_44_raw.json,JSON,3,True,True,False,False,Patch balance logs and dev notes
+MLBB-API,mlbb_dynamic_dataset/raw/mlbb_api/patches/raw/patch_2_1_95_raw.json,JSON,3,True,True,True,False,Patch balance logs and dev notes
+MLBB-API,mlbb_dynamic_dataset/raw/mlbb_api/scripts/esports/raw/liquipedia/m5_knockout_raw.json,JSON,3,True,False,True,True,Official 57 match M5 Knockout records with 5v5 draft
+MLBB-API,mlbb_dynamic_dataset/raw/mlbb_api/specification/emblem-meta.json,JSON,1,True,False,False,False,General metadata/data asset
+MLBB-API,mlbb_dynamic_dataset/raw/mlbb_api/specification/esports_analytics_schema.json,JSON,5,True,False,True,True,General metadata/data asset
+MLBB-API,mlbb_dynamic_dataset/raw/mlbb_api/specification/hero-meta.json,JSON,1,True,False,False,False,Canonical hero definitions and base attributes
+MLBB-API,mlbb_dynamic_dataset/raw/mlbb_api/specification/item-meta.json,JSON,1,True,False,False,False,General metadata/data asset
+MLBB-API,mlbb_dynamic_dataset/raw/mlbb_api/specification/modifiers-schema.json,JSON,1,True,False,False,False,General metadata/data asset
+MLBB-API,mlbb_dynamic_dataset/raw/mlbb_api/v1/emblem-meta-final.json,JSON,7,True,False,False,False,General metadata/data asset
+MLBB-API,mlbb_dynamic_dataset/raw/mlbb_api/v1/hero-meta-final.json,JSON,133,True,False,False,False,Canonical hero definitions and base attributes
+MLBB-API,mlbb_dynamic_dataset/raw/mlbb_api/v1/item-meta-final.json,JSON,89,True,True,False,False,General metadata/data asset
+MLBB Lab,mlbb_dynamic_dataset/raw/mlbb_lab/reports.html,HTML,1,True,False,True,False,Web snapshot of tournament report overview
+Processed Pipeline,mlbb_dynamic_dataset/processed/candidate_features.csv,CSV,57,False,True,False,True,General metadata/data asset
+Processed Pipeline,mlbb_dynamic_dataset/processed/coaching_cases.json,JSON,6,False,True,True,False,General metadata/data asset
+Processed Pipeline,mlbb_dynamic_dataset/processed/drafts.csv,CSV,1499,False,True,True,True,General metadata/data asset
+Processed Pipeline,mlbb_dynamic_dataset/processed/draft_heuristics.csv,CSV,62,False,False,True,True,General metadata/data asset
+Processed Pipeline,mlbb_dynamic_dataset/processed/draft_states.csv,CSV,1139,False,True,True,True,General metadata/data asset
+Processed Pipeline,mlbb_dynamic_dataset/processed/hero_meta.csv,CSV,133,False,False,True,True,Canonical hero definitions and base attributes
+Processed Pipeline,mlbb_dynamic_dataset/processed/matches.csv,CSV,109,True,True,True,True,General metadata/data asset
+Processed Pipeline,mlbb_dynamic_dataset/processed/meta_drift.csv,CSV,133,False,True,True,True,General metadata/data asset
+Processed Pipeline,mlbb_dynamic_dataset/processed/meta_snapshots.csv,CSV,196,True,True,True,True,General metadata/data asset
+Processed Pipeline,mlbb_dynamic_dataset/processed/meta_transition.csv,CSV,133,False,True,True,True,General metadata/data asset
+Processed Pipeline,mlbb_dynamic_dataset/processed/patch_changes.csv,CSV,148,True,True,False,True,General metadata/data asset
+Processed Pipeline,mlbb_dynamic_dataset/processed/pro_ranked_meta_gap.csv,CSV,62,False,False,True,True,General metadata/data asset
+Processed Pipeline,mlbb_dynamic_dataset/processed/temporal_index.csv,CSV,75,True,True,False,True,General metadata/data asset
+System Metadata,mlbb_dynamic_dataset/metadata/download_metadata.json,JSON,6,True,True,False,False,General metadata/data asset
+System Metadata,mlbb_dynamic_dataset/metadata/processing_metadata.json,JSON,3,True,True,True,True,General metadata/data asset

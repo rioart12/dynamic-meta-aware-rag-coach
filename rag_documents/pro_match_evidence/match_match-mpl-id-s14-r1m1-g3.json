@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.9.20",
+    "date": "2024-10-23",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "RED",
+    "tournament": "MPL Indonesia Season 14",
+    "match_id": "match-mpl-id-s14-r1m1-g3",
+    "season": "14",
+    "blue_team": "ae",
+    "red_team": "btr",
+    "blue_picks": "Benedetta, Alpha, Zhuxin, Clint, Edith",
+    "red_picks": "Ruby, Nolan, Yve, Beatrix, Hylos"
+  },
+  "document_id": "match_ev_match-mpl-id-s14-r1m1-g3",
+  "title": "Match Evidence: match-mpl-id-s14-r1m1-g3 (RED Win)",
+  "text": "Competitive Tournament Match Evidence: match-mpl-id-s14-r1m1-g3\nTournament: MPL Indonesia Season 14 (Playoffs) | Format: BO5 (Game 3)\nDate: 2024-10-23 | Patch: 1.9.20\nDuration: 20:31 (1231 seconds)\nBlue Side Team: ae\n  - Blue Picks: Benedetta, Alpha, Zhuxin, Clint, Edith\n  - Blue Bans : Harith, Mathilda, Wanwan, Tigreal, Chou\nRed Side Team: btr\n  - Red Picks : Ruby, Nolan, Yve, Beatrix, Hylos\n  - Red Bans  : Fanny, Suyou, Chip, Gatotkaca, Phoveus\nResult: RED Side Victory (btr won)\nKey Observation: btr won on RED side executing the draft [Ruby, Nolan, Yve, Beatrix, Hylos].\n"
+}

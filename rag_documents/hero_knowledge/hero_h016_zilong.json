@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "source": "hero_meta.csv",
+    "patch": "2.1.88",
+    "date": "2026-08-20",
+    "hero": "Zilong",
+    "source_type": "structured_feature_store",
+    "document_type": "hero_knowledge",
+    "role": "Fighter",
+    "tier": "D"
+  },
+  "document_id": "hero_kb_h016",
+  "title": "Hero Knowledge Profile: Zilong",
+  "text": "Hero: Zilong (ID: h016)\nPrimary Role: Fighter | Secondary: Assassin\nRecommended Lane: nan\nDamage Type: physical | Resource: mana\nSpecialties: Chase, Damage\nBase Attributes (Lvl 1): HP=2511 (+217.0/lvl), Phys Atk=123 (+9.0/lvl), Phys Def=25, Magic Def=15, Move Speed=265\nCurrent Meta Tier: Tier D\nPro Tournament Stats: Win Rate=nan, Contest Rate=nan, Category=nan\nKey Counters: No hard counters recorded\nKey Synergies: No established synergies recorded\n"
+}

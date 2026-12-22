@@ -1,0 +1,5 @@
+experiment_id,objective,train_patches,validation_patches,test_patch,train_count,validation_count,test_count,temporal_direction,status
+EXP-HOLDOUT-M5,Evaluasi adaptasi ke Patch 1.8.44 (M5 World Championship) setelah belajar dari M4 & MPL S12,1.7.44;1.8.20,1.8.20,1.8.44,111,36,57,STRICT_CHRONOLOGICAL_FORWARD,PROTOCOL_LOCKED
+EXP-HOLDOUT-S13,Evaluasi adaptasi ke Patch 1.8.84 (MPL ID S13) setelah rilis balance pasca M5,1.7.44;1.8.20;1.8.44,1.8.44,1.8.84,168,57,34,STRICT_CHRONOLOGICAL_FORWARD,PROTOCOL_LOCKED
+EXP-HOLDOUT-S14,Evaluasi adaptasi ke Patch 1.9.20 (MPL ID S14) setelah revamp assassin meta,1.7.44;1.8.20;1.8.44;1.8.84,1.8.84,1.9.20,202,34,35,STRICT_CHRONOLOGICAL_FORWARD,PROTOCOL_LOCKED
+EXP-HOLDOUT-M6,Evaluasi adaptasi ke Patch 1.9.32 (M6 World Championship) sebagai puncak evaluasi unseen meta,1.7.44;1.8.20;1.8.44;1.8.84;1.9.20,1.9.20,1.9.32,237,35,49,STRICT_CHRONOLOGICAL_FORWARD,PROTOCOL_LOCKED

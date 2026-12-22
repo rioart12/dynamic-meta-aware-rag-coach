@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.9.32",
+    "date": "2024-12-11",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "BLUE",
+    "tournament": "M6 World Championship",
+    "match_id": "match-m6-world-championship-r2m4-g3",
+    "season": "6",
+    "blue_team": "Falcon Esports",
+    "red_team": "Team Spirit",
+    "blue_picks": "Cici, Fredrinn, Pharsa, Bruno, Chip",
+    "red_picks": "Gloo, Hayabusa, Yve, Granger, Gatotkaca"
+  },
+  "document_id": "match_ev_match-m6-world-championship-r2m4-g3",
+  "title": "Match Evidence: match-m6-world-championship-r2m4-g3 (BLUE Win)",
+  "text": "Competitive Tournament Match Evidence: match-m6-world-championship-r2m4-g3\nTournament: M6 World Championship (Knockout Stage) | Format: BO5 (Game 3)\nDate: 2024-12-11 | Patch: 1.9.32\nDuration: 16:37 (997 seconds)\nBlue Side Team: Falcon Esports\n  - Blue Picks: Cici, Fredrinn, Pharsa, Bruno, Chip\n  - Blue Bans : Mathilda, Zhuxin, Hilda, Tigreal, Hylos\nRed Side Team: Team Spirit\n  - Red Picks : Gloo, Hayabusa, Yve, Granger, Gatotkaca\n  - Red Bans  : Fanny, Joy, Suyou, Faramis, Vexana\nResult: BLUE Side Victory (Falcon Esports won)\nKey Observation: Falcon Esports won on BLUE side executing the draft [Cici, Fredrinn, Pharsa, Bruno, Chip].\n"
+}

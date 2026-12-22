@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.8.84",
+    "date": "2024-06-09",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "BLUE",
+    "tournament": "MPL Indonesia Season 13",
+    "match_id": "match-mpl-id-s13-r2m1-g4",
+    "season": "13",
+    "blue_team": "onic",
+    "red_team": "geek fam id",
+    "blue_picks": "Uranus, Fanny, Luo Yi, Karrie, Ruby",
+    "red_picks": "X.Borg, Barats, Novaria, Claude, Franco"
+  },
+  "document_id": "match_ev_match-mpl-id-s13-r2m1-g4",
+  "title": "Match Evidence: match-mpl-id-s13-r2m1-g4 (BLUE Win)",
+  "text": "Competitive Tournament Match Evidence: match-mpl-id-s13-r2m1-g4\nTournament: MPL Indonesia Season 13 (Playoffs) | Format: BO5 (Game 4)\nDate: 2024-06-09 | Patch: 1.8.84\nDuration: 19:58 (1198 seconds)\nBlue Side Team: onic\n  - Blue Picks: Uranus, Fanny, Luo Yi, Karrie, Ruby\n  - Blue Bans : Helcurt, Chip, Moskov, Masha, Floryn\nRed Side Team: geek fam id\n  - Red Picks : X.Borg, Barats, Novaria, Claude, Franco\n  - Red Bans  : Ling, Harith, Fredrinn, Paquito, Kaja\nResult: BLUE Side Victory (onic won)\nKey Observation: onic won on BLUE side executing the draft [Uranus, Fanny, Luo Yi, Karrie, Ruby].\n"
+}

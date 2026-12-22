@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.8.84",
+    "date": "2024-06-09",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "BLUE",
+    "tournament": "MPL Indonesia Season 13",
+    "match_id": "match-mpl-id-s13-r3m2-g3",
+    "season": "13",
+    "blue_team": "geek fam id",
+    "red_team": "evos",
+    "blue_picks": "Lapu-Lapu, Fredrinn, Luo Yi, Claude, Ruby",
+    "red_picks": "Masha, Alpha, Vexana, Roger, Tigreal"
+  },
+  "document_id": "match_ev_match-mpl-id-s13-r3m2-g3",
+  "title": "Match Evidence: match-mpl-id-s13-r3m2-g3 (BLUE Win)",
+  "text": "Competitive Tournament Match Evidence: match-mpl-id-s13-r3m2-g3\nTournament: MPL Indonesia Season 13 (Playoffs) | Format: BO5 (Game 3)\nDate: 2024-06-09 | Patch: 1.8.84\nDuration: 18:12 (1092 seconds)\nBlue Side Team: geek fam id\n  - Blue Picks: Lapu-Lapu, Fredrinn, Luo Yi, Claude, Ruby\n  - Blue Bans : Angela, X.Borg, Moskov, Valentina, Novaria\nRed Side Team: evos\n  - Red Picks : Masha, Alpha, Vexana, Roger, Tigreal\n  - Red Bans  : Harith, Chip, Helcurt, Floryn, Edith\nResult: BLUE Side Victory (geek fam id won)\nKey Observation: geek fam id won on BLUE side executing the draft [Lapu-Lapu, Fredrinn, Luo Yi, Claude, Ruby].\n"
+}

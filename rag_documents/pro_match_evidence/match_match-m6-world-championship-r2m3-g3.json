@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.9.32",
+    "date": "2024-12-11",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "BLUE",
+    "tournament": "M6 World Championship",
+    "match_id": "match-m6-world-championship-r2m3-g3",
+    "season": "6",
+    "blue_team": "Selangor Red Giants",
+    "red_team": "RRQ Hoshi",
+    "blue_picks": "Chou, Joy, Pharsa, Granger, Khufra",
+    "red_picks": "Gloo, Suyou, Valentina, Claude, Jawhead"
+  },
+  "document_id": "match_ev_match-m6-world-championship-r2m3-g3",
+  "title": "Match Evidence: match-m6-world-championship-r2m3-g3 (BLUE Win)",
+  "text": "Competitive Tournament Match Evidence: match-m6-world-championship-r2m3-g3\nTournament: M6 World Championship (Knockout Stage) | Format: BO5 (Game 3)\nDate: 2024-12-11 | Patch: 1.9.32\nDuration: 15:37 (937 seconds)\nBlue Side Team: Selangor Red Giants\n  - Blue Picks: Chou, Joy, Pharsa, Granger, Khufra\n  - Blue Bans : Phoveus, Zhuxin, Bruno, Wanwan, Irithel\nRed Side Team: RRQ Hoshi\n  - Red Picks : Gloo, Suyou, Valentina, Claude, Jawhead\n  - Red Bans  : Fanny, Hilda, Mathilda, Gatotkaca, Chip\nResult: BLUE Side Victory (Selangor Red Giants won)\nKey Observation: Selangor Red Giants won on BLUE side executing the draft [Chou, Joy, Pharsa, Granger, Khufra].\n"
+}

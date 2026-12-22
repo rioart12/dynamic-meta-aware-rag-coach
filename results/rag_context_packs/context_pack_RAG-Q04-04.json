@@ -1,0 +1,120 @@
+{
+  "query_id": "RAG-Q04-04",
+  "query_type": "Team Composition",
+  "decision_date": "2026-08-20",
+  "decision_patch": "2.1.88",
+  "query_text": "Sinergi late-game frontline sustain Hylos dan magic scaling burst Cecilion pada patch 2.1.88",
+  "retrieval_method": "dynamic_meta_aware",
+  "evidence": [
+    {
+      "document_id": "hero_kb_h091",
+      "rank": 1,
+      "source": "hero_meta.csv",
+      "date": "2026-08-20",
+      "patch": "2.1.88",
+      "source_type": "structured_feature_store",
+      "document_type": "hero_knowledge",
+      "title": "Hero Knowledge Profile: Cecilion",
+      "text": "Hero: Cecilion (ID: h091)\nPrimary Role: Mage | Secondary: None\nRecommended Lane: Mid\nDamage Type: magic | Resource: mana\nSpecialties: Poke, Burst\nBase Attributes (Lvl 1): HP=2456 (+142.5/lvl), Phys Atk=105 (+4.71/lvl), Phys Def=18, Magic Def=15, Move Speed=255\nCurrent Meta Tier: Tier D\nPro Tournament Stats: Win Rate=nan, Contest Rate=nan, Category=nan\nKey Counters: No hard counters recorded\nKey Synergies: No established synergies recorded\n"
+    },
+    {
+      "document_id": "drift_h091_cecilion",
+      "rank": 2,
+      "source": "meta_drift.csv",
+      "date": "2026-08-20",
+      "patch": "2.1.88",
+      "source_type": "derived_drift_analytics",
+      "document_type": "meta_drift",
+      "title": "Meta Drift Analysis: Cecilion (C -> D (-1))",
+      "text": "Meta Drift Report: Cecilion (Role: Mage, Lane: Mid)\nChronological Transition: Patch 1.8.44 -> Patch 2.1.88\nTier Evolution: C -> D (-1)\nContest Rate Shift: +10.00% (Pick Shift: +5.00%, Ban Shift: +5.00%)\nObserved Win Rate Shift: +0.00%\nDrift Magnitude Score: 10.0/100 | Classification: MODERATE_SHIFT\nCoaching Implication: Cecilion experienced a Moderate Shift. Priority in draft planning should be adjusted accordingly.\n"
+    },
+    {
+      "document_id": "drift_h049_hylos",
+      "rank": 3,
+      "source": "meta_drift.csv",
+      "date": "2026-08-20",
+      "patch": "2.1.88",
+      "source_type": "derived_drift_analytics",
+      "document_type": "meta_drift",
+      "title": "Meta Drift Analysis: Hylos (C (Unchanged))",
+      "text": "Meta Drift Report: Hylos (Role: Tank, Lane: Roam)\nChronological Transition: Patch 1.8.44 -> Patch 2.1.88\nTier Evolution: C (Unchanged)\nContest Rate Shift: +10.00% (Pick Shift: +5.00%, Ban Shift: +5.00%)\nObserved Win Rate Shift: +0.00%\nDrift Magnitude Score: 4.0/100 | Classification: MODERATE_SHIFT\nCoaching Implication: Hylos experienced a Moderate Shift. Priority in draft planning should be adjusted accordingly.\n"
+    },
+    {
+      "document_id": "hero_kb_h049",
+      "rank": 4,
+      "source": "hero_meta.csv",
+      "date": "2026-08-20",
+      "patch": "2.1.88",
+      "source_type": "structured_feature_store",
+      "document_type": "hero_knowledge",
+      "title": "Hero Knowledge Profile: Hylos",
+      "text": "Hero: Hylos (ID: h049)\nPrimary Role: Tank | Secondary: None\nRecommended Lane: Roam\nDamage Type: magic | Resource: mana\nSpecialties: Guard, Initiator\nBase Attributes (Lvl 1): HP=2709 (+302.21/lvl), Phys Atk=105 (+6.64/lvl), Phys Def=17, Magic Def=15, Move Speed=260\nCurrent Meta Tier: Tier C\nPro Tournament Stats: Win Rate=nan, Contest Rate=nan, Category=nan\nKey Counters: No hard counters recorded\nKey Synergies: No established synergies recorded\n"
+    },
+    {
+      "document_id": "hero_kb_h107",
+      "rank": 5,
+      "source": "hero_meta.csv",
+      "date": "2026-08-20",
+      "patch": "2.1.88",
+      "source_type": "structured_feature_store",
+      "document_type": "hero_knowledge",
+      "title": "Hero Knowledge Profile: Natan",
+      "text": "Hero: Natan (ID: h107)\nPrimary Role: Marksman | Secondary: None\nRecommended Lane: Gold\nDamage Type: magic | Resource: mana\nSpecialties: Burst, Magic Damage\nBase Attributes (Lvl 1): HP=2285 (+159.86/lvl), Phys Atk=110 (+11.0/lvl), Phys Def=17, Magic Def=15, Move Speed=245\nCurrent Meta Tier: Tier D\nPro Tournament Stats: Win Rate=nan, Contest Rate=nan, Category=nan\nKey Counters: No hard counters recorded\nKey Synergies: No established synergies recorded\n"
+    },
+    {
+      "document_id": "hero_kb_h056",
+      "rank": 6,
+      "source": "hero_meta.csv",
+      "date": "2026-08-20",
+      "patch": "2.1.88",
+      "source_type": "structured_feature_store",
+      "document_type": "hero_knowledge",
+      "title": "Hero Knowledge Profile: Gusion",
+      "text": "Hero: Gusion (ID: h056)\nPrimary Role: Assassin | Secondary: None\nRecommended Lane: Mid\nDamage Type: magic | Resource: mana\nSpecialties: Burst, Magic Damage\nBase Attributes (Lvl 1): HP=2578 (+165.0/lvl), Phys Atk=119 (+8.21/lvl), Phys Def=18, Magic Def=15, Move Speed=260\nCurrent Meta Tier: Tier C\nPro Tournament Stats: Win Rate=1.0, Contest Rate=0.0175, Category=LOW_CONTEST\nKey Counters: No hard counters recorded\nKey Synergies: Terizla (100.0%); Nolan (100.0%); Harith (100.0%); Guinevere (100.0%)\n"
+    },
+    {
+      "document_id": "hero_kb_h080",
+      "rank": 7,
+      "source": "hero_meta.csv",
+      "date": "2026-08-20",
+      "patch": "2.1.88",
+      "source_type": "structured_feature_store",
+      "document_type": "hero_knowledge",
+      "title": "Hero Knowledge Profile: Guinevere",
+      "text": "Hero: Guinevere (ID: h080)\nPrimary Role: Fighter | Secondary: None\nRecommended Lane: nan\nDamage Type: magic | Resource: none\nSpecialties: Burst, Magic Damage\nBase Attributes (Lvl 1): HP=2350 (+212.0/lvl), Phys Atk=126 (+9.21/lvl), Phys Def=18, Magic Def=15, Move Speed=260\nCurrent Meta Tier: Tier C\nPro Tournament Stats: Win Rate=0.4375, Contest Rate=1.0, Category=HIGH_CONTEST\nKey Counters: Nolan (100.0%); Terizla (100.0%); Wanwan (66.7%); Beatrix (100.0%)\nKey Synergies: Dyrroth (50.0%); Lylia (50.0%); Yve (100.0%); Arlott (50.0%)\n"
+    },
+    {
+      "document_id": "hero_kb_h119",
+      "rank": 8,
+      "source": "hero_meta.csv",
+      "date": "2026-08-20",
+      "patch": "2.1.88",
+      "source_type": "structured_feature_store",
+      "document_type": "hero_knowledge",
+      "title": "Hero Knowledge Profile: Novaria",
+      "text": "Hero: Novaria (ID: h119)\nPrimary Role: Mage | Secondary: None\nRecommended Lane: Mid\nDamage Type: magic | Resource: mana\nSpecialties: Burst, Poke\nBase Attributes (Lvl 1): HP=2260 (+135.0/lvl), Phys Atk=115 (+6.21/lvl), Phys Def=15, Magic Def=15, Move Speed=240\nCurrent Meta Tier: Tier A\nPro Tournament Stats: Win Rate=0.5714, Contest Rate=0.3509, Category=MEDIUM_CONTEST\nKey Counters: Nolan (100.0%)\nKey Synergies: Nolan (100.0%)\n"
+    },
+    {
+      "document_id": "hero_kb_h101",
+      "rank": 9,
+      "source": "hero_meta.csv",
+      "date": "2026-08-20",
+      "patch": "2.1.88",
+      "source_type": "structured_feature_store",
+      "document_type": "hero_knowledge",
+      "title": "Hero Knowledge Profile: Yve",
+      "text": "Hero: Yve (ID: h101)\nPrimary Role: Mage | Secondary: None\nRecommended Lane: Mid\nDamage Type: magic | Resource: mana\nSpecialties: Burst, Poke\nBase Attributes (Lvl 1): HP=2530 (+181.14/lvl), Phys Atk=115 (+6.43/lvl), Phys Def=19, Magic Def=15, Move Speed=245\nCurrent Meta Tier: Tier D\nPro Tournament Stats: Win Rate=0.6667, Contest Rate=0.0526, Category=LOW_CONTEST\nKey Counters: Fredrinn (100.0%); Edith (100.0%)\nKey Synergies: Arlott (100.0%)\n"
+    },
+    {
+      "document_id": "hero_kb_h005",
+      "rank": 10,
+      "source": "hero_meta.csv",
+      "date": "2026-08-20",
+      "patch": "2.1.88",
+      "source_type": "structured_feature_store",
+      "document_type": "hero_knowledge",
+      "title": "Hero Knowledge Profile: Nana",
+      "text": "Hero: Nana (ID: h005)\nPrimary Role: Mage | Secondary: None\nRecommended Lane: Mid\nDamage Type: magic | Resource: mana\nSpecialties: Poke, Burst\nBase Attributes (Lvl 1): HP=2501 (+130.0/lvl), Phys Atk=115 (+7.29/lvl), Phys Def=17, Magic Def=15, Move Speed=250\nCurrent Meta Tier: Tier C\nPro Tournament Stats: Win Rate=nan, Contest Rate=nan, Category=nan\nKey Counters: No hard counters recorded\nKey Synergies: No established synergies recorded\n"
+    }
+  ]
+}

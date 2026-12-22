@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "source": "hero_meta.csv",
+    "patch": "2.1.88",
+    "date": "2026-08-20",
+    "hero": "Gusion",
+    "source_type": "structured_feature_store",
+    "document_type": "hero_knowledge",
+    "role": "Assassin",
+    "tier": "C"
+  },
+  "document_id": "hero_kb_h056",
+  "title": "Hero Knowledge Profile: Gusion",
+  "text": "Hero: Gusion (ID: h056)\nPrimary Role: Assassin | Secondary: None\nRecommended Lane: Mid\nDamage Type: magic | Resource: mana\nSpecialties: Burst, Magic Damage\nBase Attributes (Lvl 1): HP=2578 (+165.0/lvl), Phys Atk=119 (+8.21/lvl), Phys Def=18, Magic Def=15, Move Speed=260\nCurrent Meta Tier: Tier C\nPro Tournament Stats: Win Rate=1.0, Contest Rate=0.0175, Category=LOW_CONTEST\nKey Counters: No hard counters recorded\nKey Synergies: Terizla (100.0%); Nolan (100.0%); Harith (100.0%); Guinevere (100.0%)\n"
+}

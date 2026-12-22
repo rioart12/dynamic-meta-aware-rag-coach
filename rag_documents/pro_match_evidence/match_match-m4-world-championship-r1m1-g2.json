@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.7.44",
+    "date": "2023-01-09",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "RED",
+    "tournament": "M4 World Championship",
+    "match_id": "match-m4-world-championship-r1m1-g2",
+    "season": "4",
+    "blue_team": "RSG Singapore",
+    "red_team": "s11 gaming",
+    "blue_picks": "Lapu-Lapu, Ling, Yve, Lesley, Ruby",
+    "red_picks": "Benedetta, Paquito, Kadita, Claude, Khufra"
+  },
+  "document_id": "match_ev_match-m4-world-championship-r1m1-g2",
+  "title": "Match Evidence: match-m4-world-championship-r1m1-g2 (RED Win)",
+  "text": "Competitive Tournament Match Evidence: match-m4-world-championship-r1m1-g2\nTournament: M4 World Championship (Knockout Stage) | Format: BO3 (Game 2)\nDate: 2023-01-09 | Patch: 1.7.44\nDuration: 13:19 (799 seconds)\nBlue Side Team: RSG Singapore\n  - Blue Picks: Lapu-Lapu, Ling, Yve, Lesley, Ruby\n  - Blue Bans : Joy, Chou, Wanwan, Grock, Atlas\nRed Side Team: s11 gaming\n  - Red Picks : Benedetta, Paquito, Kadita, Claude, Khufra\n  - Red Bans  : Lolita, Karrie, Gloo, Martis, Kaja\nResult: RED Side Victory (s11 gaming won)\nKey Observation: s11 gaming won on RED side executing the draft [Benedetta, Paquito, Kadita, Claude, Khufra].\n"
+}

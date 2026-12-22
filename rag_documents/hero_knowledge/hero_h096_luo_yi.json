@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "source": "hero_meta.csv",
+    "patch": "2.1.88",
+    "date": "2026-08-20",
+    "hero": "Luo Yi",
+    "source_type": "structured_feature_store",
+    "document_type": "hero_knowledge",
+    "role": "Mage",
+    "tier": "D"
+  },
+  "document_id": "hero_kb_h096",
+  "title": "Hero Knowledge Profile: Luo Yi",
+  "text": "Hero: Luo Yi (ID: h096)\nPrimary Role: Mage | Secondary: None\nRecommended Lane: Mid\nDamage Type: magic | Resource: mana\nSpecialties: Support, Crowd Control\nBase Attributes (Lvl 1): HP=2601 (+182.5/lvl), Phys Atk=107 (+6.14/lvl), Phys Def=20, Magic Def=15, Move Speed=250\nCurrent Meta Tier: Tier D\nPro Tournament Stats: Win Rate=nan, Contest Rate=nan, Category=nan\nKey Counters: No hard counters recorded\nKey Synergies: No established synergies recorded\n"
+}

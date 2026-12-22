@@ -1,0 +1,44 @@
+{
+  "query_id": "E06C-Q03-03",
+  "sub_experiment": "E06-C_Terminology_Drift",
+  "query_type": "Lane Matchup",
+  "query_date": "2024-06-09",
+  "target_patch": "1.8.84",
+  "query_text": "Adu tembak sniper jarak jauh Pharsa ulti vs Novaria meteor di MPL S13",
+  "retrieval_method": "dynamic_meta_aware",
+  "evidence": [
+    {
+      "document_id": "match_ev_match-mpl-id-s13-r2m1-g2",
+      "rank": 1,
+      "score": 0.9917,
+      "source": "matches_extended.csv",
+      "date": "2024-06-09",
+      "patch": "1.8.84",
+      "source_type": "esports_match_record",
+      "title": "Match Evidence: match-mpl-id-s13-r2m1-g2 (RED Win)",
+      "text": "Competitive Tournament Match Evidence: match-mpl-id-s13-r2m1-g2\nTournament: MPL Indonesia Season 13 (Playoffs) | Format: BO5 (Game 2)\nDate: 2024-06-09 | Patch: 1.8.84\nDuration: 20:42 (1242 seconds)\nBlue Side Team: onic\n  - Blue Picks: Benedetta, Baxia, Pharsa, Roger, Chip\n  - Blue Bans : Faramis, Helcurt, Luo Yi, Floryn, Mathilda\nRed Side Team: geek fam id\n  - Red Picks : Masha, Fredrinn, Novaria, Moskov, Ruby\n  - Red Bans  : Ling, Harith, Akai, Paquito, Terizla\nResult: RED Side Victory (geek fam id won)\nKey Observation: geek fam id won on RED side executing the draft [Masha, Fredrinn, Novaria, Moskov, Ruby].\n"
+    },
+    {
+      "document_id": "match_ev_match-mpl-id-s13-r4m1-g1",
+      "rank": 2,
+      "score": 0.8653,
+      "source": "matches_extended.csv",
+      "date": "2024-06-09",
+      "patch": "1.8.84",
+      "source_type": "esports_match_record",
+      "title": "Match Evidence: match-mpl-id-s13-r4m1-g1 (RED Win)",
+      "text": "Competitive Tournament Match Evidence: match-mpl-id-s13-r4m1-g1\nTournament: MPL Indonesia Season 13 (Playoffs) | Format: BO7 (Game 1)\nDate: 2024-06-09 | Patch: 1.8.84\nDuration: 16:29 (989 seconds)\nBlue Side Team: evos\n  - Blue Picks: Terizla, Lancelot, Valentina, Roger, Minotaur\n  - Blue Bans : Kadita, Angela, Luo Yi, Cici, Arlott\nRed Side Team: onic\n  - Red Picks : Paquito, Fredrinn, Pharsa, Claude, Ruby\n  - Red Bans  : Harith, Moskov, Chip, Alpha, Nolan\nResult: RED Side Victory (onic won)\nKey Observation: onic won on RED side executing the draft [Paquito, Fredrinn, Pharsa, Claude, Ruby].\n"
+    },
+    {
+      "document_id": "match_ev_match-mpl-id-s13-r4m1-g2",
+      "rank": 3,
+      "score": 0.8653,
+      "source": "matches_extended.csv",
+      "date": "2024-06-09",
+      "patch": "1.8.84",
+      "source_type": "esports_match_record",
+      "title": "Match Evidence: match-mpl-id-s13-r4m1-g2 (RED Win)",
+      "text": "Competitive Tournament Match Evidence: match-mpl-id-s13-r4m1-g2\nTournament: MPL Indonesia Season 13 (Playoffs) | Format: BO7 (Game 2)\nDate: 2024-06-09 | Patch: 1.8.84\nDuration: 20:12 (1212 seconds)\nBlue Side Team: evos\n  - Blue Picks: Terizla, Nolan, Valentina, Karrie, Ruby\n  - Blue Bans : Kadita, Angela, Luo Yi, Thamuz, Cici\nRed Side Team: onic\n  - Red Picks : Barats, Fanny, Pharsa, Roger, Edith\n  - Red Bans  : Harith, Moskov, Chip, Tigreal, Grock\nResult: RED Side Victory (onic won)\nKey Observation: onic won on RED side executing the draft [Barats, Fanny, Pharsa, Roger, Edith].\n"
+    }
+  ]
+}

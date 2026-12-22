@@ -1,0 +1,120 @@
+{
+  "query_id": "RAG-Q03-04",
+  "query_type": "Lane Matchup",
+  "decision_date": "2026-08-20",
+  "decision_patch": "2.1.88",
+  "query_text": "Analisis laning trade level 1-4 EXP lane Chou vs Paquito berdasarkan base stats patch 2.1.88",
+  "retrieval_method": "dynamic_meta_aware",
+  "evidence": [
+    {
+      "document_id": "drift_h103_paquito",
+      "rank": 1,
+      "source": "meta_drift.csv",
+      "date": "2026-08-20",
+      "patch": "2.1.88",
+      "source_type": "derived_drift_analytics",
+      "document_type": "meta_drift",
+      "title": "Meta Drift Analysis: Paquito (S (Unchanged))",
+      "text": "Meta Drift Report: Paquito (Role: Fighter, Lane: nan)\nChronological Transition: Patch 1.8.44 -> Patch 2.1.88\nTier Evolution: S (Unchanged)\nContest Rate Shift: +59.31% (Pick Shift: +27.85%, Ban Shift: +31.46%)\nObserved Win Rate Shift: -10.87%\nDrift Magnitude Score: 26.98/100 | Classification: META_SURGE\nCoaching Implication: Paquito experienced a Meta Surge. Priority in draft planning should be adjusted accordingly.\n"
+    },
+    {
+      "document_id": "hero_kb_h103",
+      "rank": 2,
+      "source": "hero_meta.csv",
+      "date": "2026-08-20",
+      "patch": "2.1.88",
+      "source_type": "structured_feature_store",
+      "document_type": "hero_knowledge",
+      "title": "Hero Knowledge Profile: Paquito",
+      "text": "Hero: Paquito (ID: h103)\nPrimary Role: Fighter | Secondary: Assassin\nRecommended Lane: nan\nDamage Type: physical | Resource: none\nSpecialties: Chase, Damage\nBase Attributes (Lvl 1): HP=2798 (+190.0/lvl), Phys Atk=121 (+10.07/lvl), Phys Def=22, Magic Def=15, Move Speed=260\nCurrent Meta Tier: Tier S\nPro Tournament Stats: Win Rate=0.6667, Contest Rate=0.3509, Category=MEDIUM_CONTEST\nKey Counters: Beatrix (100.0%); Gloo (100.0%); Joy (100.0%)\nKey Synergies: Valentina (50.0%); Fredrinn (75.0%); Novaria (100.0%); Arlott (100.0%)\n"
+    },
+    {
+      "document_id": "hero_kb_h019",
+      "rank": 3,
+      "source": "hero_meta.csv",
+      "date": "2026-08-20",
+      "patch": "2.1.88",
+      "source_type": "structured_feature_store",
+      "document_type": "hero_knowledge",
+      "title": "Hero Knowledge Profile: Minotaur",
+      "text": "Hero: Minotaur (ID: h019)\nPrimary Role: Tank | Secondary: Support\nRecommended Lane: Roam\nDamage Type: physical | Resource: none\nSpecialties: Crowd Control\nBase Attributes (Lvl 1): HP=2859 (+249.0/lvl), Phys Atk=123 (+5.14/lvl), Phys Def=18, Magic Def=10, Move Speed=260\nCurrent Meta Tier: Tier B\nPro Tournament Stats: Win Rate=0.4167, Contest Rate=0.7368, Category=MEDIUM_CONTEST\nKey Counters: Valentina (60.0%); Terizla (100.0%); Paquito (66.7%); Faramis (66.7%)\nKey Synergies: Arlott (50.0%); Claude (50.0%); Wanwan (100.0%); Paquito (50.0%)\n"
+    },
+    {
+      "document_id": "drift_h026_chou",
+      "rank": 4,
+      "source": "meta_drift.csv",
+      "date": "2026-08-20",
+      "patch": "2.1.88",
+      "source_type": "derived_drift_analytics",
+      "document_type": "meta_drift",
+      "title": "Meta Drift Analysis: Chou (C (Unchanged))",
+      "text": "Meta Drift Report: Chou (Role: Fighter, Lane: Roam)\nChronological Transition: Patch 1.8.44 -> Patch 2.1.88\nTier Evolution: C (Unchanged)\nContest Rate Shift: +9.47% (Pick Shift: +1.23%, Ban Shift: +8.25%)\nObserved Win Rate Shift: +0.00%\nDrift Magnitude Score: 3.79/100 | Classification: STABLE\nCoaching Implication: Chou experienced a Stable. Priority in draft planning should be adjusted accordingly.\n"
+    },
+    {
+      "document_id": "hero_kb_h026",
+      "rank": 5,
+      "source": "hero_meta.csv",
+      "date": "2026-08-20",
+      "patch": "2.1.88",
+      "source_type": "structured_feature_store",
+      "document_type": "hero_knowledge",
+      "title": "Hero Knowledge Profile: Chou",
+      "text": "Hero: Chou (ID: h026)\nPrimary Role: Fighter | Secondary: None\nRecommended Lane: Roam\nDamage Type: physical | Resource: none\nSpecialties: Chase, Control\nBase Attributes (Lvl 1): HP=2530 (+217.0/lvl), Phys Atk=121 (+10.07/lvl), Phys Def=23, Magic Def=15, Move Speed=260\nCurrent Meta Tier: Tier C\nPro Tournament Stats: Win Rate=0.6, Contest Rate=0.1053, Category=LOW_CONTEST\nKey Counters: Lapu-Lapu (100.0%); Fredrinn (100.0%)\nKey Synergies: Valentina (75.0%); Claude (100.0%); Martis (50.0%); Wanwan (50.0%)\n"
+    },
+    {
+      "document_id": "hero_kb_h089",
+      "rank": 6,
+      "source": "hero_meta.csv",
+      "date": "2026-08-20",
+      "patch": "2.1.88",
+      "source_type": "structured_feature_store",
+      "document_type": "hero_knowledge",
+      "title": "Hero Knowledge Profile: Wanwan",
+      "text": "Hero: Wanwan (ID: h089)\nPrimary Role: Marksman | Secondary: None\nRecommended Lane: Gold\nDamage Type: physical | Resource: mana\nSpecialties: Finisher, Burst\nBase Attributes (Lvl 1): HP=2540 (+133.5/lvl), Phys Atk=95 (+10.5/lvl), Phys Def=15, Magic Def=15, Move Speed=245\nCurrent Meta Tier: Tier D\nPro Tournament Stats: Win Rate=0.7143, Contest Rate=0.9298, Category=HIGH_CONTEST\nKey Counters: Phoveus (100.0%)\nKey Synergies: Valentina (66.7%); Fredrinn (66.7%); Novaria (66.7%); Paquito (100.0%)\n"
+    },
+    {
+      "document_id": "hero_kb_h034",
+      "rank": 7,
+      "source": "hero_meta.csv",
+      "date": "2026-08-20",
+      "patch": "2.1.88",
+      "source_type": "structured_feature_store",
+      "document_type": "hero_knowledge",
+      "title": "Hero Knowledge Profile: Estes",
+      "text": "Hero: Estes (ID: h034)\nPrimary Role: Support | Secondary: None\nRecommended Lane: Roam\nDamage Type: magic | Resource: mana\nSpecialties: Regen, Guard\nBase Attributes (Lvl 1): HP=2221 (+123.5/lvl), Phys Atk=120 (+7.21/lvl), Phys Def=13, Magic Def=15, Move Speed=240\nCurrent Meta Tier: Tier B\nPro Tournament Stats: Win Rate=0.6667, Contest Rate=0.0877, Category=LOW_CONTEST\nKey Counters: Gloo (100.0%); Martis (100.0%); Mathilda (100.0%)\nKey Synergies: Paquito (50.0%); Fredrinn (50.0%); Valentina (50.0%); Terizla (100.0%)\n"
+    },
+    {
+      "document_id": "hero_kb_h051",
+      "rank": 8,
+      "source": "hero_meta.csv",
+      "date": "2026-08-20",
+      "patch": "2.1.88",
+      "source_type": "structured_feature_store",
+      "document_type": "hero_knowledge",
+      "title": "Hero Knowledge Profile: Helcurt",
+      "text": "Hero: Helcurt (ID: h051)\nPrimary Role: Assassin | Secondary: None\nRecommended Lane: Jungle\nDamage Type: physical | Resource: none\nSpecialties: Push, Burst\nBase Attributes (Lvl 1): HP=2599 (+161.0/lvl), Phys Atk=121 (+11.0/lvl), Phys Def=17, Magic Def=15, Move Speed=255\nCurrent Meta Tier: Tier B\nPro Tournament Stats: Win Rate=0.5, Contest Rate=0.0526, Category=LOW_CONTEST\nKey Counters: Edith (100.0%); Paquito (100.0%); Valentina (100.0%)\nKey Synergies: Terizla (50.0%); Faramis (100.0%); Wanwan (100.0%); Kaja (100.0%)\n"
+    },
+    {
+      "document_id": "hero_kb_h100",
+      "rank": 9,
+      "source": "hero_meta.csv",
+      "date": "2026-08-20",
+      "patch": "2.1.88",
+      "source_type": "structured_feature_store",
+      "document_type": "hero_knowledge",
+      "title": "Hero Knowledge Profile: Brody",
+      "text": "Hero: Brody (ID: h100)\nPrimary Role: Marksman | Secondary: None\nRecommended Lane: Gold\nDamage Type: physical | Resource: mana\nSpecialties: Burst, Finisher\nBase Attributes (Lvl 1): HP=2288 (+164.93/lvl), Phys Atk=105 (+10.0/lvl), Phys Def=20, Magic Def=15, Move Speed=253\nCurrent Meta Tier: Tier B\nPro Tournament Stats: Win Rate=0.6154, Contest Rate=0.3333, Category=MEDIUM_CONTEST\nKey Counters: Valentina (57.1%); Fredrinn (75.0%); Paquito (75.0%)\nKey Synergies: Novaria (75.0%); Mathilda (100.0%); Fredrinn (100.0%); Arlott (66.7%)\n"
+    },
+    {
+      "document_id": "hero_kb_h012",
+      "rank": 10,
+      "source": "hero_meta.csv",
+      "date": "2026-08-20",
+      "patch": "2.1.88",
+      "source_type": "structured_feature_store",
+      "document_type": "hero_knowledge",
+      "title": "Hero Knowledge Profile: Bruno",
+      "text": "Hero: Bruno (ID: h012)\nPrimary Role: Marksman | Secondary: None\nRecommended Lane: Gold\nDamage Type: physical | Resource: mana\nSpecialties: Finisher, Burst\nBase Attributes (Lvl 1): HP=2270 (+160.0/lvl), Phys Atk=145 (+14.5/lvl), Phys Def=17, Magic Def=15, Move Speed=240\nCurrent Meta Tier: Tier D\nPro Tournament Stats: Win Rate=0.4857, Contest Rate=0.7544, Category=HIGH_CONTEST\nKey Counters: Claude (58.3%); Brody (57.1%); Mathilda (71.4%); Arlott (66.7%)\nKey Synergies: Valentina (55.6%); Terizla (57.1%); Baxia (50.0%); Paquito (60.0%)\n"
+    }
+  ]
+}

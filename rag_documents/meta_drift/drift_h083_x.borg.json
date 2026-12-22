@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "source": "meta_drift.csv",
+    "patch": "2.1.88",
+    "date": "2026-08-20",
+    "hero": "X.Borg",
+    "source_type": "derived_drift_analytics",
+    "document_type": "meta_drift",
+    "shift_category": "MODERATE_SHIFT",
+    "tier_step_delta": -1
+  },
+  "document_id": "drift_h083_x.borg",
+  "title": "Meta Drift Analysis: X.Borg (B -> C (-1))",
+  "text": "Meta Drift Report: X.Borg (Role: Fighter, Lane: nan)\nChronological Transition: Patch 1.8.44 -> Patch 2.1.88\nTier Evolution: B -> C (-1)\nContest Rate Shift: +16.49% (Pick Shift: +8.25%, Ban Shift: +8.25%)\nObserved Win Rate Shift: +0.00%\nDrift Magnitude Score: 12.6/100 | Classification: MODERATE_SHIFT\nCoaching Implication: X.Borg experienced a Moderate Shift. Priority in draft planning should be adjusted accordingly.\n"
+}

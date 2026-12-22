@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.8.84",
+    "date": "2024-06-09",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "BLUE",
+    "tournament": "MPL Indonesia Season 13",
+    "match_id": "match-mpl-id-s13-r1m1-g3",
+    "season": "13",
+    "blue_team": "rrq",
+    "red_team": "geek fam id",
+    "blue_picks": "Esmeralda, Fredrinn, Vexana, Roger, Chip",
+    "red_picks": "Yu Zhong, Barats, Luo Yi, Natan, Mathilda"
+  },
+  "document_id": "match_ev_match-mpl-id-s13-r1m1-g3",
+  "title": "Match Evidence: match-mpl-id-s13-r1m1-g3 (BLUE Win)",
+  "text": "Competitive Tournament Match Evidence: match-mpl-id-s13-r1m1-g3\nTournament: MPL Indonesia Season 13 (Playoffs) | Format: BO5 (Game 3)\nDate: 2024-06-09 | Patch: 1.8.84\nDuration: 18:22 (1102 seconds)\nBlue Side Team: rrq\n  - Blue Picks: Esmeralda, Fredrinn, Vexana, Roger, Chip\n  - Blue Bans : Helcurt, Faramis, Angela, Minotaur, Floryn\nRed Side Team: geek fam id\n  - Red Picks : Yu Zhong, Barats, Luo Yi, Natan, Mathilda\n  - Red Bans  : Harith, Moskov, Claude, Masha, X.Borg\nResult: BLUE Side Victory (rrq won)\nKey Observation: rrq won on BLUE side executing the draft [Esmeralda, Fredrinn, Vexana, Roger, Chip].\n"
+}

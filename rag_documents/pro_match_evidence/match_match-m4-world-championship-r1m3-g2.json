@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.7.44",
+    "date": "2023-01-09",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "BLUE",
+    "tournament": "M4 World Championship",
+    "match_id": "match-m4-world-championship-r1m3-g2",
+    "season": "4",
+    "blue_team": "The Valley",
+    "red_team": "burn x flash",
+    "blue_picks": "Esmeralda, Barats, Pharsa, Karrie, Lolita",
+    "red_picks": "Lapu-Lapu, Hayabusa, Valentina, Claude, Grock"
+  },
+  "document_id": "match_ev_match-m4-world-championship-r1m3-g2",
+  "title": "Match Evidence: match-m4-world-championship-r1m3-g2 (BLUE Win)",
+  "text": "Competitive Tournament Match Evidence: match-m4-world-championship-r1m3-g2\nTournament: M4 World Championship (Knockout Stage) | Format: BO3 (Game 2)\nDate: 2023-01-09 | Patch: 1.7.44\nDuration: 15:52 (952 seconds)\nBlue Side Team: The Valley\n  - Blue Picks: Esmeralda, Barats, Pharsa, Karrie, Lolita\n  - Blue Bans : Fanny, Kaja, Yve, Franco, Lunox\nRed Side Team: burn x flash\n  - Red Picks : Lapu-Lapu, Hayabusa, Valentina, Claude, Grock\n  - Red Bans  : Wanwan, Gloo, Joy, Martis, Fredrinn\nResult: BLUE Side Victory (The Valley won)\nKey Observation: The Valley won on BLUE side executing the draft [Esmeralda, Barats, Pharsa, Karrie, Lolita].\n"
+}

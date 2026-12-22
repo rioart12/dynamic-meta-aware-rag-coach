@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.9.20",
+    "date": "2024-10-24",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "RED",
+    "tournament": "MPL Indonesia Season 14",
+    "match_id": "match-mpl-id-s14-r2m1-g3",
+    "season": "14",
+    "blue_team": "team liquid id",
+    "red_team": "btr",
+    "blue_picks": "Gatotkaca, Nolan, Vexana, Harith, Mathilda",
+    "red_picks": "Khaleed, Alpha, Zhuxin, Claude, Tigreal"
+  },
+  "document_id": "match_ev_match-mpl-id-s14-r2m1-g3",
+  "title": "Match Evidence: match-mpl-id-s14-r2m1-g3 (RED Win)",
+  "text": "Competitive Tournament Match Evidence: match-mpl-id-s14-r2m1-g3\nTournament: MPL Indonesia Season 14 (Playoffs) | Format: BO5 (Game 3)\nDate: 2024-10-24 | Patch: 1.9.20\nDuration: 10:05 (605 seconds)\nBlue Side Team: team liquid id\n  - Blue Picks: Gatotkaca, Nolan, Vexana, Harith, Mathilda\n  - Blue Bans : Wanwan, Phoveus, Angela, Natan, Beatrix\nRed Side Team: btr\n  - Red Picks : Khaleed, Alpha, Zhuxin, Claude, Tigreal\n  - Red Bans  : Chip, Fanny, Suyou, Yve, Aurora\nResult: RED Side Victory (btr won)\nKey Observation: btr won on RED side executing the draft [Khaleed, Alpha, Zhuxin, Claude, Tigreal].\n"
+}

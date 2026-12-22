@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "source": "meta_drift.csv",
+    "patch": "2.1.88",
+    "date": "2026-08-20",
+    "hero": "Baxia",
+    "source_type": "derived_drift_analytics",
+    "document_type": "meta_drift",
+    "shift_category": "META_COLLAPSE",
+    "tier_step_delta": 0
+  },
+  "document_id": "drift_h087_baxia",
+  "title": "Meta Drift Analysis: Baxia (D (Unchanged))",
+  "text": "Meta Drift Report: Baxia (Role: Tank, Lane: Jungle)\nChronological Transition: Patch 1.8.44 -> Patch 2.1.88\nTier Evolution: D (Unchanged)\nContest Rate Shift: -37.89% (Pick Shift: -25.09%, Ban Shift: -12.81%)\nObserved Win Rate Shift: +0.00%\nDrift Magnitude Score: 15.16/100 | Classification: META_COLLAPSE\nCoaching Implication: Baxia experienced a Meta Collapse. Priority in draft planning should be adjusted accordingly.\n"
+}

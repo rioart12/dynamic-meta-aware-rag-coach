@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "source": "matches_extended.csv",
+    "patch": "1.7.44",
+    "date": "2023-01-10",
+    "hero": "MULTIPLE",
+    "source_type": "esports_match_record",
+    "document_type": "pro_match_evidence",
+    "winner_side": "BLUE",
+    "tournament": "M4 World Championship",
+    "match_id": "match-m4-world-championship-r2m6-g2",
+    "season": "4",
+    "blue_team": "Incendio Supremacy",
+    "red_team": "Team HAQ",
+    "blue_picks": "Benedetta, Barats, Lunox, Karrie, Estes",
+    "red_picks": "Grock, Joy, Faramis, Claude, Diggie"
+  },
+  "document_id": "match_ev_match-m4-world-championship-r2m6-g2",
+  "title": "Match Evidence: match-m4-world-championship-r2m6-g2 (BLUE Win)",
+  "text": "Competitive Tournament Match Evidence: match-m4-world-championship-r2m6-g2\nTournament: M4 World Championship (Knockout Stage) | Format: BO3 (Game 2)\nDate: 2023-01-10 | Patch: 1.7.44\nDuration: 13:17 (797 seconds)\nBlue Side Team: Incendio Supremacy\n  - Blue Picks: Benedetta, Barats, Lunox, Karrie, Estes\n  - Blue Bans : Fanny, Yve, Ling, Kadita, Eudora\nRed Side Team: Team HAQ\n  - Red Picks : Grock, Joy, Faramis, Claude, Diggie\n  - Red Bans  : Wanwan, Gloo, Pharsa, Martis, Valentina\nResult: BLUE Side Victory (Incendio Supremacy won)\nKey Observation: Incendio Supremacy won on BLUE side executing the draft [Benedetta, Barats, Lunox, Karrie, Estes].\n"
+}

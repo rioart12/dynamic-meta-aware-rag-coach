@@ -1,0 +1,8 @@
+fold_id,protocol,train_file,train_count,train_patches,val_file,val_count,val_patches,test_file,test_count,test_patches
+FOLD-A1,Protocol A (Forward Patch),fold_a1_train.csv,75,1.7.44,fold_a1_val.csv,36,1.8.20,fold_a1_test.csv,57,1.8.44
+FOLD-A2,Protocol A (Forward Patch),fold_a2_train.csv,111,1.7.44;1.8.20,fold_a2_val.csv,57,1.8.44,fold_a2_test.csv,34,1.8.84
+FOLD-A3,Protocol A (Forward Patch),fold_a3_train.csv,168,1.7.44;1.8.20;1.8.44,fold_a3_val.csv,34,1.8.84,fold_a3_test.csv,35,1.9.20
+FOLD-A4,Protocol A (Forward Patch),fold_a4_train.csv,202,1.7.44;1.8.20;1.8.44;1.8.84,fold_a4_val.csv,35,1.9.20,fold_a4_test.csv,49,1.9.32
+FOLD-B-1_7_44,Protocol B (Within-Patch 70/15/15),fold_b_1_7_44_train.csv,52,1.7.44,fold_b_1_7_44_val.csv,11,1.7.44,fold_b_1_7_44_test.csv,12,1.7.44
+FOLD-B-1_8_44,Protocol B (Within-Patch 70/15/15),fold_b_1_8_44_train.csv,39,1.8.44,fold_b_1_8_44_val.csv,8,1.8.44,fold_b_1_8_44_test.csv,10,1.8.44
+FOLD-B-1_9_32,Protocol B (Within-Patch 70/15/15),fold_b_1_9_32_train.csv,34,1.9.32,fold_b_1_9_32_val.csv,7,1.9.32,fold_b_1_9_32_test.csv,8,1.9.32

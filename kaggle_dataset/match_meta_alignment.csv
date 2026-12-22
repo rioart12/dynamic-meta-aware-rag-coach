@@ -1,0 +1,287 @@
+match_id,match_date,match_patch,tournament_name,latest_meta_snapshot_id,meta_snapshot_date,meta_snapshot_patch,meta_age_days,is_future_leakage,status
+match-m4-world-championship-r2m1-g1,2023-01-07,1.7.44,M4 World Championship,SNAP-M4-PRE,2023-01-01,1.7.44,6,False,TEMPORALLY_ALIGNED
+match-m4-world-championship-r2m1-g2,2023-01-07,1.7.44,M4 World Championship,SNAP-M4-PRE,2023-01-01,1.7.44,6,False,TEMPORALLY_ALIGNED
+match-m4-world-championship-r2m1-g3,2023-01-07,1.7.44,M4 World Championship,SNAP-M4-PRE,2023-01-01,1.7.44,6,False,TEMPORALLY_ALIGNED
+match-m4-world-championship-r2m2-g1,2023-01-07,1.7.44,M4 World Championship,SNAP-M4-PRE,2023-01-01,1.7.44,6,False,TEMPORALLY_ALIGNED
+match-m4-world-championship-r2m2-g2,2023-01-07,1.7.44,M4 World Championship,SNAP-M4-PRE,2023-01-01,1.7.44,6,False,TEMPORALLY_ALIGNED
+match-m4-world-championship-r2m2-g3,2023-01-07,1.7.44,M4 World Championship,SNAP-M4-PRE,2023-01-01,1.7.44,6,False,TEMPORALLY_ALIGNED
+match-m4-world-championship-r2m2-g4,2023-01-07,1.7.44,M4 World Championship,SNAP-M4-PRE,2023-01-01,1.7.44,6,False,TEMPORALLY_ALIGNED
+match-m4-world-championship-r2m2-g5,2023-01-07,1.7.44,M4 World Championship,SNAP-M4-PRE,2023-01-01,1.7.44,6,False,TEMPORALLY_ALIGNED
+match-m4-world-championship-r2m3-g1,2023-01-08,1.7.44,M4 World Championship,SNAP-M4-PRE,2023-01-01,1.7.44,7,False,TEMPORALLY_ALIGNED
+match-m4-world-championship-r2m3-g2,2023-01-08,1.7.44,M4 World Championship,SNAP-M4-PRE,2023-01-01,1.7.44,7,False,TEMPORALLY_ALIGNED
+match-m4-world-championship-r2m3-g3,2023-01-08,1.7.44,M4 World Championship,SNAP-M4-PRE,2023-01-01,1.7.44,7,False,TEMPORALLY_ALIGNED
+match-m4-world-championship-r2m4-g1,2023-01-08,1.7.44,M4 World Championship,SNAP-M4-PRE,2023-01-01,1.7.44,7,False,TEMPORALLY_ALIGNED
+match-m4-world-championship-r2m4-g2,2023-01-08,1.7.44,M4 World Championship,SNAP-M4-PRE,2023-01-01,1.7.44,7,False,TEMPORALLY_ALIGNED
+match-m4-world-championship-r2m4-g3,2023-01-08,1.7.44,M4 World Championship,SNAP-M4-PRE,2023-01-01,1.7.44,7,False,TEMPORALLY_ALIGNED
+match-m4-world-championship-r2m4-g4,2023-01-08,1.7.44,M4 World Championship,SNAP-M4-PRE,2023-01-01,1.7.44,7,False,TEMPORALLY_ALIGNED
+match-m4-world-championship-r1m1-g1,2023-01-09,1.7.44,M4 World Championship,SNAP-M4-PRE,2023-01-01,1.7.44,8,False,TEMPORALLY_ALIGNED
+match-m4-world-championship-r1m1-g2,2023-01-09,1.7.44,M4 World Championship,SNAP-M4-PRE,2023-01-01,1.7.44,8,False,TEMPORALLY_ALIGNED
+match-m4-world-championship-r1m2-g1,2023-01-09,1.7.44,M4 World Championship,SNAP-M4-PRE,2023-01-01,1.7.44,8,False,TEMPORALLY_ALIGNED
+match-m4-world-championship-r1m2-g2,2023-01-09,1.7.44,M4 World Championship,SNAP-M4-PRE,2023-01-01,1.7.44,8,False,TEMPORALLY_ALIGNED
+match-m4-world-championship-r1m3-g1,2023-01-09,1.7.44,M4 World Championship,SNAP-M4-PRE,2023-01-01,1.7.44,8,False,TEMPORALLY_ALIGNED
+match-m4-world-championship-r1m3-g2,2023-01-09,1.7.44,M4 World Championship,SNAP-M4-PRE,2023-01-01,1.7.44,8,False,TEMPORALLY_ALIGNED
+match-m4-world-championship-r1m4-g1,2023-01-09,1.7.44,M4 World Championship,SNAP-M4-PRE,2023-01-01,1.7.44,8,False,TEMPORALLY_ALIGNED
+match-m4-world-championship-r1m4-g2,2023-01-09,1.7.44,M4 World Championship,SNAP-M4-PRE,2023-01-01,1.7.44,8,False,TEMPORALLY_ALIGNED
+match-m4-world-championship-r2m5-g1,2023-01-10,1.7.44,M4 World Championship,SNAP-M4-PRE,2023-01-01,1.7.44,9,False,TEMPORALLY_ALIGNED
+match-m4-world-championship-r2m5-g2,2023-01-10,1.7.44,M4 World Championship,SNAP-M4-PRE,2023-01-01,1.7.44,9,False,TEMPORALLY_ALIGNED
+match-m4-world-championship-r2m6-g1,2023-01-10,1.7.44,M4 World Championship,SNAP-M4-PRE,2023-01-01,1.7.44,9,False,TEMPORALLY_ALIGNED
+match-m4-world-championship-r2m6-g2,2023-01-10,1.7.44,M4 World Championship,SNAP-M4-PRE,2023-01-01,1.7.44,9,False,TEMPORALLY_ALIGNED
+match-m4-world-championship-r2m6-g3,2023-01-10,1.7.44,M4 World Championship,SNAP-M4-PRE,2023-01-01,1.7.44,9,False,TEMPORALLY_ALIGNED
+match-m4-world-championship-r2m7-g1,2023-01-10,1.7.44,M4 World Championship,SNAP-M4-PRE,2023-01-01,1.7.44,9,False,TEMPORALLY_ALIGNED
+match-m4-world-championship-r2m7-g2,2023-01-10,1.7.44,M4 World Championship,SNAP-M4-PRE,2023-01-01,1.7.44,9,False,TEMPORALLY_ALIGNED
+match-m4-world-championship-r2m8-g1,2023-01-10,1.7.44,M4 World Championship,SNAP-M4-PRE,2023-01-01,1.7.44,9,False,TEMPORALLY_ALIGNED
+match-m4-world-championship-r2m8-g2,2023-01-10,1.7.44,M4 World Championship,SNAP-M4-PRE,2023-01-01,1.7.44,9,False,TEMPORALLY_ALIGNED
+match-m4-world-championship-r3m1-g1,2023-01-11,1.7.44,M4 World Championship,SNAP-M4-PRE,2023-01-01,1.7.44,10,False,TEMPORALLY_ALIGNED
+match-m4-world-championship-r3m1-g2,2023-01-11,1.7.44,M4 World Championship,SNAP-M4-PRE,2023-01-01,1.7.44,10,False,TEMPORALLY_ALIGNED
+match-m4-world-championship-r3m1-g3,2023-01-11,1.7.44,M4 World Championship,SNAP-M4-PRE,2023-01-01,1.7.44,10,False,TEMPORALLY_ALIGNED
+match-m4-world-championship-r3m1-g4,2023-01-11,1.7.44,M4 World Championship,SNAP-M4-PRE,2023-01-01,1.7.44,10,False,TEMPORALLY_ALIGNED
+match-m4-world-championship-r3m1-g5,2023-01-11,1.7.44,M4 World Championship,SNAP-M4-PRE,2023-01-01,1.7.44,10,False,TEMPORALLY_ALIGNED
+match-m4-world-championship-r4m2-g1,2023-01-11,1.7.44,M4 World Championship,SNAP-M4-PRE,2023-01-01,1.7.44,10,False,TEMPORALLY_ALIGNED
+match-m4-world-championship-r4m2-g2,2023-01-11,1.7.44,M4 World Championship,SNAP-M4-PRE,2023-01-01,1.7.44,10,False,TEMPORALLY_ALIGNED
+match-m4-world-championship-r4m2-g3,2023-01-11,1.7.44,M4 World Championship,SNAP-M4-PRE,2023-01-01,1.7.44,10,False,TEMPORALLY_ALIGNED
+match-m4-world-championship-r4m2-g4,2023-01-11,1.7.44,M4 World Championship,SNAP-M4-PRE,2023-01-01,1.7.44,10,False,TEMPORALLY_ALIGNED
+match-m4-world-championship-r4m2-g5,2023-01-11,1.7.44,M4 World Championship,SNAP-M4-PRE,2023-01-01,1.7.44,10,False,TEMPORALLY_ALIGNED
+match-m4-world-championship-r3m2-g1,2023-01-12,1.7.44,M4 World Championship,SNAP-M4-PRE,2023-01-01,1.7.44,11,False,TEMPORALLY_ALIGNED
+match-m4-world-championship-r3m2-g2,2023-01-12,1.7.44,M4 World Championship,SNAP-M4-PRE,2023-01-01,1.7.44,11,False,TEMPORALLY_ALIGNED
+match-m4-world-championship-r3m2-g3,2023-01-12,1.7.44,M4 World Championship,SNAP-M4-PRE,2023-01-01,1.7.44,11,False,TEMPORALLY_ALIGNED
+match-m4-world-championship-r3m2-g4,2023-01-12,1.7.44,M4 World Championship,SNAP-M4-PRE,2023-01-01,1.7.44,11,False,TEMPORALLY_ALIGNED
+match-m4-world-championship-r4m1-g1,2023-01-12,1.7.44,M4 World Championship,SNAP-M4-PRE,2023-01-01,1.7.44,11,False,TEMPORALLY_ALIGNED
+match-m4-world-championship-r4m1-g2,2023-01-12,1.7.44,M4 World Championship,SNAP-M4-PRE,2023-01-01,1.7.44,11,False,TEMPORALLY_ALIGNED
+match-m4-world-championship-r4m1-g3,2023-01-12,1.7.44,M4 World Championship,SNAP-M4-PRE,2023-01-01,1.7.44,11,False,TEMPORALLY_ALIGNED
+match-m4-world-championship-r4m1-g4,2023-01-12,1.7.44,M4 World Championship,SNAP-M4-PRE,2023-01-01,1.7.44,11,False,TEMPORALLY_ALIGNED
+match-m4-world-championship-r4m3-g1,2023-01-13,1.7.44,M4 World Championship,SNAP-M4-PRE,2023-01-01,1.7.44,12,False,TEMPORALLY_ALIGNED
+match-m4-world-championship-r4m3-g2,2023-01-13,1.7.44,M4 World Championship,SNAP-M4-PRE,2023-01-01,1.7.44,12,False,TEMPORALLY_ALIGNED
+match-m4-world-championship-r4m3-g3,2023-01-13,1.7.44,M4 World Championship,SNAP-M4-PRE,2023-01-01,1.7.44,12,False,TEMPORALLY_ALIGNED
+match-m4-world-championship-r4m3-g4,2023-01-13,1.7.44,M4 World Championship,SNAP-M4-PRE,2023-01-01,1.7.44,12,False,TEMPORALLY_ALIGNED
+match-m4-world-championship-r4m3-g5,2023-01-13,1.7.44,M4 World Championship,SNAP-M4-PRE,2023-01-01,1.7.44,12,False,TEMPORALLY_ALIGNED
+match-m4-world-championship-r4m4-g1,2023-01-13,1.7.44,M4 World Championship,SNAP-M4-PRE,2023-01-01,1.7.44,12,False,TEMPORALLY_ALIGNED
+match-m4-world-championship-r4m4-g2,2023-01-13,1.7.44,M4 World Championship,SNAP-M4-PRE,2023-01-01,1.7.44,12,False,TEMPORALLY_ALIGNED
+match-m4-world-championship-r4m4-g3,2023-01-13,1.7.44,M4 World Championship,SNAP-M4-PRE,2023-01-01,1.7.44,12,False,TEMPORALLY_ALIGNED
+match-m4-world-championship-r4m4-g4,2023-01-13,1.7.44,M4 World Championship,SNAP-M4-PRE,2023-01-01,1.7.44,12,False,TEMPORALLY_ALIGNED
+match-m4-world-championship-r6m1-g1,2023-01-13,1.7.44,M4 World Championship,SNAP-M4-PRE,2023-01-01,1.7.44,12,False,TEMPORALLY_ALIGNED
+match-m4-world-championship-r6m1-g2,2023-01-13,1.7.44,M4 World Championship,SNAP-M4-PRE,2023-01-01,1.7.44,12,False,TEMPORALLY_ALIGNED
+match-m4-world-championship-r6m1-g3,2023-01-13,1.7.44,M4 World Championship,SNAP-M4-PRE,2023-01-01,1.7.44,12,False,TEMPORALLY_ALIGNED
+match-m4-world-championship-r6m1-g4,2023-01-13,1.7.44,M4 World Championship,SNAP-M4-PRE,2023-01-01,1.7.44,12,False,TEMPORALLY_ALIGNED
+match-m4-world-championship-r6m1-g5,2023-01-13,1.7.44,M4 World Championship,SNAP-M4-PRE,2023-01-01,1.7.44,12,False,TEMPORALLY_ALIGNED
+match-m4-world-championship-r5m1-g1,2023-01-14,1.7.44,M4 World Championship,SNAP-M4-PRE,2023-01-01,1.7.44,13,False,TEMPORALLY_ALIGNED
+match-m4-world-championship-r5m1-g2,2023-01-14,1.7.44,M4 World Championship,SNAP-M4-PRE,2023-01-01,1.7.44,13,False,TEMPORALLY_ALIGNED
+match-m4-world-championship-r5m1-g3,2023-01-14,1.7.44,M4 World Championship,SNAP-M4-PRE,2023-01-01,1.7.44,13,False,TEMPORALLY_ALIGNED
+match-m4-world-championship-r6m2-g1,2023-01-14,1.7.44,M4 World Championship,SNAP-M4-PRE,2023-01-01,1.7.44,13,False,TEMPORALLY_ALIGNED
+match-m4-world-championship-r6m2-g2,2023-01-14,1.7.44,M4 World Championship,SNAP-M4-PRE,2023-01-01,1.7.44,13,False,TEMPORALLY_ALIGNED
+match-m4-world-championship-r6m2-g3,2023-01-14,1.7.44,M4 World Championship,SNAP-M4-PRE,2023-01-01,1.7.44,13,False,TEMPORALLY_ALIGNED
+match-m4-world-championship-r6m2-g4,2023-01-14,1.7.44,M4 World Championship,SNAP-M4-PRE,2023-01-01,1.7.44,13,False,TEMPORALLY_ALIGNED
+match-m4-world-championship-r7m1-g1,2023-01-15,1.7.44,M4 World Championship,SNAP-M4-PRE,2023-01-01,1.7.44,14,False,TEMPORALLY_ALIGNED
+match-m4-world-championship-r7m1-g2,2023-01-15,1.7.44,M4 World Championship,SNAP-M4-PRE,2023-01-01,1.7.44,14,False,TEMPORALLY_ALIGNED
+match-m4-world-championship-r7m1-g3,2023-01-15,1.7.44,M4 World Championship,SNAP-M4-PRE,2023-01-01,1.7.44,14,False,TEMPORALLY_ALIGNED
+match-m4-world-championship-r7m1-g4,2023-01-15,1.7.44,M4 World Championship,SNAP-M4-PRE,2023-01-01,1.7.44,14,False,TEMPORALLY_ALIGNED
+match-mpl-id-s12-r1m1-g1,2023-10-15,1.8.20,MPL Indonesia Season 12,SNAP-S12-PRE,2023-09-20,1.8.20,25,False,TEMPORALLY_ALIGNED
+match-mpl-id-s12-r1m1-g2,2023-10-15,1.8.20,MPL Indonesia Season 12,SNAP-S12-PRE,2023-09-20,1.8.20,25,False,TEMPORALLY_ALIGNED
+match-mpl-id-s12-r1m1-g3,2023-10-15,1.8.20,MPL Indonesia Season 12,SNAP-S12-PRE,2023-09-20,1.8.20,25,False,TEMPORALLY_ALIGNED
+match-mpl-id-s12-r1m1-g4,2023-10-15,1.8.20,MPL Indonesia Season 12,SNAP-S12-PRE,2023-09-20,1.8.20,25,False,TEMPORALLY_ALIGNED
+match-mpl-id-s12-r1m2-g1,2023-10-15,1.8.20,MPL Indonesia Season 12,SNAP-S12-PRE,2023-09-20,1.8.20,25,False,TEMPORALLY_ALIGNED
+match-mpl-id-s12-r1m2-g2,2023-10-15,1.8.20,MPL Indonesia Season 12,SNAP-S12-PRE,2023-09-20,1.8.20,25,False,TEMPORALLY_ALIGNED
+match-mpl-id-s12-r1m2-g3,2023-10-15,1.8.20,MPL Indonesia Season 12,SNAP-S12-PRE,2023-09-20,1.8.20,25,False,TEMPORALLY_ALIGNED
+match-mpl-id-s12-r2m1-g1,2023-10-15,1.8.20,MPL Indonesia Season 12,SNAP-S12-PRE,2023-09-20,1.8.20,25,False,TEMPORALLY_ALIGNED
+match-mpl-id-s12-r2m1-g2,2023-10-15,1.8.20,MPL Indonesia Season 12,SNAP-S12-PRE,2023-09-20,1.8.20,25,False,TEMPORALLY_ALIGNED
+match-mpl-id-s12-r2m1-g3,2023-10-15,1.8.20,MPL Indonesia Season 12,SNAP-S12-PRE,2023-09-20,1.8.20,25,False,TEMPORALLY_ALIGNED
+match-mpl-id-s12-r2m1-g4,2023-10-15,1.8.20,MPL Indonesia Season 12,SNAP-S12-PRE,2023-09-20,1.8.20,25,False,TEMPORALLY_ALIGNED
+match-mpl-id-s12-r2m1-g5,2023-10-15,1.8.20,MPL Indonesia Season 12,SNAP-S12-PRE,2023-09-20,1.8.20,25,False,TEMPORALLY_ALIGNED
+match-mpl-id-s12-r2m2-g1,2023-10-15,1.8.20,MPL Indonesia Season 12,SNAP-S12-PRE,2023-09-20,1.8.20,25,False,TEMPORALLY_ALIGNED
+match-mpl-id-s12-r2m2-g2,2023-10-15,1.8.20,MPL Indonesia Season 12,SNAP-S12-PRE,2023-09-20,1.8.20,25,False,TEMPORALLY_ALIGNED
+match-mpl-id-s12-r2m2-g3,2023-10-15,1.8.20,MPL Indonesia Season 12,SNAP-S12-PRE,2023-09-20,1.8.20,25,False,TEMPORALLY_ALIGNED
+match-mpl-id-s12-r2m2-g4,2023-10-15,1.8.20,MPL Indonesia Season 12,SNAP-S12-PRE,2023-09-20,1.8.20,25,False,TEMPORALLY_ALIGNED
+match-mpl-id-s12-r2m2-g5,2023-10-15,1.8.20,MPL Indonesia Season 12,SNAP-S12-PRE,2023-09-20,1.8.20,25,False,TEMPORALLY_ALIGNED
+match-mpl-id-s12-r2m3-g1,2023-10-15,1.8.20,MPL Indonesia Season 12,SNAP-S12-PRE,2023-09-20,1.8.20,25,False,TEMPORALLY_ALIGNED
+match-mpl-id-s12-r2m3-g2,2023-10-15,1.8.20,MPL Indonesia Season 12,SNAP-S12-PRE,2023-09-20,1.8.20,25,False,TEMPORALLY_ALIGNED
+match-mpl-id-s12-r2m3-g3,2023-10-15,1.8.20,MPL Indonesia Season 12,SNAP-S12-PRE,2023-09-20,1.8.20,25,False,TEMPORALLY_ALIGNED
+match-mpl-id-s12-r3m1-g1,2023-10-15,1.8.20,MPL Indonesia Season 12,SNAP-S12-PRE,2023-09-20,1.8.20,25,False,TEMPORALLY_ALIGNED
+match-mpl-id-s12-r3m1-g2,2023-10-15,1.8.20,MPL Indonesia Season 12,SNAP-S12-PRE,2023-09-20,1.8.20,25,False,TEMPORALLY_ALIGNED
+match-mpl-id-s12-r3m1-g3,2023-10-15,1.8.20,MPL Indonesia Season 12,SNAP-S12-PRE,2023-09-20,1.8.20,25,False,TEMPORALLY_ALIGNED
+match-mpl-id-s12-r3m1-g4,2023-10-15,1.8.20,MPL Indonesia Season 12,SNAP-S12-PRE,2023-09-20,1.8.20,25,False,TEMPORALLY_ALIGNED
+match-mpl-id-s12-r3m1-g5,2023-10-15,1.8.20,MPL Indonesia Season 12,SNAP-S12-PRE,2023-09-20,1.8.20,25,False,TEMPORALLY_ALIGNED
+match-mpl-id-s12-r3m2-g1,2023-10-15,1.8.20,MPL Indonesia Season 12,SNAP-S12-PRE,2023-09-20,1.8.20,25,False,TEMPORALLY_ALIGNED
+match-mpl-id-s12-r3m2-g2,2023-10-15,1.8.20,MPL Indonesia Season 12,SNAP-S12-PRE,2023-09-20,1.8.20,25,False,TEMPORALLY_ALIGNED
+match-mpl-id-s12-r3m2-g3,2023-10-15,1.8.20,MPL Indonesia Season 12,SNAP-S12-PRE,2023-09-20,1.8.20,25,False,TEMPORALLY_ALIGNED
+match-mpl-id-s12-r3m2-g4,2023-10-15,1.8.20,MPL Indonesia Season 12,SNAP-S12-PRE,2023-09-20,1.8.20,25,False,TEMPORALLY_ALIGNED
+match-mpl-id-s12-r3m2-g5,2023-10-15,1.8.20,MPL Indonesia Season 12,SNAP-S12-PRE,2023-09-20,1.8.20,25,False,TEMPORALLY_ALIGNED
+match-mpl-id-s12-r4m1-g1,2023-10-15,1.8.20,MPL Indonesia Season 12,SNAP-S12-PRE,2023-09-20,1.8.20,25,False,TEMPORALLY_ALIGNED
+match-mpl-id-s12-r4m1-g2,2023-10-15,1.8.20,MPL Indonesia Season 12,SNAP-S12-PRE,2023-09-20,1.8.20,25,False,TEMPORALLY_ALIGNED
+match-mpl-id-s12-r4m1-g3,2023-10-15,1.8.20,MPL Indonesia Season 12,SNAP-S12-PRE,2023-09-20,1.8.20,25,False,TEMPORALLY_ALIGNED
+match-mpl-id-s12-r4m1-g4,2023-10-15,1.8.20,MPL Indonesia Season 12,SNAP-S12-PRE,2023-09-20,1.8.20,25,False,TEMPORALLY_ALIGNED
+match-mpl-id-s12-r4m1-g5,2023-10-15,1.8.20,MPL Indonesia Season 12,SNAP-S12-PRE,2023-09-20,1.8.20,25,False,TEMPORALLY_ALIGNED
+match-mpl-id-s12-r4m1-g6,2023-10-15,1.8.20,MPL Indonesia Season 12,SNAP-S12-PRE,2023-09-20,1.8.20,25,False,TEMPORALLY_ALIGNED
+match-m5-ko-01-g1,2023-12-09,1.8.44,M5 World Championship,SNAP-M5-PRO,2023-12-08,1.8.44,1,False,TEMPORALLY_ALIGNED
+match-m5-ko-01-g2,2023-12-09,1.8.44,M5 World Championship,SNAP-M5-PRO,2023-12-08,1.8.44,1,False,TEMPORALLY_ALIGNED
+match-m5-ko-01-g3,2023-12-09,1.8.44,M5 World Championship,SNAP-M5-PRO,2023-12-08,1.8.44,1,False,TEMPORALLY_ALIGNED
+match-m5-ko-01-g4,2023-12-09,1.8.44,M5 World Championship,SNAP-M5-PRO,2023-12-08,1.8.44,1,False,TEMPORALLY_ALIGNED
+match-m5-ko-02-g1,2023-12-09,1.8.44,M5 World Championship,SNAP-M5-PRO,2023-12-08,1.8.44,1,False,TEMPORALLY_ALIGNED
+match-m5-ko-02-g2,2023-12-09,1.8.44,M5 World Championship,SNAP-M5-PRO,2023-12-08,1.8.44,1,False,TEMPORALLY_ALIGNED
+match-m5-ko-02-g3,2023-12-09,1.8.44,M5 World Championship,SNAP-M5-PRO,2023-12-08,1.8.44,1,False,TEMPORALLY_ALIGNED
+match-m5-ko-02-g4,2023-12-09,1.8.44,M5 World Championship,SNAP-M5-PRO,2023-12-08,1.8.44,1,False,TEMPORALLY_ALIGNED
+match-m5-ko-02-g5,2023-12-09,1.8.44,M5 World Championship,SNAP-M5-PRO,2023-12-08,1.8.44,1,False,TEMPORALLY_ALIGNED
+match-m5-ko-03-g1,2023-12-10,1.8.44,M5 World Championship,SNAP-M5-PRO,2023-12-08,1.8.44,2,False,TEMPORALLY_ALIGNED
+match-m5-ko-03-g2,2023-12-10,1.8.44,M5 World Championship,SNAP-M5-PRO,2023-12-08,1.8.44,2,False,TEMPORALLY_ALIGNED
+match-m5-ko-03-g3,2023-12-10,1.8.44,M5 World Championship,SNAP-M5-PRO,2023-12-08,1.8.44,2,False,TEMPORALLY_ALIGNED
+match-m5-ko-03-g4,2023-12-10,1.8.44,M5 World Championship,SNAP-M5-PRO,2023-12-08,1.8.44,2,False,TEMPORALLY_ALIGNED
+match-m5-ko-04-g1,2023-12-10,1.8.44,M5 World Championship,SNAP-M5-PRO,2023-12-08,1.8.44,2,False,TEMPORALLY_ALIGNED
+match-m5-ko-04-g2,2023-12-10,1.8.44,M5 World Championship,SNAP-M5-PRO,2023-12-08,1.8.44,2,False,TEMPORALLY_ALIGNED
+match-m5-ko-04-g3,2023-12-10,1.8.44,M5 World Championship,SNAP-M5-PRO,2023-12-08,1.8.44,2,False,TEMPORALLY_ALIGNED
+match-m5-ko-04-g4,2023-12-10,1.8.44,M5 World Championship,SNAP-M5-PRO,2023-12-08,1.8.44,2,False,TEMPORALLY_ALIGNED
+match-m5-ko-04-g5,2023-12-10,1.8.44,M5 World Championship,SNAP-M5-PRO,2023-12-08,1.8.44,2,False,TEMPORALLY_ALIGNED
+match-m5-ko-08-g1,2023-12-11,1.8.44,M5 World Championship,SNAP-M5-PRO,2023-12-08,1.8.44,3,False,TEMPORALLY_ALIGNED
+match-m5-ko-08-g2,2023-12-11,1.8.44,M5 World Championship,SNAP-M5-PRO,2023-12-08,1.8.44,3,False,TEMPORALLY_ALIGNED
+match-m5-ko-08-g3,2023-12-11,1.8.44,M5 World Championship,SNAP-M5-PRO,2023-12-08,1.8.44,3,False,TEMPORALLY_ALIGNED
+match-m5-ko-08-g4,2023-12-11,1.8.44,M5 World Championship,SNAP-M5-PRO,2023-12-08,1.8.44,3,False,TEMPORALLY_ALIGNED
+match-m5-ko-09-g1,2023-12-11,1.8.44,M5 World Championship,SNAP-M5-PRO,2023-12-08,1.8.44,3,False,TEMPORALLY_ALIGNED
+match-m5-ko-09-g2,2023-12-11,1.8.44,M5 World Championship,SNAP-M5-PRO,2023-12-08,1.8.44,3,False,TEMPORALLY_ALIGNED
+match-m5-ko-09-g3,2023-12-11,1.8.44,M5 World Championship,SNAP-M5-PRO,2023-12-08,1.8.44,3,False,TEMPORALLY_ALIGNED
+match-m5-ko-05-g1,2023-12-12,1.8.44,M5 World Championship,SNAP-M5-PRO,2023-12-08,1.8.44,4,False,TEMPORALLY_ALIGNED
+match-m5-ko-05-g2,2023-12-12,1.8.44,M5 World Championship,SNAP-M5-PRO,2023-12-08,1.8.44,4,False,TEMPORALLY_ALIGNED
+match-m5-ko-05-g3,2023-12-12,1.8.44,M5 World Championship,SNAP-M5-PRO,2023-12-08,1.8.44,4,False,TEMPORALLY_ALIGNED
+match-m5-ko-06-g1,2023-12-12,1.8.44,M5 World Championship,SNAP-M5-PRO,2023-12-08,1.8.44,4,False,TEMPORALLY_ALIGNED
+match-m5-ko-06-g2,2023-12-12,1.8.44,M5 World Championship,SNAP-M5-PRO,2023-12-08,1.8.44,4,False,TEMPORALLY_ALIGNED
+match-m5-ko-06-g3,2023-12-12,1.8.44,M5 World Championship,SNAP-M5-PRO,2023-12-08,1.8.44,4,False,TEMPORALLY_ALIGNED
+match-m5-ko-06-g4,2023-12-12,1.8.44,M5 World Championship,SNAP-M5-PRO,2023-12-08,1.8.44,4,False,TEMPORALLY_ALIGNED
+match-m5-ko-10-g1,2023-12-15,1.8.44,M5 World Championship,SNAP-M5-PRO,2023-12-08,1.8.44,7,False,TEMPORALLY_ALIGNED
+match-m5-ko-10-g2,2023-12-15,1.8.44,M5 World Championship,SNAP-M5-PRO,2023-12-08,1.8.44,7,False,TEMPORALLY_ALIGNED
+match-m5-ko-10-g3,2023-12-15,1.8.44,M5 World Championship,SNAP-M5-PRO,2023-12-08,1.8.44,7,False,TEMPORALLY_ALIGNED
+match-m5-ko-10-g4,2023-12-15,1.8.44,M5 World Championship,SNAP-M5-PRO,2023-12-08,1.8.44,7,False,TEMPORALLY_ALIGNED
+match-m5-ko-11-g1,2023-12-15,1.8.44,M5 World Championship,SNAP-M5-PRO,2023-12-08,1.8.44,7,False,TEMPORALLY_ALIGNED
+match-m5-ko-11-g2,2023-12-15,1.8.44,M5 World Championship,SNAP-M5-PRO,2023-12-08,1.8.44,7,False,TEMPORALLY_ALIGNED
+match-m5-ko-11-g3,2023-12-15,1.8.44,M5 World Championship,SNAP-M5-PRO,2023-12-08,1.8.44,7,False,TEMPORALLY_ALIGNED
+match-m5-ko-11-g4,2023-12-15,1.8.44,M5 World Championship,SNAP-M5-PRO,2023-12-08,1.8.44,7,False,TEMPORALLY_ALIGNED
+match-m5-ko-11-g5,2023-12-15,1.8.44,M5 World Championship,SNAP-M5-PRO,2023-12-08,1.8.44,7,False,TEMPORALLY_ALIGNED
+match-m5-ko-07-g1,2023-12-16,1.8.44,M5 World Championship,SNAP-M5-PRO,2023-12-08,1.8.44,8,False,TEMPORALLY_ALIGNED
+match-m5-ko-07-g2,2023-12-16,1.8.44,M5 World Championship,SNAP-M5-PRO,2023-12-08,1.8.44,8,False,TEMPORALLY_ALIGNED
+match-m5-ko-07-g3,2023-12-16,1.8.44,M5 World Championship,SNAP-M5-PRO,2023-12-08,1.8.44,8,False,TEMPORALLY_ALIGNED
+match-m5-ko-12-g1,2023-12-16,1.8.44,M5 World Championship,SNAP-M5-PRO,2023-12-08,1.8.44,8,False,TEMPORALLY_ALIGNED
+match-m5-ko-12-g2,2023-12-16,1.8.44,M5 World Championship,SNAP-M5-PRO,2023-12-08,1.8.44,8,False,TEMPORALLY_ALIGNED
+match-m5-ko-12-g3,2023-12-16,1.8.44,M5 World Championship,SNAP-M5-PRO,2023-12-08,1.8.44,8,False,TEMPORALLY_ALIGNED
+match-m5-ko-13-g1,2023-12-16,1.8.44,M5 World Championship,SNAP-M5-PRO,2023-12-08,1.8.44,8,False,TEMPORALLY_ALIGNED
+match-m5-ko-13-g2,2023-12-16,1.8.44,M5 World Championship,SNAP-M5-PRO,2023-12-08,1.8.44,8,False,TEMPORALLY_ALIGNED
+match-m5-ko-13-g3,2023-12-16,1.8.44,M5 World Championship,SNAP-M5-PRO,2023-12-08,1.8.44,8,False,TEMPORALLY_ALIGNED
+match-m5-ko-14-g1,2023-12-17,1.8.44,M5 World Championship,SNAP-M5-PRO,2023-12-08,1.8.44,9,False,TEMPORALLY_ALIGNED
+match-m5-ko-14-g2,2023-12-17,1.8.44,M5 World Championship,SNAP-M5-PRO,2023-12-08,1.8.44,9,False,TEMPORALLY_ALIGNED
+match-m5-ko-14-g3,2023-12-17,1.8.44,M5 World Championship,SNAP-M5-PRO,2023-12-08,1.8.44,9,False,TEMPORALLY_ALIGNED
+match-m5-ko-14-g4,2023-12-17,1.8.44,M5 World Championship,SNAP-M5-PRO,2023-12-08,1.8.44,9,False,TEMPORALLY_ALIGNED
+match-m5-ko-14-g5,2023-12-17,1.8.44,M5 World Championship,SNAP-M5-PRO,2023-12-08,1.8.44,9,False,TEMPORALLY_ALIGNED
+match-m5-ko-14-g6,2023-12-17,1.8.44,M5 World Championship,SNAP-M5-PRO,2023-12-08,1.8.44,9,False,TEMPORALLY_ALIGNED
+match-m5-ko-14-g7,2023-12-17,1.8.44,M5 World Championship,SNAP-M5-PRO,2023-12-08,1.8.44,9,False,TEMPORALLY_ALIGNED
+match-mpl-id-s13-r1m1-g1,2024-06-09,1.8.84,MPL Indonesia Season 13,SNAP-S13-PRE,2024-05-15,1.8.84,25,False,TEMPORALLY_ALIGNED
+match-mpl-id-s13-r1m1-g2,2024-06-09,1.8.84,MPL Indonesia Season 13,SNAP-S13-PRE,2024-05-15,1.8.84,25,False,TEMPORALLY_ALIGNED
+match-mpl-id-s13-r1m1-g3,2024-06-09,1.8.84,MPL Indonesia Season 13,SNAP-S13-PRE,2024-05-15,1.8.84,25,False,TEMPORALLY_ALIGNED
+match-mpl-id-s13-r1m1-g4,2024-06-09,1.8.84,MPL Indonesia Season 13,SNAP-S13-PRE,2024-05-15,1.8.84,25,False,TEMPORALLY_ALIGNED
+match-mpl-id-s13-r1m1-g5,2024-06-09,1.8.84,MPL Indonesia Season 13,SNAP-S13-PRE,2024-05-15,1.8.84,25,False,TEMPORALLY_ALIGNED
+match-mpl-id-s13-r1m2-g1,2024-06-09,1.8.84,MPL Indonesia Season 13,SNAP-S13-PRE,2024-05-15,1.8.84,25,False,TEMPORALLY_ALIGNED
+match-mpl-id-s13-r1m2-g2,2024-06-09,1.8.84,MPL Indonesia Season 13,SNAP-S13-PRE,2024-05-15,1.8.84,25,False,TEMPORALLY_ALIGNED
+match-mpl-id-s13-r1m2-g3,2024-06-09,1.8.84,MPL Indonesia Season 13,SNAP-S13-PRE,2024-05-15,1.8.84,25,False,TEMPORALLY_ALIGNED
+match-mpl-id-s13-r2m1-g1,2024-06-09,1.8.84,MPL Indonesia Season 13,SNAP-S13-PRE,2024-05-15,1.8.84,25,False,TEMPORALLY_ALIGNED
+match-mpl-id-s13-r2m1-g2,2024-06-09,1.8.84,MPL Indonesia Season 13,SNAP-S13-PRE,2024-05-15,1.8.84,25,False,TEMPORALLY_ALIGNED
+match-mpl-id-s13-r2m1-g3,2024-06-09,1.8.84,MPL Indonesia Season 13,SNAP-S13-PRE,2024-05-15,1.8.84,25,False,TEMPORALLY_ALIGNED
+match-mpl-id-s13-r2m1-g4,2024-06-09,1.8.84,MPL Indonesia Season 13,SNAP-S13-PRE,2024-05-15,1.8.84,25,False,TEMPORALLY_ALIGNED
+match-mpl-id-s13-r2m1-g5,2024-06-09,1.8.84,MPL Indonesia Season 13,SNAP-S13-PRE,2024-05-15,1.8.84,25,False,TEMPORALLY_ALIGNED
+match-mpl-id-s13-r2m2-g1,2024-06-09,1.8.84,MPL Indonesia Season 13,SNAP-S13-PRE,2024-05-15,1.8.84,25,False,TEMPORALLY_ALIGNED
+match-mpl-id-s13-r2m2-g2,2024-06-09,1.8.84,MPL Indonesia Season 13,SNAP-S13-PRE,2024-05-15,1.8.84,25,False,TEMPORALLY_ALIGNED
+match-mpl-id-s13-r2m2-g3,2024-06-09,1.8.84,MPL Indonesia Season 13,SNAP-S13-PRE,2024-05-15,1.8.84,25,False,TEMPORALLY_ALIGNED
+match-mpl-id-s13-r2m2-g4,2024-06-09,1.8.84,MPL Indonesia Season 13,SNAP-S13-PRE,2024-05-15,1.8.84,25,False,TEMPORALLY_ALIGNED
+match-mpl-id-s13-r2m3-g1,2024-06-09,1.8.84,MPL Indonesia Season 13,SNAP-S13-PRE,2024-05-15,1.8.84,25,False,TEMPORALLY_ALIGNED
+match-mpl-id-s13-r2m3-g2,2024-06-09,1.8.84,MPL Indonesia Season 13,SNAP-S13-PRE,2024-05-15,1.8.84,25,False,TEMPORALLY_ALIGNED
+match-mpl-id-s13-r2m3-g3,2024-06-09,1.8.84,MPL Indonesia Season 13,SNAP-S13-PRE,2024-05-15,1.8.84,25,False,TEMPORALLY_ALIGNED
+match-mpl-id-s13-r3m1-g1,2024-06-09,1.8.84,MPL Indonesia Season 13,SNAP-S13-PRE,2024-05-15,1.8.84,25,False,TEMPORALLY_ALIGNED
+match-mpl-id-s13-r3m1-g2,2024-06-09,1.8.84,MPL Indonesia Season 13,SNAP-S13-PRE,2024-05-15,1.8.84,25,False,TEMPORALLY_ALIGNED
+match-mpl-id-s13-r3m1-g3,2024-06-09,1.8.84,MPL Indonesia Season 13,SNAP-S13-PRE,2024-05-15,1.8.84,25,False,TEMPORALLY_ALIGNED
+match-mpl-id-s13-r3m2-g1,2024-06-09,1.8.84,MPL Indonesia Season 13,SNAP-S13-PRE,2024-05-15,1.8.84,25,False,TEMPORALLY_ALIGNED
+match-mpl-id-s13-r3m2-g2,2024-06-09,1.8.84,MPL Indonesia Season 13,SNAP-S13-PRE,2024-05-15,1.8.84,25,False,TEMPORALLY_ALIGNED
+match-mpl-id-s13-r3m2-g3,2024-06-09,1.8.84,MPL Indonesia Season 13,SNAP-S13-PRE,2024-05-15,1.8.84,25,False,TEMPORALLY_ALIGNED
+match-mpl-id-s13-r3m2-g4,2024-06-09,1.8.84,MPL Indonesia Season 13,SNAP-S13-PRE,2024-05-15,1.8.84,25,False,TEMPORALLY_ALIGNED
+match-mpl-id-s13-r3m2-g5,2024-06-09,1.8.84,MPL Indonesia Season 13,SNAP-S13-PRE,2024-05-15,1.8.84,25,False,TEMPORALLY_ALIGNED
+match-mpl-id-s13-r4m1-g1,2024-06-09,1.8.84,MPL Indonesia Season 13,SNAP-S13-PRE,2024-05-15,1.8.84,25,False,TEMPORALLY_ALIGNED
+match-mpl-id-s13-r4m1-g2,2024-06-09,1.8.84,MPL Indonesia Season 13,SNAP-S13-PRE,2024-05-15,1.8.84,25,False,TEMPORALLY_ALIGNED
+match-mpl-id-s13-r4m1-g3,2024-06-09,1.8.84,MPL Indonesia Season 13,SNAP-S13-PRE,2024-05-15,1.8.84,25,False,TEMPORALLY_ALIGNED
+match-mpl-id-s13-r4m1-g4,2024-06-09,1.8.84,MPL Indonesia Season 13,SNAP-S13-PRE,2024-05-15,1.8.84,25,False,TEMPORALLY_ALIGNED
+match-mpl-id-s13-r4m1-g5,2024-06-09,1.8.84,MPL Indonesia Season 13,SNAP-S13-PRE,2024-05-15,1.8.84,25,False,TEMPORALLY_ALIGNED
+match-mpl-id-s13-r4m1-g6,2024-06-09,1.8.84,MPL Indonesia Season 13,SNAP-S13-PRE,2024-05-15,1.8.84,25,False,TEMPORALLY_ALIGNED
+match-mpl-id-s14-r1m1-g1,2024-10-23,1.9.20,MPL Indonesia Season 14,SNAP-S14-PRE,2024-09-18,1.9.20,35,False,TEMPORALLY_ALIGNED
+match-mpl-id-s14-r1m1-g2,2024-10-23,1.9.20,MPL Indonesia Season 14,SNAP-S14-PRE,2024-09-18,1.9.20,35,False,TEMPORALLY_ALIGNED
+match-mpl-id-s14-r1m1-g3,2024-10-23,1.9.20,MPL Indonesia Season 14,SNAP-S14-PRE,2024-09-18,1.9.20,35,False,TEMPORALLY_ALIGNED
+match-mpl-id-s14-r1m2-g1,2024-10-23,1.9.20,MPL Indonesia Season 14,SNAP-S14-PRE,2024-09-18,1.9.20,35,False,TEMPORALLY_ALIGNED
+match-mpl-id-s14-r1m2-g2,2024-10-23,1.9.20,MPL Indonesia Season 14,SNAP-S14-PRE,2024-09-18,1.9.20,35,False,TEMPORALLY_ALIGNED
+match-mpl-id-s14-r1m2-g3,2024-10-23,1.9.20,MPL Indonesia Season 14,SNAP-S14-PRE,2024-09-18,1.9.20,35,False,TEMPORALLY_ALIGNED
+match-mpl-id-s14-r1m2-g4,2024-10-23,1.9.20,MPL Indonesia Season 14,SNAP-S14-PRE,2024-09-18,1.9.20,35,False,TEMPORALLY_ALIGNED
+match-mpl-id-s14-r1m2-g5,2024-10-23,1.9.20,MPL Indonesia Season 14,SNAP-S14-PRE,2024-09-18,1.9.20,35,False,TEMPORALLY_ALIGNED
+match-mpl-id-s14-r2m1-g1,2024-10-24,1.9.20,MPL Indonesia Season 14,SNAP-S14-PRE,2024-09-18,1.9.20,36,False,TEMPORALLY_ALIGNED
+match-mpl-id-s14-r2m1-g2,2024-10-24,1.9.20,MPL Indonesia Season 14,SNAP-S14-PRE,2024-09-18,1.9.20,36,False,TEMPORALLY_ALIGNED
+match-mpl-id-s14-r2m1-g3,2024-10-24,1.9.20,MPL Indonesia Season 14,SNAP-S14-PRE,2024-09-18,1.9.20,36,False,TEMPORALLY_ALIGNED
+match-mpl-id-s14-r2m1-g4,2024-10-24,1.9.20,MPL Indonesia Season 14,SNAP-S14-PRE,2024-09-18,1.9.20,36,False,TEMPORALLY_ALIGNED
+match-mpl-id-s14-r2m1-g5,2024-10-24,1.9.20,MPL Indonesia Season 14,SNAP-S14-PRE,2024-09-18,1.9.20,36,False,TEMPORALLY_ALIGNED
+match-mpl-id-s14-r2m2-g1,2024-10-24,1.9.20,MPL Indonesia Season 14,SNAP-S14-PRE,2024-09-18,1.9.20,36,False,TEMPORALLY_ALIGNED
+match-mpl-id-s14-r2m2-g2,2024-10-24,1.9.20,MPL Indonesia Season 14,SNAP-S14-PRE,2024-09-18,1.9.20,36,False,TEMPORALLY_ALIGNED
+match-mpl-id-s14-r2m2-g3,2024-10-24,1.9.20,MPL Indonesia Season 14,SNAP-S14-PRE,2024-09-18,1.9.20,36,False,TEMPORALLY_ALIGNED
+match-mpl-id-s14-r2m2-g4,2024-10-24,1.9.20,MPL Indonesia Season 14,SNAP-S14-PRE,2024-09-18,1.9.20,36,False,TEMPORALLY_ALIGNED
+match-mpl-id-s14-r2m3-g1,2024-10-25,1.9.20,MPL Indonesia Season 14,SNAP-S14-PRE,2024-09-18,1.9.20,37,False,TEMPORALLY_ALIGNED
+match-mpl-id-s14-r2m3-g2,2024-10-25,1.9.20,MPL Indonesia Season 14,SNAP-S14-PRE,2024-09-18,1.9.20,37,False,TEMPORALLY_ALIGNED
+match-mpl-id-s14-r2m3-g3,2024-10-25,1.9.20,MPL Indonesia Season 14,SNAP-S14-PRE,2024-09-18,1.9.20,37,False,TEMPORALLY_ALIGNED
+match-mpl-id-s14-r3m1-g1,2024-10-25,1.9.20,MPL Indonesia Season 14,SNAP-S14-PRE,2024-09-18,1.9.20,37,False,TEMPORALLY_ALIGNED
+match-mpl-id-s14-r3m1-g2,2024-10-25,1.9.20,MPL Indonesia Season 14,SNAP-S14-PRE,2024-09-18,1.9.20,37,False,TEMPORALLY_ALIGNED
+match-mpl-id-s14-r3m1-g3,2024-10-25,1.9.20,MPL Indonesia Season 14,SNAP-S14-PRE,2024-09-18,1.9.20,37,False,TEMPORALLY_ALIGNED
+match-mpl-id-s14-r3m1-g4,2024-10-25,1.9.20,MPL Indonesia Season 14,SNAP-S14-PRE,2024-09-18,1.9.20,37,False,TEMPORALLY_ALIGNED
+match-mpl-id-s14-r3m1-g5,2024-10-25,1.9.20,MPL Indonesia Season 14,SNAP-S14-PRE,2024-09-18,1.9.20,37,False,TEMPORALLY_ALIGNED
+match-mpl-id-s14-r3m2-g1,2024-10-26,1.9.20,MPL Indonesia Season 14,SNAP-S14-PRE,2024-09-18,1.9.20,38,False,TEMPORALLY_ALIGNED
+match-mpl-id-s14-r3m2-g2,2024-10-26,1.9.20,MPL Indonesia Season 14,SNAP-S14-PRE,2024-09-18,1.9.20,38,False,TEMPORALLY_ALIGNED
+match-mpl-id-s14-r3m2-g3,2024-10-26,1.9.20,MPL Indonesia Season 14,SNAP-S14-PRE,2024-09-18,1.9.20,38,False,TEMPORALLY_ALIGNED
+match-mpl-id-s14-r4m1-g1,2024-10-27,1.9.20,MPL Indonesia Season 14,SNAP-S14-PRE,2024-09-18,1.9.20,39,False,TEMPORALLY_ALIGNED
+match-mpl-id-s14-r4m1-g2,2024-10-27,1.9.20,MPL Indonesia Season 14,SNAP-S14-PRE,2024-09-18,1.9.20,39,False,TEMPORALLY_ALIGNED
+match-mpl-id-s14-r4m1-g3,2024-10-27,1.9.20,MPL Indonesia Season 14,SNAP-S14-PRE,2024-09-18,1.9.20,39,False,TEMPORALLY_ALIGNED
+match-mpl-id-s14-r4m1-g4,2024-10-27,1.9.20,MPL Indonesia Season 14,SNAP-S14-PRE,2024-09-18,1.9.20,39,False,TEMPORALLY_ALIGNED
+match-mpl-id-s14-r4m1-g5,2024-10-27,1.9.20,MPL Indonesia Season 14,SNAP-S14-PRE,2024-09-18,1.9.20,39,False,TEMPORALLY_ALIGNED
+match-mpl-id-s14-r4m1-g6,2024-10-27,1.9.20,MPL Indonesia Season 14,SNAP-S14-PRE,2024-09-18,1.9.20,39,False,TEMPORALLY_ALIGNED
+match-mpl-id-s14-r4m1-g7,2024-10-27,1.9.20,MPL Indonesia Season 14,SNAP-S14-PRE,2024-09-18,1.9.20,39,False,TEMPORALLY_ALIGNED
+match-m6-world-championship-r1m1-g1,2024-12-07,1.9.32,M6 World Championship,SNAP-M6-PRE,2024-11-20,1.9.32,17,False,TEMPORALLY_ALIGNED
+match-m6-world-championship-r1m1-g2,2024-12-07,1.9.32,M6 World Championship,SNAP-M6-PRE,2024-11-20,1.9.32,17,False,TEMPORALLY_ALIGNED
+match-m6-world-championship-r1m2-g1,2024-12-07,1.9.32,M6 World Championship,SNAP-M6-PRE,2024-11-20,1.9.32,17,False,TEMPORALLY_ALIGNED
+match-m6-world-championship-r1m2-g2,2024-12-07,1.9.32,M6 World Championship,SNAP-M6-PRE,2024-11-20,1.9.32,17,False,TEMPORALLY_ALIGNED
+match-m6-world-championship-r1m3-g1,2024-12-07,1.9.32,M6 World Championship,SNAP-M6-PRE,2024-11-20,1.9.32,17,False,TEMPORALLY_ALIGNED
+match-m6-world-championship-r1m3-g2,2024-12-07,1.9.32,M6 World Championship,SNAP-M6-PRE,2024-11-20,1.9.32,17,False,TEMPORALLY_ALIGNED
+match-m6-world-championship-r1m3-g3,2024-12-07,1.9.32,M6 World Championship,SNAP-M6-PRE,2024-11-20,1.9.32,17,False,TEMPORALLY_ALIGNED
+match-m6-world-championship-r1m4-g1,2024-12-07,1.9.32,M6 World Championship,SNAP-M6-PRE,2024-11-20,1.9.32,17,False,TEMPORALLY_ALIGNED
+match-m6-world-championship-r1m4-g2,2024-12-07,1.9.32,M6 World Championship,SNAP-M6-PRE,2024-11-20,1.9.32,17,False,TEMPORALLY_ALIGNED
+match-m6-world-championship-r2m1-g1,2024-12-08,1.9.32,M6 World Championship,SNAP-M6-PRE,2024-11-20,1.9.32,18,False,TEMPORALLY_ALIGNED
+match-m6-world-championship-r2m1-g2,2024-12-08,1.9.32,M6 World Championship,SNAP-M6-PRE,2024-11-20,1.9.32,18,False,TEMPORALLY_ALIGNED
+match-m6-world-championship-r2m1-g3,2024-12-08,1.9.32,M6 World Championship,SNAP-M6-PRE,2024-11-20,1.9.32,18,False,TEMPORALLY_ALIGNED
+match-m6-world-championship-r2m1-g4,2024-12-08,1.9.32,M6 World Championship,SNAP-M6-PRE,2024-11-20,1.9.32,18,False,TEMPORALLY_ALIGNED
+match-m6-world-championship-r2m1-g5,2024-12-08,1.9.32,M6 World Championship,SNAP-M6-PRE,2024-11-20,1.9.32,18,False,TEMPORALLY_ALIGNED
+match-m6-world-championship-r2m2-g1,2024-12-08,1.9.32,M6 World Championship,SNAP-M6-PRE,2024-11-20,1.9.32,18,False,TEMPORALLY_ALIGNED
+match-m6-world-championship-r2m2-g2,2024-12-08,1.9.32,M6 World Championship,SNAP-M6-PRE,2024-11-20,1.9.32,18,False,TEMPORALLY_ALIGNED
+match-m6-world-championship-r2m2-g3,2024-12-08,1.9.32,M6 World Championship,SNAP-M6-PRE,2024-11-20,1.9.32,18,False,TEMPORALLY_ALIGNED
+match-m6-world-championship-r2m2-g4,2024-12-08,1.9.32,M6 World Championship,SNAP-M6-PRE,2024-11-20,1.9.32,18,False,TEMPORALLY_ALIGNED
+match-m6-world-championship-r2m2-g5,2024-12-08,1.9.32,M6 World Championship,SNAP-M6-PRE,2024-11-20,1.9.32,18,False,TEMPORALLY_ALIGNED
+match-m6-world-championship-r1m5-g1,2024-12-10,1.9.32,M6 World Championship,SNAP-M6-PRE,2024-11-20,1.9.32,20,False,TEMPORALLY_ALIGNED
+match-m6-world-championship-r1m5-g2,2024-12-10,1.9.32,M6 World Championship,SNAP-M6-PRE,2024-11-20,1.9.32,20,False,TEMPORALLY_ALIGNED
+match-m6-world-championship-r1m5-g3,2024-12-10,1.9.32,M6 World Championship,SNAP-M6-PRE,2024-11-20,1.9.32,20,False,TEMPORALLY_ALIGNED
+match-m6-world-championship-r1m6-g1,2024-12-10,1.9.32,M6 World Championship,SNAP-M6-PRE,2024-11-20,1.9.32,20,False,TEMPORALLY_ALIGNED
+match-m6-world-championship-r1m6-g2,2024-12-10,1.9.32,M6 World Championship,SNAP-M6-PRE,2024-11-20,1.9.32,20,False,TEMPORALLY_ALIGNED
+match-m6-world-championship-r1m6-g3,2024-12-10,1.9.32,M6 World Championship,SNAP-M6-PRE,2024-11-20,1.9.32,20,False,TEMPORALLY_ALIGNED
+match-m6-world-championship-r1m6-g4,2024-12-10,1.9.32,M6 World Championship,SNAP-M6-PRE,2024-11-20,1.9.32,20,False,TEMPORALLY_ALIGNED
+match-m6-world-championship-r2m3-g1,2024-12-11,1.9.32,M6 World Championship,SNAP-M6-PRE,2024-11-20,1.9.32,21,False,TEMPORALLY_ALIGNED
+match-m6-world-championship-r2m3-g2,2024-12-11,1.9.32,M6 World Championship,SNAP-M6-PRE,2024-11-20,1.9.32,21,False,TEMPORALLY_ALIGNED
+match-m6-world-championship-r2m3-g3,2024-12-11,1.9.32,M6 World Championship,SNAP-M6-PRE,2024-11-20,1.9.32,21,False,TEMPORALLY_ALIGNED
+match-m6-world-championship-r2m3-g4,2024-12-11,1.9.32,M6 World Championship,SNAP-M6-PRE,2024-11-20,1.9.32,21,False,TEMPORALLY_ALIGNED
+match-m6-world-championship-r2m4-g1,2024-12-11,1.9.32,M6 World Championship,SNAP-M6-PRE,2024-11-20,1.9.32,21,False,TEMPORALLY_ALIGNED
+match-m6-world-championship-r2m4-g2,2024-12-11,1.9.32,M6 World Championship,SNAP-M6-PRE,2024-11-20,1.9.32,21,False,TEMPORALLY_ALIGNED
+match-m6-world-championship-r2m4-g3,2024-12-11,1.9.32,M6 World Championship,SNAP-M6-PRE,2024-11-20,1.9.32,21,False,TEMPORALLY_ALIGNED
+match-m6-world-championship-r2m4-g4,2024-12-11,1.9.32,M6 World Championship,SNAP-M6-PRE,2024-11-20,1.9.32,21,False,TEMPORALLY_ALIGNED
+match-m6-world-championship-r4m1-g1,2024-12-11,1.9.32,M6 World Championship,SNAP-M6-PRE,2024-11-20,1.9.32,21,False,TEMPORALLY_ALIGNED
+match-m6-world-championship-r4m1-g2,2024-12-11,1.9.32,M6 World Championship,SNAP-M6-PRE,2024-11-20,1.9.32,21,False,TEMPORALLY_ALIGNED
+match-m6-world-championship-r4m1-g3,2024-12-11,1.9.32,M6 World Championship,SNAP-M6-PRE,2024-11-20,1.9.32,21,False,TEMPORALLY_ALIGNED
+match-m6-world-championship-r4m1-g4,2024-12-11,1.9.32,M6 World Championship,SNAP-M6-PRE,2024-11-20,1.9.32,21,False,TEMPORALLY_ALIGNED
+match-m6-world-championship-r3m1-g1,2024-12-14,1.9.32,M6 World Championship,SNAP-M6-PRE,2024-11-20,1.9.32,24,False,TEMPORALLY_ALIGNED
+match-m6-world-championship-r3m1-g2,2024-12-14,1.9.32,M6 World Championship,SNAP-M6-PRE,2024-11-20,1.9.32,24,False,TEMPORALLY_ALIGNED
+match-m6-world-championship-r3m1-g3,2024-12-14,1.9.32,M6 World Championship,SNAP-M6-PRE,2024-11-20,1.9.32,24,False,TEMPORALLY_ALIGNED
+match-m6-world-championship-r4m2-g1,2024-12-14,1.9.32,M6 World Championship,SNAP-M6-PRE,2024-11-20,1.9.32,24,False,TEMPORALLY_ALIGNED
+match-m6-world-championship-r4m2-g2,2024-12-14,1.9.32,M6 World Championship,SNAP-M6-PRE,2024-11-20,1.9.32,24,False,TEMPORALLY_ALIGNED
+match-m6-world-championship-r4m2-g3,2024-12-14,1.9.32,M6 World Championship,SNAP-M6-PRE,2024-11-20,1.9.32,24,False,TEMPORALLY_ALIGNED
+match-m6-world-championship-r5m1-g1,2024-12-15,1.9.32,M6 World Championship,SNAP-M6-PRE,2024-11-20,1.9.32,25,False,TEMPORALLY_ALIGNED
+match-m6-world-championship-r5m1-g2,2024-12-15,1.9.32,M6 World Championship,SNAP-M6-PRE,2024-11-20,1.9.32,25,False,TEMPORALLY_ALIGNED
+match-m6-world-championship-r5m1-g3,2024-12-15,1.9.32,M6 World Championship,SNAP-M6-PRE,2024-11-20,1.9.32,25,False,TEMPORALLY_ALIGNED
+match-m6-world-championship-r5m1-g4,2024-12-15,1.9.32,M6 World Championship,SNAP-M6-PRE,2024-11-20,1.9.32,25,False,TEMPORALLY_ALIGNED
+match-m6-world-championship-r5m1-g5,2024-12-15,1.9.32,M6 World Championship,SNAP-M6-PRE,2024-11-20,1.9.32,25,False,TEMPORALLY_ALIGNED
